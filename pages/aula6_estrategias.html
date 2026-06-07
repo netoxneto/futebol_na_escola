@@ -1,458 +1,543 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Aula 6 – Estratégias de Jogo</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="../css/aula6_estrategias.css"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aula 6 – Estratégias de Jogo</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="../css/aula6_estrategias.css" />
 </head>
+
 <body>
 
-<div class="hero">
-  <div class="hero-inner">
-    <span class="hero-badge">Educação Física · Aula 6</span>
-    <h1>ESTRATÉGIAS<br><span>DE JOGO</span></h1>
-    <p class="hero-desc">Entenda como um time pensa, planeja e age durante os 90 minutos de uma partida.</p>
-    <div class="hero-stats">
-      <div class="hero-stat">
-        <div class="val">6</div>
-        <div class="lbl">estratégias principais</div>
-      </div>
-      <div class="hero-stat">
-        <div class="val">90</div>
-        <div class="lbl">minutos de decisões</div>
-      </div>
-      <div class="hero-stat">
-        <div class="val">∞</div>
-        <div class="lbl">combinações táticas</div>
+  <div class="hero">
+    <div class="hero-inner">
+      <span class="hero-badge">Educação Física · Aula 6</span>
+      <h1>ESTRATÉGIAS<br><span>DE JOGO</span></h1>
+      <p class="hero-desc">Entenda como um time pensa, planeja e age durante os 90 minutos de uma partida.</p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="val">6</div>
+          <div class="lbl">estratégias principais</div>
+        </div>
+        <div class="hero-stat">
+          <div class="val">90</div>
+          <div class="lbl">minutos de decisões</div>
+        </div>
+        <div class="hero-stat">
+          <div class="val">∞</div>
+          <div class="lbl">combinações táticas</div>
+        </div>
       </div>
     </div>
+    <div class="hero-ball">🧠</div>
+
+    <nav class="nav-tabs">
+      <button class="nav-tab active" onclick="showSection('objetivos', this)">🎯 Objetivos</button>
+      <button class="nav-tab" onclick="showSection('conteudo', this)">📖 Estratégias</button>
+      <button class="nav-tab" onclick="showSection('comparativo', this)">📊 Comparativo</button>
+      <button class="nav-tab" onclick="showSection('atividade', this)">✏️ Atividade</button>
+      <button class="nav-tab" onclick="showSection('quiz', this)">❓ Quiz</button>
+    </nav>
   </div>
-  <div class="hero-ball">🧠</div>
 
-  <nav class="nav-tabs">
-    <button class="nav-tab active" onclick="showSection('objetivos', this)">🎯 Objetivos</button>
-    <button class="nav-tab" onclick="showSection('conteudo', this)">📖 Estratégias</button>
-    <button class="nav-tab" onclick="showSection('comparativo', this)">📊 Comparativo</button>
-    <button class="nav-tab" onclick="showSection('atividade', this)">✏️ Atividade</button>
-    <button class="nav-tab" onclick="showSection('quiz', this)">❓ Quiz</button>
-  </nav>
-</div>
+  <div class="container">
 
-<div class="container">
-
-  <!-- OBJETIVOS -->
-  <section id="objetivos" class="section active">
-    <div class="section-header">
-      <div class="section-icon">🎯</div>
-      <div class="section-title">Objetivos da Aula</div>
-    </div>
-    <div class="obj-grid">
-      <div class="obj-card">
-        <div class="obj-num">01</div>
-        <div class="obj-text">Entender como um time <strong>pensa e se organiza</strong> durante uma partida de futebol.</div>
+    <!-- OBJETIVOS -->
+    <section id="objetivos" class="section active">
+      <div class="section-header">
+        <div class="section-icon">🎯</div>
+        <div class="section-title">Objetivos da Aula</div>
       </div>
-      <div class="obj-card">
-        <div class="obj-num">02</div>
-        <div class="obj-text">Conhecer as <strong>principais estratégias</strong> usadas no futebol moderno e quando cada uma é aplicada.</div>
+      <div class="obj-grid">
+        <div class="obj-card">
+          <div class="obj-num">01</div>
+          <div class="obj-text">Entender como um time <strong>pensa e se organiza</strong> durante uma partida de
+            futebol.</div>
+        </div>
+        <div class="obj-card">
+          <div class="obj-num">02</div>
+          <div class="obj-text">Conhecer as <strong>principais estratégias</strong> usadas no futebol moderno e quando
+            cada uma é aplicada.</div>
+        </div>
+        <div class="obj-card">
+          <div class="obj-num">03</div>
+          <div class="obj-text">Identificar qual estratégia um time está <strong>utilizando durante um jogo</strong>
+            real.</div>
+        </div>
       </div>
-      <div class="obj-card">
-        <div class="obj-num">03</div>
-        <div class="obj-text">Identificar qual estratégia um time está <strong>utilizando durante um jogo</strong> real.</div>
+    </section>
+
+    <!-- CONTEÚDO -->
+    <section id="conteudo" class="section">
+      <div class="section-header">
+        <div class="section-icon">📖</div>
+        <div class="section-title">As Estratégias</div>
       </div>
-    </div>
-  </section>
+      <div class="content-list">
 
-  <!-- CONTEÚDO -->
-  <section id="conteudo" class="section">
-    <div class="section-header">
-      <div class="section-icon">📖</div>
-      <div class="section-title">As Estratégias</div>
-    </div>
-    <div class="content-list">
-
-      <!-- 1. Posse de bola -->
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon" style="background:#e8f5e9">🔵</div>
-            <div>
-              <div class="content-title">Posse de Bola</div>
-              <div class="content-subtitle">Controle · Paciência · Circulação</div>
+        <!-- 1. Posse de bola -->
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon" style="background:#e8f5e9">🔵</div>
+              <div>
+                <div class="content-title">Posse de Bola</div>
+                <div class="content-subtitle">Controle · Paciência · Circulação</div>
+              </div>
+            </div>
+            <span class="content-arrow">▾</span>
+          </div>
+          <div class="content-body">
+            <p>A <strong>posse de bola</strong> é a estratégia onde o time busca manter a bola pelo maior tempo
+              possível. O objetivo é <strong>controlar o ritmo do jogo</strong>, desgastar o adversário e criar espaços
+              através de trocas de passes. O time precisa ter jogadores técnicos, bem posicionados e com boa
+              comunicação. Times como o Barcelona de Guardiola ficaram famosos por essa tática — chegando a ter 70% ou
+              mais de posse durante partidas.</p>
+            <span class="tag" style="background:#e8f5e9">Ofensiva</span>
+            <span class="tag" style="background:#e8f5e9">Controle</span>
+            <div class="strat-mini">
+              <svg viewBox="0 0 400 140" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="140" fill="#2d8a3e" />
+                <rect width="400" height="140" fill="url(#strA)" opacity=".35" />
+                <defs>
+                  <pattern id="strA" x="0" y="0" width="30" height="140" patternUnits="userSpaceOnUse">
+                    <rect x="0" y="0" width="15" height="140" fill="#339944" />
+                  </pattern>
+                </defs>
+                <line x1="200" y1="0" x2="200" y2="140" stroke="white" stroke-width="1.5" opacity=".6" />
+                <!-- passes curvos demonstrando posse -->
+                <path d="M 60,70 Q 100,40 140,70" fill="none" stroke="#4ade80" stroke-width="2"
+                  stroke-dasharray="5,3" />
+                <path d="M 140,70 Q 180,100 220,70" fill="none" stroke="#4ade80" stroke-width="2"
+                  stroke-dasharray="5,3" />
+                <path d="M 220,70 Q 250,45 280,60" fill="none" stroke="#4ade80" stroke-width="2"
+                  stroke-dasharray="5,3" />
+                <path d="M 280,60 Q 260,90 220,70" fill="none" stroke="#4ade80" stroke-width="2" stroke-dasharray="5,3"
+                  opacity=".5" />
+                <!-- jogadores -->
+                <circle cx="60" cy="70" r="10" fill="#1a6b2e" stroke="white" stroke-width="1.5" />
+                <circle cx="140" cy="70" r="10" fill="#1a6b2e" stroke="white" stroke-width="1.5" />
+                <circle cx="220" cy="70" r="10" fill="#1a6b2e" stroke="white" stroke-width="1.5" />
+                <circle cx="280" cy="60" r="10" fill="#1a6b2e" stroke="white" stroke-width="1.5" />
+                <circle cx="350" cy="80" r="10" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="1.5"
+                  stroke-dasharray="3,2" />
+                <text x="200" y="128" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.75)"
+                  font-family="DM Sans,sans-serif">Circulação de bola — time em azul mantém a posse</text>
+              </svg>
             </div>
           </div>
-          <span class="content-arrow">▾</span>
         </div>
-        <div class="content-body">
-          <p>A <strong>posse de bola</strong> é a estratégia onde o time busca manter a bola pelo maior tempo possível. O objetivo é <strong>controlar o ritmo do jogo</strong>, desgastar o adversário e criar espaços através de trocas de passes. O time precisa ter jogadores técnicos, bem posicionados e com boa comunicação. Times como o Barcelona de Guardiola ficaram famosos por essa tática — chegando a ter 70% ou mais de posse durante partidas.</p>
-          <span class="tag" style="background:#e8f5e9">Ofensiva</span>
-          <span class="tag" style="background:#e8f5e9">Controle</span>
-          <div class="strat-mini">
-            <svg viewBox="0 0 400 140" xmlns="http://www.w3.org/2000/svg">
-              <rect width="400" height="140" fill="#2d8a3e"/>
-              <rect width="400" height="140" fill="url(#strA)" opacity=".35"/>
-              <defs>
-                <pattern id="strA" x="0" y="0" width="30" height="140" patternUnits="userSpaceOnUse">
-                  <rect x="0" y="0" width="15" height="140" fill="#339944"/>
-                </pattern>
-              </defs>
-              <line x1="200" y1="0" x2="200" y2="140" stroke="white" stroke-width="1.5" opacity=".6"/>
-              <!-- passes curvos demonstrando posse -->
-              <path d="M 60,70 Q 100,40 140,70" fill="none" stroke="#4ade80" stroke-width="2" stroke-dasharray="5,3"/>
-              <path d="M 140,70 Q 180,100 220,70" fill="none" stroke="#4ade80" stroke-width="2" stroke-dasharray="5,3"/>
-              <path d="M 220,70 Q 250,45 280,60" fill="none" stroke="#4ade80" stroke-width="2" stroke-dasharray="5,3"/>
-              <path d="M 280,60 Q 260,90 220,70" fill="none" stroke="#4ade80" stroke-width="2" stroke-dasharray="5,3" opacity=".5"/>
-              <!-- jogadores -->
-              <circle cx="60" cy="70" r="10" fill="#1a6b2e" stroke="white" stroke-width="1.5"/>
-              <circle cx="140" cy="70" r="10" fill="#1a6b2e" stroke="white" stroke-width="1.5"/>
-              <circle cx="220" cy="70" r="10" fill="#1a6b2e" stroke="white" stroke-width="1.5"/>
-              <circle cx="280" cy="60" r="10" fill="#1a6b2e" stroke="white" stroke-width="1.5"/>
-              <circle cx="350" cy="80" r="10" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="1.5" stroke-dasharray="3,2"/>
-              <text x="200" y="128" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.75)" font-family="DM Sans,sans-serif">Circulação de bola — time em azul mantém a posse</text>
-            </svg>
-          </div>
-        </div>
-      </div>
 
-      <!-- 2. Contra-ataque -->
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon" style="background:#fff5e6">⚡</div>
-            <div>
-              <div class="content-title">Contra-ataque</div>
-              <div class="content-subtitle">Velocidade · Transição rápida · Profundidade</div>
+        <!-- 2. Contra-ataque -->
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon" style="background:#fff5e6">⚡</div>
+              <div>
+                <div class="content-title">Contra-ataque</div>
+                <div class="content-subtitle">Velocidade · Transição rápida · Profundidade</div>
+              </div>
+            </div>
+            <span class="content-arrow">▾</span>
+          </div>
+          <div class="content-body">
+            <p>No <strong>contra-ataque</strong>, o time se defende com muitos jogadores atrás e, ao recuperar a bola,
+              lança rapidamente jogadores velozes em direção ao gol adversário. O adversário fica desposicionado porque
+              estava atacando, criando <strong>espaços para explorar</strong>. É uma estratégia usada por times que
+              enfrentam rivais superiores tecnicamente. Requer velocidade, passes longos precisos e atacantes com
+              arrancada rápida.</p>
+            <span class="tag" style="background:#fff5e6;color:#b45309">Ofensiva</span>
+            <span class="tag" style="background:#fff5e6;color:#b45309">Velocidade</span>
+            <div class="strat-mini">
+              <svg viewBox="0 0 400 140" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="140" fill="#2d8a3e" />
+                <rect width="400" height="140" fill="url(#strB)" opacity=".35" />
+                <defs>
+                  <pattern id="strB" x="0" y="0" width="30" height="140" patternUnits="userSpaceOnUse">
+                    <rect x="0" y="0" width="15" height="140" fill="#339944" />
+                  </pattern>
+                </defs>
+                <line x1="200" y1="0" x2="200" y2="140" stroke="white" stroke-width="1.5" opacity=".6" />
+                <!-- defensores -->
+                <circle cx="50" cy="50" r="9" fill="#1a6b2e" stroke="white" stroke-width="1.5" />
+                <circle cx="50" cy="90" r="9" fill="#1a6b2e" stroke="white" stroke-width="1.5" />
+                <circle cx="90" cy="70" r="9" fill="#1a6b2e" stroke="white" stroke-width="1.5" />
+                <!-- atacante veloz -->
+                <circle cx="200" cy="70" r="10" fill="#1a6b2e" stroke="#4ade80" stroke-width="2.5" />
+                <!-- passe longo -->
+                <path d="M 90,70 L 300,40" fill="none" stroke="#4ade80" stroke-width="2" marker-end="url(#arr)" />
+                <defs>
+                  <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+                    <path d="M0,0 L0,6 L8,3 z" fill="#4ade80" />
+                  </marker>
+                </defs>
+                <!-- atacante chegando -->
+                <circle cx="320" cy="55" r="10" fill="#1a6b2e" stroke="#4ade80" stroke-width="2" />
+                <text x="200" y="128" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.75)"
+                  font-family="DM Sans,sans-serif">Recuperou a bola → passe longo → atacante em velocidade</text>
+              </svg>
             </div>
           </div>
-          <span class="content-arrow">▾</span>
         </div>
-        <div class="content-body">
-          <p>No <strong>contra-ataque</strong>, o time se defende com muitos jogadores atrás e, ao recuperar a bola, lança rapidamente jogadores velozes em direção ao gol adversário. O adversário fica desposicionado porque estava atacando, criando <strong>espaços para explorar</strong>. É uma estratégia usada por times que enfrentam rivais superiores tecnicamente. Requer velocidade, passes longos precisos e atacantes com arrancada rápida.</p>
-          <span class="tag" style="background:#fff5e6;color:#b45309">Ofensiva</span>
-          <span class="tag" style="background:#fff5e6;color:#b45309">Velocidade</span>
-          <div class="strat-mini">
-            <svg viewBox="0 0 400 140" xmlns="http://www.w3.org/2000/svg">
-              <rect width="400" height="140" fill="#2d8a3e"/>
-              <rect width="400" height="140" fill="url(#strB)" opacity=".35"/>
-              <defs>
-                <pattern id="strB" x="0" y="0" width="30" height="140" patternUnits="userSpaceOnUse">
-                  <rect x="0" y="0" width="15" height="140" fill="#339944"/>
-                </pattern>
-              </defs>
-              <line x1="200" y1="0" x2="200" y2="140" stroke="white" stroke-width="1.5" opacity=".6"/>
-              <!-- defensores -->
-              <circle cx="50" cy="50" r="9" fill="#1a6b2e" stroke="white" stroke-width="1.5"/>
-              <circle cx="50" cy="90" r="9" fill="#1a6b2e" stroke="white" stroke-width="1.5"/>
-              <circle cx="90" cy="70" r="9" fill="#1a6b2e" stroke="white" stroke-width="1.5"/>
-              <!-- atacante veloz -->
-              <circle cx="200" cy="70" r="10" fill="#1a6b2e" stroke="#4ade80" stroke-width="2.5"/>
-              <!-- passe longo -->
-              <path d="M 90,70 L 300,40" fill="none" stroke="#4ade80" stroke-width="2" marker-end="url(#arr)"/>
-              <defs>
-                <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
-                  <path d="M0,0 L0,6 L8,3 z" fill="#4ade80"/>
-                </marker>
-              </defs>
-              <!-- atacante chegando -->
-              <circle cx="320" cy="55" r="10" fill="#1a6b2e" stroke="#4ade80" stroke-width="2"/>
-              <text x="200" y="128" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.75)" font-family="DM Sans,sans-serif">Recuperou a bola → passe longo → atacante em velocidade</text>
-            </svg>
-          </div>
-        </div>
-      </div>
 
-      <!-- 3. Pressão Alta -->
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon" style="background:#fce8e8">🔴</div>
-            <div>
-              <div class="content-title">Pressão Alta</div>
-              <div class="content-subtitle">Agressividade · Recuperação rápida · Intensidade</div>
+        <!-- 3. Pressão Alta -->
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon" style="background:#fce8e8">🔴</div>
+              <div>
+                <div class="content-title">Pressão Alta</div>
+                <div class="content-subtitle">Agressividade · Recuperação rápida · Intensidade</div>
+              </div>
+            </div>
+            <span class="content-arrow">▾</span>
+          </div>
+          <div class="content-body">
+            <p>Na <strong>pressão alta</strong> (ou <em>pressing</em>), o time pressiona o adversário logo quando perde
+              a bola — mesmo que isso seja no campo do adversário. O objetivo é <strong>recuperar a bola
+                rapidamente</strong>, antes que o rival se organize, forçando erros próximos ao gol deles. Exige muita
+              energia e disciplina coletiva. O Liverpool de Jürgen Klopp e o Athletico Paranaense são exemplos de times
+              conhecidos por essa tática no Brasil.</p>
+            <span class="tag" style="background:#fce8e8;color:#c0392b">Defensiva</span>
+            <span class="tag" style="background:#fce8e8;color:#c0392b">Alta intensidade</span>
+            <div class="strat-mini">
+              <svg viewBox="0 0 400 140" xmlns="http://www.w3.org/2000/svg">
+                <rect width="400" height="140" fill="#2d8a3e" />
+                <rect width="400" height="140" fill="url(#strC)" opacity=".35" />
+                <defs>
+                  <pattern id="strC" x="0" y="0" width="30" height="140" patternUnits="userSpaceOnUse">
+                    <rect x="0" y="0" width="15" height="140" fill="#339944" />
+                  </pattern>
+                </defs>
+                <line x1="200" y1="0" x2="200" y2="140" stroke="white" stroke-width="1.5" opacity=".6" />
+                <!-- adversário com bola no campo dele -->
+                <circle cx="330" cy="70" r="10" fill="rgba(255,255,255,0.25)" stroke="white" stroke-width="1.5" />
+                <circle cx="330" cy="70" r="4" fill="#4ade80" />
+                <!-- pressão: 3 jogadores converindo -->
+                <circle cx="280" cy="40" r="9" fill="#1a6b2e" stroke="#f87171" stroke-width="2" />
+                <circle cx="290" cy="90" r="9" fill="#1a6b2e" stroke="#f87171" stroke-width="2" />
+                <circle cx="240" cy="65" r="9" fill="#1a6b2e" stroke="#f87171" stroke-width="2" />
+                <path d="M 280,47 L 325,63" fill="none" stroke="#f87171" stroke-width="1.5" stroke-dasharray="4,2" />
+                <path d="M 290,83 L 326,75" fill="none" stroke="#f87171" stroke-width="1.5" stroke-dasharray="4,2" />
+                <path d="M 248,65 L 321,70" fill="none" stroke="#f87171" stroke-width="1.5" stroke-dasharray="4,2" />
+                <text x="200" y="128" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.75)"
+                  font-family="DM Sans,sans-serif">Três jogadores pressionam o adversário no próprio campo dele</text>
+              </svg>
             </div>
           </div>
-          <span class="content-arrow">▾</span>
         </div>
-        <div class="content-body">
-          <p>Na <strong>pressão alta</strong> (ou <em>pressing</em>), o time pressiona o adversário logo quando perde a bola — mesmo que isso seja no campo do adversário. O objetivo é <strong>recuperar a bola rapidamente</strong>, antes que o rival se organize, forçando erros próximos ao gol deles. Exige muita energia e disciplina coletiva. O Liverpool de Jürgen Klopp e o Athletico Paranaense são exemplos de times conhecidos por essa tática no Brasil.</p>
-          <span class="tag" style="background:#fce8e8;color:#c0392b">Defensiva</span>
-          <span class="tag" style="background:#fce8e8;color:#c0392b">Alta intensidade</span>
-          <div class="strat-mini">
-            <svg viewBox="0 0 400 140" xmlns="http://www.w3.org/2000/svg">
-              <rect width="400" height="140" fill="#2d8a3e"/>
-              <rect width="400" height="140" fill="url(#strC)" opacity=".35"/>
-              <defs>
-                <pattern id="strC" x="0" y="0" width="30" height="140" patternUnits="userSpaceOnUse">
-                  <rect x="0" y="0" width="15" height="140" fill="#339944"/>
-                </pattern>
-              </defs>
-              <line x1="200" y1="0" x2="200" y2="140" stroke="white" stroke-width="1.5" opacity=".6"/>
-              <!-- adversário com bola no campo dele -->
-              <circle cx="330" cy="70" r="10" fill="rgba(255,255,255,0.25)" stroke="white" stroke-width="1.5"/>
-              <circle cx="330" cy="70" r="4" fill="#4ade80"/>
-              <!-- pressão: 3 jogadores converindo -->
-              <circle cx="280" cy="40" r="9" fill="#1a6b2e" stroke="#f87171" stroke-width="2"/>
-              <circle cx="290" cy="90" r="9" fill="#1a6b2e" stroke="#f87171" stroke-width="2"/>
-              <circle cx="240" cy="65" r="9" fill="#1a6b2e" stroke="#f87171" stroke-width="2"/>
-              <path d="M 280,47 L 325,63" fill="none" stroke="#f87171" stroke-width="1.5" stroke-dasharray="4,2"/>
-              <path d="M 290,83 L 326,75" fill="none" stroke="#f87171" stroke-width="1.5" stroke-dasharray="4,2"/>
-              <path d="M 248,65 L 321,70" fill="none" stroke="#f87171" stroke-width="1.5" stroke-dasharray="4,2"/>
-              <text x="200" y="128" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.75)" font-family="DM Sans,sans-serif">Três jogadores pressionam o adversário no próprio campo dele</text>
-            </svg>
-          </div>
-        </div>
-      </div>
 
-      <!-- 4. Marcação -->
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon" style="background:#f0eeff">🔒</div>
-            <div>
-              <div class="content-title">Marcação</div>
-              <div class="content-subtitle">Individual · Por zona · Bloqueio</div>
+        <!-- 4. Marcação -->
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon" style="background:#f0eeff">🔒</div>
+              <div>
+                <div class="content-title">Marcação</div>
+                <div class="content-subtitle">Individual · Por zona · Bloqueio</div>
+              </div>
             </div>
+            <span class="content-arrow">▾</span>
           </div>
-          <span class="content-arrow">▾</span>
+          <div class="content-body">
+            <p>A <strong>marcação</strong> é a estratégia defensiva de cobrir os jogadores adversários para evitar que
+              recebam a bola com espaço. Existem dois tipos: a <strong>marcação individual</strong>, onde cada defensor
+              acompanha um atacante específico por todo o campo; e a <strong>marcação por zona</strong>, onde cada
+              defensor cobre uma região do campo, independente de qual adversário esteja ali. O bom posicionamento e a
+              comunicação entre os defensores são essenciais.</p>
+            <span class="tag" style="background:#f0eeff;color:#5b21b6">Defensiva</span>
+            <span class="tag" style="background:#f0eeff;color:#5b21b6">Posicionamento</span>
+          </div>
         </div>
-        <div class="content-body">
-          <p>A <strong>marcação</strong> é a estratégia defensiva de cobrir os jogadores adversários para evitar que recebam a bola com espaço. Existem dois tipos: a <strong>marcação individual</strong>, onde cada defensor acompanha um atacante específico por todo o campo; e a <strong>marcação por zona</strong>, onde cada defensor cobre uma região do campo, independente de qual adversário esteja ali. O bom posicionamento e a comunicação entre os defensores são essenciais.</p>
-          <span class="tag" style="background:#f0eeff;color:#5b21b6">Defensiva</span>
-          <span class="tag" style="background:#f0eeff;color:#5b21b6">Posicionamento</span>
-        </div>
-      </div>
 
-      <!-- 5. Transição Ofensiva -->
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon" style="background:#e6f4ff">➡️</div>
-            <div>
-              <div class="content-title">Transição Ofensiva</div>
-              <div class="content-subtitle">Recuperar → Atacar · Aproveitamento de espaços</div>
+        <!-- 5. Transição Ofensiva -->
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon" style="background:#e6f4ff">➡️</div>
+              <div>
+                <div class="content-title">Transição Ofensiva</div>
+                <div class="content-subtitle">Recuperar → Atacar · Aproveitamento de espaços</div>
+              </div>
             </div>
+            <span class="content-arrow">▾</span>
           </div>
-          <span class="content-arrow">▾</span>
+          <div class="content-body">
+            <p>A <strong>transição ofensiva</strong> é o momento em que o time acaba de recuperar a bola e passa do modo
+              defensivo para o ataque. Nesse instante, o adversário está desorganizado e há espaços abertos para
+              explorar. A velocidade de reação é fundamental: <strong>quanto mais rápido o time sair em ataque</strong>
+              após recuperar a bola, maior a chance de pegar a defesa adversária desposicionada. É uma das fases mais
+              decisivas do futebol moderno.</p>
+            <span class="tag" style="background:#e6f4ff;color:#1d4ed8">Ofensiva</span>
+            <span class="tag" style="background:#e6f4ff;color:#1d4ed8">Transição</span>
+          </div>
         </div>
-        <div class="content-body">
-          <p>A <strong>transição ofensiva</strong> é o momento em que o time acaba de recuperar a bola e passa do modo defensivo para o ataque. Nesse instante, o adversário está desorganizado e há espaços abertos para explorar. A velocidade de reação é fundamental: <strong>quanto mais rápido o time sair em ataque</strong> após recuperar a bola, maior a chance de pegar a defesa adversária desposicionada. É uma das fases mais decisivas do futebol moderno.</p>
-          <span class="tag" style="background:#e6f4ff;color:#1d4ed8">Ofensiva</span>
-          <span class="tag" style="background:#e6f4ff;color:#1d4ed8">Transição</span>
-        </div>
-      </div>
 
-      <!-- 6. Transição Defensiva -->
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon" style="background:#f0fdf4">⬅️</div>
-            <div>
-              <div class="content-title">Transição Defensiva</div>
-              <div class="content-subtitle">Perder → Defender · Reorganização rápida</div>
+        <!-- 6. Transição Defensiva -->
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon" style="background:#f0fdf4">⬅️</div>
+              <div>
+                <div class="content-title">Transição Defensiva</div>
+                <div class="content-subtitle">Perder → Defender · Reorganização rápida</div>
+              </div>
             </div>
+            <span class="content-arrow">▾</span>
           </div>
-          <span class="content-arrow">▾</span>
+          <div class="content-body">
+            <p>A <strong>transição defensiva</strong> é o oposto: é o momento em que o time perde a bola e precisa se
+              reorganizar para defender rapidamente. Times bem treinados reagem em segundos, voltando a suas posições
+              defensivas antes que o adversário consiga criar uma boa oportunidade. A <strong>reação imediata</strong>
+              ao perder a bola pode evitar muitos gols. Jogadores bem condicionados fisicamente conseguem encurtar esse
+              tempo de transição.</p>
+            <span class="tag" style="background:#f0fdf4;color:#166534">Defensiva</span>
+            <span class="tag" style="background:#f0fdf4;color:#166534">Reorganização</span>
+          </div>
         </div>
-        <div class="content-body">
-          <p>A <strong>transição defensiva</strong> é o oposto: é o momento em que o time perde a bola e precisa se reorganizar para defender rapidamente. Times bem treinados reagem em segundos, voltando a suas posições defensivas antes que o adversário consiga criar uma boa oportunidade. A <strong>reação imediata</strong> ao perder a bola pode evitar muitos gols. Jogadores bem condicionados fisicamente conseguem encurtar esse tempo de transição.</p>
-          <span class="tag" style="background:#f0fdf4;color:#166534">Defensiva</span>
-          <span class="tag" style="background:#f0fdf4;color:#166534">Reorganização</span>
+
+      </div>
+    </section>
+
+    <!-- COMPARATIVO -->
+    <section id="comparativo" class="section">
+      <div class="section-header">
+        <div class="section-icon">📊</div>
+        <div class="section-title">Comparativo das Estratégias</div>
+      </div>
+      <div class="compare-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Estratégia</th>
+              <th>Quando usar</th>
+              <th>Exige</th>
+              <th>Risco</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="strat-badge" style="background:#e8f5e9;color:#1a6b2e">🔵 Posse de bola</span></td>
+              <td>Quando o time tem qualidade técnica superior</td>
+              <td>Técnica, posicionamento, passes curtos</td>
+              <td>Pode não finalizar e sofrer contra-ataque</td>
+            </tr>
+            <tr>
+              <td><span class="strat-badge" style="background:#fff5e6;color:#b45309">⚡ Contra-ataque</span></td>
+              <td>Ao enfrentar times mais fortes</td>
+              <td>Velocidade, jogadores rápidos, passes longos</td>
+              <td>Fica exposto se o passe longo errar</td>
+            </tr>
+            <tr>
+              <td><span class="strat-badge" style="background:#fce8e8;color:#c0392b">🔴 Pressão alta</span></td>
+              <td>Para forçar erros do adversário no campo dele</td>
+              <td>Muito preparo físico e organização</td>
+              <td>Cansa rapidamente os jogadores</td>
+            </tr>
+            <tr>
+              <td><span class="strat-badge" style="background:#f0eeff;color:#5b21b6">🔒 Marcação</span></td>
+              <td>Para neutralizar o melhor jogador adversário</td>
+              <td>Disciplina, concentração, comunicação</td>
+              <td>Marcação individual pode abrir espaços</td>
+            </tr>
+            <tr>
+              <td><span class="strat-badge" style="background:#e6f4ff;color:#1d4ed8">➡️ Transição ofensiva</span></td>
+              <td>Logo após recuperar a bola</td>
+              <td>Velocidade de decisão, passes rápidos</td>
+              <td>Precipitação pode desperdiçar a oportunidade</td>
+            </tr>
+            <tr>
+              <td><span class="strat-badge" style="background:#f0fdf4;color:#166534">⬅️ Transição defensiva</span></td>
+              <td>Imediatamente ao perder a bola</td>
+              <td>Preparo físico, reação rápida</td>
+              <td>Se demorar, o adversário ataca em vantagem</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ATIVIDADE -->
+    <section id="atividade" class="section">
+      <div class="section-header">
+        <div class="section-icon">✏️</div>
+        <div class="section-title">Atividade</div>
+      </div>
+      <div class="activity-card">
+        <p class="activity-intro">
+          Assista a um jogo de futebol — ao vivo, na TV ou em vídeo — e tente identificar as estratégias que os times
+          utilizam. Marque os itens abaixo conforme for observando!
+        </p>
+        <ul class="task-list" id="tasks">
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Identifiquei se algum time tentou manter a posse de bola por longos períodos.</span>
+          </li>
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Observei se algum time usou o contra-ataque — defendendo atrás e saindo
+              rápido.</span>
+          </li>
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Percebi momentos de pressão alta, com vários jogadores pressionando o
+              adversário.</span>
+          </li>
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Notei a marcação individual ou por zona dos defensores durante o jogo.</span>
+          </li>
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Identifiquei a transição ofensiva: um time saiu rapidamente para o ataque após
+              recuperar a bola.</span>
+          </li>
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Observei a transição defensiva: um time se reorganizou rapidamente ao perder a
+              bola.</span>
+          </li>
+        </ul>
+        <div class="progress-wrap">
+          <div class="progress-label">
+            <span>Estratégias identificadas</span>
+            <span id="progress-count">0 / 6</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
         </div>
       </div>
+    </section>
 
-    </div>
-  </section>
-
-  <!-- COMPARATIVO -->
-  <section id="comparativo" class="section">
-    <div class="section-header">
-      <div class="section-icon">📊</div>
-      <div class="section-title">Comparativo das Estratégias</div>
-    </div>
-    <div class="compare-table">
-      <table>
-        <thead>
-          <tr>
-            <th>Estratégia</th>
-            <th>Quando usar</th>
-            <th>Exige</th>
-            <th>Risco</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><span class="strat-badge" style="background:#e8f5e9;color:#1a6b2e">🔵 Posse de bola</span></td>
-            <td>Quando o time tem qualidade técnica superior</td>
-            <td>Técnica, posicionamento, passes curtos</td>
-            <td>Pode não finalizar e sofrer contra-ataque</td>
-          </tr>
-          <tr>
-            <td><span class="strat-badge" style="background:#fff5e6;color:#b45309">⚡ Contra-ataque</span></td>
-            <td>Ao enfrentar times mais fortes</td>
-            <td>Velocidade, jogadores rápidos, passes longos</td>
-            <td>Fica exposto se o passe longo errar</td>
-          </tr>
-          <tr>
-            <td><span class="strat-badge" style="background:#fce8e8;color:#c0392b">🔴 Pressão alta</span></td>
-            <td>Para forçar erros do adversário no campo dele</td>
-            <td>Muito preparo físico e organização</td>
-            <td>Cansa rapidamente os jogadores</td>
-          </tr>
-          <tr>
-            <td><span class="strat-badge" style="background:#f0eeff;color:#5b21b6">🔒 Marcação</span></td>
-            <td>Para neutralizar o melhor jogador adversário</td>
-            <td>Disciplina, concentração, comunicação</td>
-            <td>Marcação individual pode abrir espaços</td>
-          </tr>
-          <tr>
-            <td><span class="strat-badge" style="background:#e6f4ff;color:#1d4ed8">➡️ Transição ofensiva</span></td>
-            <td>Logo após recuperar a bola</td>
-            <td>Velocidade de decisão, passes rápidos</td>
-            <td>Precipitação pode desperdiçar a oportunidade</td>
-          </tr>
-          <tr>
-            <td><span class="strat-badge" style="background:#f0fdf4;color:#166534">⬅️ Transição defensiva</span></td>
-            <td>Imediatamente ao perder a bola</td>
-            <td>Preparo físico, reação rápida</td>
-            <td>Se demorar, o adversário ataca em vantagem</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <!-- ATIVIDADE -->
-  <section id="atividade" class="section">
-    <div class="section-header">
-      <div class="section-icon">✏️</div>
-      <div class="section-title">Atividade</div>
-    </div>
-    <div class="activity-card">
-      <p class="activity-intro">
-        Assista a um jogo de futebol — ao vivo, na TV ou em vídeo — e tente identificar as estratégias que os times utilizam. Marque os itens abaixo conforme for observando!
-      </p>
-      <ul class="task-list" id="tasks">
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Identifiquei se algum time tentou manter a posse de bola por longos períodos.</span>
-        </li>
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Observei se algum time usou o contra-ataque — defendendo atrás e saindo rápido.</span>
-        </li>
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Percebi momentos de pressão alta, com vários jogadores pressionando o adversário.</span>
-        </li>
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Notei a marcação individual ou por zona dos defensores durante o jogo.</span>
-        </li>
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Identifiquei a transição ofensiva: um time saiu rapidamente para o ataque após recuperar a bola.</span>
-        </li>
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Observei a transição defensiva: um time se reorganizou rapidamente ao perder a bola.</span>
-        </li>
-      </ul>
-      <div class="progress-wrap">
-        <div class="progress-label">
-          <span>Estratégias identificadas</span>
-          <span id="progress-count">0 / 6</span>
-        </div>
-        <div class="progress-bar">
-          <div class="progress-fill" id="progress-fill"></div>
-        </div>
+    <!-- QUIZ -->
+    <section id="quiz" class="section">
+      <div class="section-header">
+        <div class="section-icon">❓</div>
+        <div class="section-title">Quiz Rápido</div>
       </div>
-    </div>
-  </section>
+      <div class="quiz-wrap">
 
-  <!-- QUIZ -->
-  <section id="quiz" class="section">
-    <div class="section-header">
-      <div class="section-icon">❓</div>
-      <div class="section-title">Quiz Rápido</div>
-    </div>
-    <div class="quiz-wrap">
-
-      <div class="question-card">
-        <div class="question-num">Pergunta 01</div>
-        <div class="question-text">Qual estratégia tem como objetivo manter a bola o maior tempo possível para controlar o ritmo do jogo?</div>
-        <div class="options" id="q1">
-          <button class="opt" onclick="answer('q1',this,false,'A posse de bola é a estratégia de manter a bola e controlar o jogo com passes.')">Pressão alta</button>
-          <button class="opt" onclick="answer('q1',this,true,'Correto! A posse de bola visa manter a bola e ditar o ritmo da partida, desgastando o adversário.')">Posse de bola</button>
-          <button class="opt" onclick="answer('q1',this,false,'A posse de bola é a estratégia de manter a bola e controlar o jogo com passes.')">Contra-ataque</button>
-          <button class="opt" onclick="answer('q1',this,false,'A posse de bola é a estratégia de manter a bola e controlar o jogo com passes.')">Transição defensiva</button>
+        <div class="question-card">
+          <div class="question-num">Pergunta 01</div>
+          <div class="question-text">Qual estratégia tem como objetivo manter a bola o maior tempo possível para
+            controlar o ritmo do jogo?</div>
+          <div class="options" id="q1">
+            <button class="opt"
+              onclick="answer('q1',this,false,'A posse de bola é a estratégia de manter a bola e controlar o jogo com passes.')">Pressão
+              alta</button>
+            <button class="opt"
+              onclick="answer('q1',this,true,'Correto! A posse de bola visa manter a bola e ditar o ritmo da partida, desgastando o adversário.')">Posse
+              de bola</button>
+            <button class="opt"
+              onclick="answer('q1',this,false,'A posse de bola é a estratégia de manter a bola e controlar o jogo com passes.')">Contra-ataque</button>
+            <button class="opt"
+              onclick="answer('q1',this,false,'A posse de bola é a estratégia de manter a bola e controlar o jogo com passes.')">Transição
+              defensiva</button>
+          </div>
+          <div class="feedback" id="q1-fb"></div>
         </div>
-        <div class="feedback" id="q1-fb"></div>
-      </div>
 
-      <div class="question-card">
-        <div class="question-num">Pergunta 02</div>
-        <div class="question-text">Um time se defende com muitos jogadores atrás e, ao recuperar a bola, sai rapidamente com jogadores velozes. Qual estratégia é essa?</div>
-        <div class="options" id="q2">
-          <button class="opt" onclick="answer('q2',this,false,'Essa é a definição clássica de contra-ataque.')">Posse de bola</button>
-          <button class="opt" onclick="answer('q2',this,false,'Essa é a definição clássica de contra-ataque.')">Marcação individual</button>
-          <button class="opt" onclick="answer('q2',this,true,'Correto! O contra-ataque consiste em defender com muitos jogadores e explorar os espaços deixados pelo adversário ao atacar.')">Contra-ataque</button>
-          <button class="opt" onclick="answer('q2',this,false,'Essa é a definição clássica de contra-ataque.')">Pressão alta</button>
+        <div class="question-card">
+          <div class="question-num">Pergunta 02</div>
+          <div class="question-text">Um time se defende com muitos jogadores atrás e, ao recuperar a bola, sai
+            rapidamente com jogadores velozes. Qual estratégia é essa?</div>
+          <div class="options" id="q2">
+            <button class="opt" onclick="answer('q2',this,false,'Essa é a definição clássica de contra-ataque.')">Posse
+              de bola</button>
+            <button class="opt"
+              onclick="answer('q2',this,false,'Essa é a definição clássica de contra-ataque.')">Marcação
+              individual</button>
+            <button class="opt"
+              onclick="answer('q2',this,true,'Correto! O contra-ataque consiste em defender com muitos jogadores e explorar os espaços deixados pelo adversário ao atacar.')">Contra-ataque</button>
+            <button class="opt"
+              onclick="answer('q2',this,false,'Essa é a definição clássica de contra-ataque.')">Pressão alta</button>
+          </div>
+          <div class="feedback" id="q2-fb"></div>
         </div>
-        <div class="feedback" id="q2-fb"></div>
-      </div>
 
-      <div class="question-card">
-        <div class="question-num">Pergunta 03</div>
-        <div class="question-text">O momento em que um time perde a bola e precisa se reorganizar rapidamente para defender é chamado de:</div>
-        <div class="options" id="q3">
-          <button class="opt" onclick="answer('q3',this,false,'Transição defensiva é a reorganização imediata para defender ao perder a bola.')">Transição ofensiva</button>
-          <button class="opt" onclick="answer('q3',this,false,'Transição defensiva é a reorganização imediata para defender ao perder a bola.')">Pressão alta</button>
-          <button class="opt" onclick="answer('q3',this,false,'Transição defensiva é a reorganização imediata para defender ao perder a bola.')">Marcação por zona</button>
-          <button class="opt" onclick="answer('q3',this,true,'Correto! A transição defensiva é o momento de reação imediata ao perder a bola, voltando rapidamente para a posição defensiva.')">Transição defensiva</button>
+        <div class="question-card">
+          <div class="question-num">Pergunta 03</div>
+          <div class="question-text">O momento em que um time perde a bola e precisa se reorganizar rapidamente para
+            defender é chamado de:</div>
+          <div class="options" id="q3">
+            <button class="opt"
+              onclick="answer('q3',this,false,'Transição defensiva é a reorganização imediata para defender ao perder a bola.')">Transição
+              ofensiva</button>
+            <button class="opt"
+              onclick="answer('q3',this,false,'Transição defensiva é a reorganização imediata para defender ao perder a bola.')">Pressão
+              alta</button>
+            <button class="opt"
+              onclick="answer('q3',this,false,'Transição defensiva é a reorganização imediata para defender ao perder a bola.')">Marcação
+              por zona</button>
+            <button class="opt"
+              onclick="answer('q3',this,true,'Correto! A transição defensiva é o momento de reação imediata ao perder a bola, voltando rapidamente para a posição defensiva.')">Transição
+              defensiva</button>
+          </div>
+          <div class="feedback" id="q3-fb"></div>
         </div>
-        <div class="feedback" id="q3-fb"></div>
-      </div>
 
-      <div class="question-card">
-        <div class="question-num">Pergunta 04</div>
-        <div class="question-text">Qual estratégia exige MAIS preparo físico dos jogadores por ser muito intensa e desgastante?</div>
-        <div class="options" id="q4">
-          <button class="opt" onclick="answer('q4',this,false,'A pressão alta exige enorme condicionamento físico, pois os jogadores correm muito para pressionar o adversário.')">Posse de bola</button>
-          <button class="opt" onclick="answer('q4',this,false,'A pressão alta exige enorme condicionamento físico, pois os jogadores correm muito para pressionar o adversário.')">Marcação individual</button>
-          <button class="opt" onclick="answer('q4',this,true,'Correto! A pressão alta é extremamente desgastante, pois os jogadores precisam pressionar intensamente logo após perder a bola.')">Pressão alta</button>
-          <button class="opt" onclick="answer('q4',this,false,'A pressão alta exige enorme condicionamento físico, pois os jogadores correm muito para pressionar o adversário.')">Contra-ataque</button>
+        <div class="question-card">
+          <div class="question-num">Pergunta 04</div>
+          <div class="question-text">Qual estratégia exige MAIS preparo físico dos jogadores por ser muito intensa e
+            desgastante?</div>
+          <div class="options" id="q4">
+            <button class="opt"
+              onclick="answer('q4',this,false,'A pressão alta exige enorme condicionamento físico, pois os jogadores correm muito para pressionar o adversário.')">Posse
+              de bola</button>
+            <button class="opt"
+              onclick="answer('q4',this,false,'A pressão alta exige enorme condicionamento físico, pois os jogadores correm muito para pressionar o adversário.')">Marcação
+              individual</button>
+            <button class="opt"
+              onclick="answer('q4',this,true,'Correto! A pressão alta é extremamente desgastante, pois os jogadores precisam pressionar intensamente logo após perder a bola.')">Pressão
+              alta</button>
+            <button class="opt"
+              onclick="answer('q4',this,false,'A pressão alta exige enorme condicionamento físico, pois os jogadores correm muito para pressionar o adversário.')">Contra-ataque</button>
+          </div>
+          <div class="feedback" id="q4-fb"></div>
         </div>
-        <div class="feedback" id="q4-fb"></div>
-      </div>
 
-      <div class="question-card">
-        <div class="question-num">Pergunta 05</div>
-        <div class="question-text">Na marcação por zona, como o defensor decide a qual jogador adversário cobrir?</div>
-        <div class="options" id="q5">
-          <button class="opt" onclick="answer('q5',this,false,'Na marcação por zona, o defensor cobre uma região do campo, não um jogador específico.')">Ele segue o mesmo jogador adversário por todo o campo</button>
-          <button class="opt" onclick="answer('q5',this,true,'Correto! Na marcação por zona, o defensor é responsável por uma área do campo e cobre qualquer adversário que entrar nessa zona.')">Ele cobre qualquer adversário que entrar em sua região do campo</button>
-          <button class="opt" onclick="answer('q5',this,false,'Na marcação por zona, o defensor cobre uma região do campo, não um jogador específico.')">Ele pressiona o adversário somente dentro da grande área</button>
-          <button class="opt" onclick="answer('q5',this,false,'Na marcação por zona, o defensor cobre uma região do campo, não um jogador específico.')">Ele cobre apenas o melhor jogador adversário</button>
+        <div class="question-card">
+          <div class="question-num">Pergunta 05</div>
+          <div class="question-text">Na marcação por zona, como o defensor decide a qual jogador adversário cobrir?
+          </div>
+          <div class="options" id="q5">
+            <button class="opt"
+              onclick="answer('q5',this,false,'Na marcação por zona, o defensor cobre uma região do campo, não um jogador específico.')">Ele
+              segue o mesmo jogador adversário por todo o campo</button>
+            <button class="opt"
+              onclick="answer('q5',this,true,'Correto! Na marcação por zona, o defensor é responsável por uma área do campo e cobre qualquer adversário que entrar nessa zona.')">Ele
+              cobre qualquer adversário que entrar em sua região do campo</button>
+            <button class="opt"
+              onclick="answer('q5',this,false,'Na marcação por zona, o defensor cobre uma região do campo, não um jogador específico.')">Ele
+              pressiona o adversário somente dentro da grande área</button>
+            <button class="opt"
+              onclick="answer('q5',this,false,'Na marcação por zona, o defensor cobre uma região do campo, não um jogador específico.')">Ele
+              cobre apenas o melhor jogador adversário</button>
+          </div>
+          <div class="feedback" id="q5-fb"></div>
         </div>
-        <div class="feedback" id="q5-fb"></div>
+
+        <div class="score-card" id="score-card">
+          <div style="font-size:40px;margin-bottom:.5rem">🏆</div>
+          <div class="score-num" id="score-num">0/5</div>
+          <div class="score-label">respostas corretas</div>
+          <div class="score-msg" id="score-msg"></div>
+        </div>
+
       </div>
+    </section>
 
-      <div class="score-card" id="score-card">
-        <div style="font-size:40px;margin-bottom:.5rem">🏆</div>
-        <div class="score-num" id="score-num">0/5</div>
-        <div class="score-label">respostas corretas</div>
-        <div class="score-msg" id="score-msg"></div>
-      </div>
+  </div>
 
-    </div>
-  </section>
-
-</div>
-
-<script src="../js/aula6_estrategias.js"></script>
+  <script src="../js/aula6_estrategias.js"></script>
 
 
   <a href="../index.html" class="btn-voltar">⬅ Voltar</a>
 </body>
+
 </html>

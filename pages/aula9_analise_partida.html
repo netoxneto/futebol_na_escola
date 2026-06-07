@@ -1,482 +1,578 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Aula 9 – Como Analisar uma Partida</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="../css/aula9_analise_partida.css"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aula 9 – Como Analisar uma Partida</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="../css/aula9_analise_partida.css" />
 </head>
+
 <body>
 
-<div class="hero">
-  <div class="hero-inner">
-    <span class="hero-badge">Educação Física · Aula 9</span>
-    <h1>COMO ANALISAR<br><span>UMA PARTIDA</span></h1>
-    <p class="hero-desc">Aprenda a assistir futebol de forma crítica — além do placar, existe um jogo inteiro para ler.</p>
-    <div class="hero-stats">
-      <div class="hero-stat">
-        <div class="val">4</div>
-        <div class="lbl">indicadores-chave</div>
-      </div>
-      <div class="hero-stat">
-        <div class="val">90</div>
-        <div class="lbl">min para observar</div>
-      </div>
-      <div class="hero-stat">
-        <div class="val">+</div>
-        <div class="lbl">olhar crítico</div>
+  <div class="hero">
+    <div class="hero-inner">
+      <span class="hero-badge">Educação Física · Aula 9</span>
+      <h1>COMO ANALISAR<br><span>UMA PARTIDA</span></h1>
+      <p class="hero-desc">Aprenda a assistir futebol de forma crítica — além do placar, existe um jogo inteiro para
+        ler.</p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="val">4</div>
+          <div class="lbl">indicadores-chave</div>
+        </div>
+        <div class="hero-stat">
+          <div class="val">90</div>
+          <div class="lbl">min para observar</div>
+        </div>
+        <div class="hero-stat">
+          <div class="val">+</div>
+          <div class="lbl">olhar crítico</div>
+        </div>
       </div>
     </div>
+    <div class="hero-ball">🔍</div>
+
+    <nav class="nav-tabs">
+      <button class="nav-tab active" onclick="showSection('objetivos', event)">🎯 Objetivos</button>
+      <button class="nav-tab" onclick="showSection('conteudo', event)">📖 Conteúdo</button>
+      <button class="nav-tab" onclick="showSection('indicadores', event)">📊 Indicadores</button>
+      <button class="nav-tab" onclick="showSection('ficha', event)">📝 Ficha</button>
+      <button class="nav-tab" onclick="showSection('atividade', event)">✏️ Atividade</button>
+      <button class="nav-tab" onclick="showSection('quiz', event)">❓ Quiz</button>
+    </nav>
   </div>
-  <div class="hero-ball">🔍</div>
 
-  <nav class="nav-tabs">
-    <button class="nav-tab active" onclick="showSection('objetivos', event)">🎯 Objetivos</button>
-    <button class="nav-tab" onclick="showSection('conteudo', event)">📖 Conteúdo</button>
-    <button class="nav-tab" onclick="showSection('indicadores', event)">📊 Indicadores</button>
-    <button class="nav-tab" onclick="showSection('ficha', event)">📝 Ficha</button>
-    <button class="nav-tab" onclick="showSection('atividade', event)">✏️ Atividade</button>
-    <button class="nav-tab" onclick="showSection('quiz', event)">❓ Quiz</button>
-  </nav>
-</div>
+  <div class="container">
 
-<div class="container">
-
-  <!-- OBJETIVOS -->
-  <section id="objetivos" class="section active">
-    <div class="section-header">
-      <div class="section-icon">🎯</div>
-      <div class="section-title">Objetivos da Aula</div>
-    </div>
-    <div class="obj-grid">
-      <div class="obj-card">
-        <div class="obj-num">01</div>
-        <div class="obj-text">Desenvolver o <strong>olhar crítico</strong> para assistir futebol além do resultado final.</div>
+    <!-- OBJETIVOS -->
+    <section id="objetivos" class="section active">
+      <div class="section-header">
+        <div class="section-icon">🎯</div>
+        <div class="section-title">Objetivos da Aula</div>
       </div>
-      <div class="obj-card">
-        <div class="obj-num">02</div>
-        <div class="obj-text">Identificar os <strong>quatro indicadores</strong> fundamentais de análise de uma partida.</div>
+      <div class="obj-grid">
+        <div class="obj-card">
+          <div class="obj-num">01</div>
+          <div class="obj-text">Desenvolver o <strong>olhar crítico</strong> para assistir futebol além do resultado
+            final.</div>
+        </div>
+        <div class="obj-card">
+          <div class="obj-num">02</div>
+          <div class="obj-text">Identificar os <strong>quatro indicadores</strong> fundamentais de análise de uma
+            partida.</div>
+        </div>
+        <div class="obj-card">
+          <div class="obj-num">03</div>
+          <div class="obj-text">Produzir um <strong>resumo analítico</strong> de uma partida com base em critérios
+            objetivos.</div>
+        </div>
       </div>
-      <div class="obj-card">
-        <div class="obj-num">03</div>
-        <div class="obj-text">Produzir um <strong>resumo analítico</strong> de uma partida com base em critérios objetivos.</div>
+    </section>
+
+    <!-- CONTEÚDO -->
+    <section id="conteudo" class="section">
+      <div class="section-header">
+        <div class="section-icon">📖</div>
+        <div class="section-title">Conteúdo</div>
       </div>
-    </div>
-  </section>
+      <div class="content-list">
 
-  <!-- CONTEÚDO -->
-  <section id="conteudo" class="section">
-    <div class="section-header">
-      <div class="section-icon">📖</div>
-      <div class="section-title">Conteúdo</div>
-    </div>
-    <div class="content-list">
-
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon">🔵</div>
-            <div class="content-title">Posse de bola</div>
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon">🔵</div>
+              <div class="content-title">Posse de bola</div>
+            </div>
+            <span class="content-arrow">▾</span>
           </div>
-          <span class="content-arrow">▾</span>
-        </div>
-        <div class="content-body">
-          <p>A <strong>posse de bola</strong> indica qual time domina o controle da partida. Uma equipe com mais posse geralmente dita o ritmo do jogo, obriga o adversário a se defender e cria mais situações de ataque. No entanto, ter mais posse não garante vitória — times podem jogar com posse baixa e ser muito eficientes no contra-ataque. Observe <em>onde</em> cada time tem a bola: na defesa, no meio-campo ou no campo adversário.</p>
-          <span class="tag">Domínio do jogo</span>
-        </div>
-      </div>
-
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon">⚡</div>
-            <div class="content-title">Criação de chances</div>
-          </div>
-          <span class="content-arrow">▾</span>
-        </div>
-        <div class="content-body">
-          <p>Uma <strong>chance de gol</strong> é qualquer situação em que um jogador consegue finalizar ou está em posição privilegiada de atacar o gol adversário. Analistas profissionais usam a métrica <em>xG (gols esperados)</em> para medir a qualidade das chances. Ao assistir, observe: os passes decisivos foram curtos ou longos? O time chegou pela lateral ou pelo centro? Quantas finalizações vieram de dentro da área?</p>
-          <span class="tag">Qualidade ofensiva</span>
-        </div>
-      </div>
-
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon">🎯</div>
-            <div class="content-title">Finalizações</div>
-          </div>
-          <span class="content-arrow">▾</span>
-        </div>
-        <div class="content-body">
-          <p>Finalizar é o momento em que o jogador chuta ou cabeceia em direção ao gol. Observe a <strong>quantidade</strong> de finalizações, mas também a <strong>qualidade</strong>: quantas foram no alvo? Quantas saíram por cima ou pela linha lateral? A eficiência de finalização — gols marcados divididos pelo número de chutes — revela o aproveitamento real de cada time. Um time pode chutar mais e perder; outro chuta menos, mas com mais precisão.</p>
-          <span class="tag">Eficiência atacante</span>
-        </div>
-      </div>
-
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon">🛡️</div>
-            <div class="content-title">Organização defensiva</div>
-          </div>
-          <span class="content-arrow">▾</span>
-        </div>
-        <div class="content-body">
-          <p>Analisar a defesa é tão importante quanto o ataque. Observe se o time defende em <strong>bloco baixo</strong> (próximo ao próprio gol), <strong>bloco médio</strong> ou com <strong>pressão alta</strong> (pressionando o adversário no campo dele). Veja como os jogadores se organizam sem a bola: há linha defensiva compacta? O time recupera a bola rapidamente após perdê-la (pressão imediata)? Quantas jogadas o adversário conseguiu construir com tranquilidade?</p>
-          <span class="tag">Estrutura defensiva</span>
-        </div>
-      </div>
-
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon">📋</div>
-            <div class="content-title">Como montar um resumo analítico</div>
-          </div>
-          <span class="content-arrow">▾</span>
-        </div>
-        <div class="content-body">
-          <p>Um bom resumo analítico vai além do placar. Estruture em três partes: <strong>(1) Contexto</strong> — times, competição, placar e destaques individuais; <strong>(2) Análise</strong> — como cada time se comportou nos quatro indicadores (posse, chances, finalizações, defesa); <strong>(3) Conclusão</strong> — o resultado foi justo? Qual time dominou o jogo? O que cada equipe pode melhorar? Use dados e observações para justificar sua opinião.</p>
-          <span class="tag">Escrita analítica</span>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- INDICADORES VISUAIS -->
-  <section id="indicadores" class="section">
-    <div class="section-header">
-      <div class="section-icon">📊</div>
-      <div class="section-title">Os 4 Indicadores</div>
-    </div>
-
-    <div class="indicators-grid">
-      <div class="indicator-card">
-        <div class="indicator-emoji">🔵</div>
-        <div class="indicator-label">Posse de bola</div>
-        <div class="indicator-desc">Quem controla o ritmo e o território do jogo</div>
-      </div>
-      <div class="indicator-card">
-        <div class="indicator-emoji">⚡</div>
-        <div class="indicator-label">Criação de chances</div>
-        <div class="indicator-desc">Quem gera mais situações perigosas de gol</div>
-      </div>
-      <div class="indicator-card">
-        <div class="indicator-emoji">🎯</div>
-        <div class="indicator-label">Finalizações</div>
-        <div class="indicator-desc">Quem chuta mais e com maior precisão</div>
-      </div>
-      <div class="indicator-card">
-        <div class="indicator-emoji">🛡️</div>
-        <div class="indicator-label">Defesa</div>
-        <div class="indicator-desc">Como cada time se organiza sem a bola</div>
-      </div>
-    </div>
-
-    <!-- SVG comparativo entre dois estilos de jogo -->
-    <div style="background:var(--white);border:1px solid var(--gray-200);border-radius:var(--radius-lg);padding:1.5rem;">
-      <svg viewBox="0 0 620 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;border-radius:8px;">
-        <defs>
-          <pattern id="pitch" x="0" y="0" width="40" height="300" patternUnits="userSpaceOnUse">
-            <rect x="0" y="0" width="20" height="300" fill="#339944"/>
-          </pattern>
-        </defs>
-        <!-- campo -->
-        <rect width="620" height="300" fill="#2d8a3e" rx="10"/>
-        <rect width="620" height="300" fill="url(#pitch)" rx="10" opacity=".3"/>
-        <rect x="18" y="18" width="584" height="264" fill="none" stroke="white" stroke-width="2" rx="2"/>
-        <line x1="310" y1="18" x2="310" y2="282" stroke="white" stroke-width="2" stroke-dasharray="6,4"/>
-
-        <!-- ── TIME A: posse alta, ataque elaborado ── -->
-        <!-- label -->
-        <rect x="28" y="26" width="130" height="22" fill="rgba(30,64,175,0.85)" rx="6"/>
-        <text x="93" y="41" text-anchor="middle" font-size="11" fill="white" font-family="DM Sans,sans-serif" font-weight="600">🔵 Time A – Posse alta</text>
-
-        <!-- jogadores espalhados no campo (posse) -->
-        <!-- goleiro -->
-        <circle cx="40" cy="150" r="13" fill="#7c3aed" stroke="white" stroke-width="1.5"/>
-        <text x="40" y="155" text-anchor="middle" font-size="9" fill="white" font-family="DM Sans,sans-serif">GK</text>
-        <!-- zagueiros -->
-        <circle cx="80" cy="120" r="12" fill="#1e40af" stroke="white" stroke-width="1.5"/>
-        <circle cx="80" cy="180" r="12" fill="#1e40af" stroke="white" stroke-width="1.5"/>
-        <!-- meios -->
-        <circle cx="140" cy="100" r="12" fill="#1e40af" stroke="white" stroke-width="1.5"/>
-        <circle cx="140" cy="150" r="12" fill="#1e40af" stroke="white" stroke-width="1.5"/>
-        <circle cx="140" cy="200" r="12" fill="#1e40af" stroke="white" stroke-width="1.5"/>
-        <!-- atacantes -->
-        <circle cx="210" cy="110" r="12" fill="#1e40af" stroke="white" stroke-width="1.5"/>
-        <circle cx="220" cy="150" r="12" fill="#1e40af" stroke="white" stroke-width="1.5"/>
-        <circle cx="210" cy="190" r="12" fill="#1e40af" stroke="white" stroke-width="1.5"/>
-        <!-- bola -->
-        <circle cx="255" cy="148" r="8" fill="white" stroke="#ccc" stroke-width="1"/>
-        <!-- seta de ataque -->
-        <line x1="263" y1="148" x2="290" y2="148" stroke="#4ade80" stroke-width="2.5" stroke-dasharray="4,3" marker-end="url(#arrowG)"/>
-
-        <!-- posse bar -->
-        <text x="60" y="268" text-anchor="middle" font-size="10" fill="rgba(255,255,255,.7)" font-family="DM Sans,sans-serif">Posse: 65%</text>
-        <rect x="26" y="273" width="168" height="6" rx="3" fill="rgba(255,255,255,.2)"/>
-        <rect x="26" y="273" width="109" height="6" rx="3" fill="#4ade80"/>
-
-        <!-- ── TIME B: contra-ataque, bloco baixo ── -->
-        <rect x="462" y="26" width="148" height="22" fill="rgba(220,38,38,0.85)" rx="6"/>
-        <text x="536" y="41" text-anchor="middle" font-size="11" fill="white" font-family="DM Sans,sans-serif" font-weight="600">🔴 Time B – Contra-ataque</text>
-
-        <!-- bloco defensivo compacto -->
-        <circle cx="580" cy="150" r="13" fill="#7c3aed" stroke="white" stroke-width="1.5"/>
-        <text x="580" y="155" text-anchor="middle" font-size="9" fill="white" font-family="DM Sans,sans-serif">GK</text>
-        <circle cx="530" cy="125" r="12" fill="#dc2626" stroke="white" stroke-width="1.5"/>
-        <circle cx="530" cy="175" r="12" fill="#dc2626" stroke="white" stroke-width="1.5"/>
-        <circle cx="490" cy="110" r="12" fill="#dc2626" stroke="white" stroke-width="1.5"/>
-        <circle cx="490" cy="150" r="12" fill="#dc2626" stroke="white" stroke-width="1.5"/>
-        <circle cx="490" cy="190" r="12" fill="#dc2626" stroke="white" stroke-width="1.5"/>
-        <!-- atacante isolado para contra -->
-        <circle cx="400" cy="148" r="12" fill="#dc2626" stroke="white" stroke-width="1.5"/>
-        <text x="400" y="153" text-anchor="middle" font-size="8" fill="white" font-family="DM Sans,sans-serif">ATK</text>
-        <!-- seta contra-ataque -->
-        <defs>
-          <marker id="arrowG" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto">
-            <path d="M0,0 L7,3.5 L0,7 Z" fill="#4ade80"/>
-          </marker>
-          <marker id="arrowR" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto">
-            <path d="M0,0 L7,3.5 L0,7 Z" fill="#f87171"/>
-          </marker>
-        </defs>
-        <line x1="412" y1="148" x2="370" y2="148" stroke="#f87171" stroke-width="2.5" stroke-dasharray="4,3" marker-end="url(#arrowR)"/>
-
-        <!-- posse bar B -->
-        <text x="536" y="268" text-anchor="middle" font-size="10" fill="rgba(255,255,255,.7)" font-family="DM Sans,sans-serif">Posse: 35%</text>
-        <rect x="426" y="273" width="168" height="6" rx="3" fill="rgba(255,255,255,.2)"/>
-        <rect x="426" y="273" width="58" height="6" rx="3" fill="#f87171"/>
-
-        <!-- linha central label -->
-        <text x="310" y="295" text-anchor="middle" font-size="9" fill="rgba(255,255,255,.45)" font-family="DM Sans,sans-serif">dois estilos de jogo, um mesmo campo</text>
-      </svg>
-
-      <p style="font-size:13px;color:var(--gray-600);margin-top:1rem;line-height:1.6;">
-        O diagrama compara dois estilos opostos. O <strong>Time A</strong> domina a posse e constrói o ataque com muitos passes — analise onde a bola circula. O <strong>Time B</strong> defende em bloco compacto e usa o contra-ataque — analise a velocidade da transição defesa-ataque.
-      </p>
-    </div>
-  </section>
-
-  <!-- FICHA DE ANÁLISE -->
-  <section id="ficha" class="section">
-    <div class="section-header">
-      <div class="section-icon">📝</div>
-      <div class="section-title">Ficha de Análise</div>
-    </div>
-    <div class="ficha-wrap">
-      <p class="ficha-intro">Preencha a ficha enquanto assiste à partida. Use-a como base para escrever o seu resumo analítico.</p>
-
-      <div class="ficha-row">
-        <div class="ficha-field">
-          <span class="ficha-label">Time da Casa</span>
-          <input class="ficha-input" type="text" placeholder="Ex: Flamengo" id="f-casa"/>
-        </div>
-        <div class="ficha-field">
-          <span class="ficha-label">Time Visitante</span>
-          <input class="ficha-input" type="text" placeholder="Ex: Palmeiras" id="f-visit"/>
-        </div>
-      </div>
-
-      <div class="ficha-row">
-        <div class="ficha-field">
-          <span class="ficha-label">Placar Final</span>
-          <input class="ficha-input" type="text" placeholder="Ex: 2 × 1" id="f-placar"/>
-        </div>
-        <div class="ficha-field">
-          <span class="ficha-label">Competição</span>
-          <input class="ficha-input" type="text" placeholder="Ex: Campeonato Brasileiro" id="f-comp"/>
-        </div>
-      </div>
-
-      <div class="ficha-row">
-        <div class="ficha-field full">
-          <span class="ficha-label">Quem dominou a posse de bola?</span>
-          <input class="ficha-input" type="text" placeholder="Descreva o controle territorial de cada time" id="f-posse"/>
-        </div>
-      </div>
-
-      <div class="ficha-row">
-        <div class="ficha-field full">
-          <span class="ficha-label">Quem criou mais chances de gol?</span>
-          <input class="ficha-input" type="text" placeholder="Cite jogadas perigosas e como foram construídas" id="f-chances"/>
-        </div>
-      </div>
-
-      <div class="ficha-row">
-        <div class="ficha-field full">
-          <span class="ficha-label">Como foi a finalização de cada time?</span>
-          <input class="ficha-input" type="text" placeholder="Quantidade, qualidade e precisão dos chutes" id="f-final"/>
-        </div>
-      </div>
-
-      <div class="ficha-row">
-        <div class="ficha-field full">
-          <span class="ficha-label">Como cada time se defendeu?</span>
-          <textarea class="ficha-input" rows="3" placeholder="Bloco baixo, médio ou pressão alta? Time compacto ou com espaços?" id="f-defesa"></textarea>
-        </div>
-      </div>
-
-      <div class="ficha-row">
-        <div class="ficha-field full">
-          <span class="ficha-label">O resultado foi justo?</span>
-          <div class="rating-row" id="justo-row">
-            <button class="rating-btn" onclick="selectRating(this, 'justo-row')">✅ Sim, foi justo</button>
-            <button class="rating-btn" onclick="selectRating(this, 'justo-row')">⚖️ Mais ou menos</button>
-            <button class="rating-btn" onclick="selectRating(this, 'justo-row')">❌ Não foi justo</button>
+          <div class="content-body">
+            <p>A <strong>posse de bola</strong> indica qual time domina o controle da partida. Uma equipe com mais posse
+              geralmente dita o ritmo do jogo, obriga o adversário a se defender e cria mais situações de ataque. No
+              entanto, ter mais posse não garante vitória — times podem jogar com posse baixa e ser muito eficientes no
+              contra-ataque. Observe <em>onde</em> cada time tem a bola: na defesa, no meio-campo ou no campo
+              adversário.</p>
+            <span class="tag">Domínio do jogo</span>
           </div>
         </div>
+
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon">⚡</div>
+              <div class="content-title">Criação de chances</div>
+            </div>
+            <span class="content-arrow">▾</span>
+          </div>
+          <div class="content-body">
+            <p>Uma <strong>chance de gol</strong> é qualquer situação em que um jogador consegue finalizar ou está em
+              posição privilegiada de atacar o gol adversário. Analistas profissionais usam a métrica <em>xG (gols
+                esperados)</em> para medir a qualidade das chances. Ao assistir, observe: os passes decisivos foram
+              curtos ou longos? O time chegou pela lateral ou pelo centro? Quantas finalizações vieram de dentro da
+              área?</p>
+            <span class="tag">Qualidade ofensiva</span>
+          </div>
+        </div>
+
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon">🎯</div>
+              <div class="content-title">Finalizações</div>
+            </div>
+            <span class="content-arrow">▾</span>
+          </div>
+          <div class="content-body">
+            <p>Finalizar é o momento em que o jogador chuta ou cabeceia em direção ao gol. Observe a
+              <strong>quantidade</strong> de finalizações, mas também a <strong>qualidade</strong>: quantas foram no
+              alvo? Quantas saíram por cima ou pela linha lateral? A eficiência de finalização — gols marcados divididos
+              pelo número de chutes — revela o aproveitamento real de cada time. Um time pode chutar mais e perder;
+              outro chuta menos, mas com mais precisão.</p>
+            <span class="tag">Eficiência atacante</span>
+          </div>
+        </div>
+
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon">🛡️</div>
+              <div class="content-title">Organização defensiva</div>
+            </div>
+            <span class="content-arrow">▾</span>
+          </div>
+          <div class="content-body">
+            <p>Analisar a defesa é tão importante quanto o ataque. Observe se o time defende em <strong>bloco
+                baixo</strong> (próximo ao próprio gol), <strong>bloco médio</strong> ou com <strong>pressão
+                alta</strong> (pressionando o adversário no campo dele). Veja como os jogadores se organizam sem a bola:
+              há linha defensiva compacta? O time recupera a bola rapidamente após perdê-la (pressão imediata)? Quantas
+              jogadas o adversário conseguiu construir com tranquilidade?</p>
+            <span class="tag">Estrutura defensiva</span>
+          </div>
+        </div>
+
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon">📋</div>
+              <div class="content-title">Como montar um resumo analítico</div>
+            </div>
+            <span class="content-arrow">▾</span>
+          </div>
+          <div class="content-body">
+            <p>Um bom resumo analítico vai além do placar. Estruture em três partes: <strong>(1) Contexto</strong> —
+              times, competição, placar e destaques individuais; <strong>(2) Análise</strong> — como cada time se
+              comportou nos quatro indicadores (posse, chances, finalizações, defesa); <strong>(3) Conclusão</strong> —
+              o resultado foi justo? Qual time dominou o jogo? O que cada equipe pode melhorar? Use dados e observações
+              para justificar sua opinião.</p>
+            <span class="tag">Escrita analítica</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- INDICADORES VISUAIS -->
+    <section id="indicadores" class="section">
+      <div class="section-header">
+        <div class="section-icon">📊</div>
+        <div class="section-title">Os 4 Indicadores</div>
       </div>
 
-      <div class="ficha-row">
-        <div class="ficha-field full">
-          <span class="ficha-label">Destaque da partida (jogador ou jogada)</span>
-          <input class="ficha-input" type="text" placeholder="Ex: Gol de fora da área no 2º tempo, passe decisivo do meia..." id="f-destaque"/>
+      <div class="indicators-grid">
+        <div class="indicator-card">
+          <div class="indicator-emoji">🔵</div>
+          <div class="indicator-label">Posse de bola</div>
+          <div class="indicator-desc">Quem controla o ritmo e o território do jogo</div>
+        </div>
+        <div class="indicator-card">
+          <div class="indicator-emoji">⚡</div>
+          <div class="indicator-label">Criação de chances</div>
+          <div class="indicator-desc">Quem gera mais situações perigosas de gol</div>
+        </div>
+        <div class="indicator-card">
+          <div class="indicator-emoji">🎯</div>
+          <div class="indicator-label">Finalizações</div>
+          <div class="indicator-desc">Quem chuta mais e com maior precisão</div>
+        </div>
+        <div class="indicator-card">
+          <div class="indicator-emoji">🛡️</div>
+          <div class="indicator-label">Defesa</div>
+          <div class="indicator-desc">Como cada time se organiza sem a bola</div>
         </div>
       </div>
 
-      <div class="ficha-actions">
-        <button class="btn-primary" onclick="salvarFicha()">💾 Salvar ficha</button>
-        <button class="btn-secondary" onclick="limparFicha()">🗑️ Limpar</button>
-      </div>
-      <div class="ficha-saved" id="ficha-saved">✅ Ficha salva! Use estas anotações para escrever seu resumo analítico.</div>
-    </div>
-  </section>
+      <!-- SVG comparativo entre dois estilos de jogo -->
+      <div
+        style="background:var(--white);border:1px solid var(--gray-200);border-radius:var(--radius-lg);padding:1.5rem;">
+        <svg viewBox="0 0 620 300" xmlns="http://www.w3.org/2000/svg"
+          style="width:100%;display:block;border-radius:8px;">
+          <defs>
+            <pattern id="pitch" x="0" y="0" width="40" height="300" patternUnits="userSpaceOnUse">
+              <rect x="0" y="0" width="20" height="300" fill="#339944" />
+            </pattern>
+          </defs>
+          <!-- campo -->
+          <rect width="620" height="300" fill="#2d8a3e" rx="10" />
+          <rect width="620" height="300" fill="url(#pitch)" rx="10" opacity=".3" />
+          <rect x="18" y="18" width="584" height="264" fill="none" stroke="white" stroke-width="2" rx="2" />
+          <line x1="310" y1="18" x2="310" y2="282" stroke="white" stroke-width="2" stroke-dasharray="6,4" />
 
-  <!-- ATIVIDADE -->
-  <section id="atividade" class="section">
-    <div class="section-header">
-      <div class="section-icon">✏️</div>
-      <div class="section-title">Atividade</div>
-    </div>
-    <div class="activity-card">
-      <p class="activity-intro">
-        Assista a uma partida completa e escreva um resumo analítico. Siga os passos abaixo e marque cada etapa concluída!
-      </p>
-      <ul class="task-list" id="tasks">
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Escolhi uma partida para analisar e anotei as informações básicas: times, competição e placar.</span>
-        </li>
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Observei e anotei <strong>quem dominou a posse de bola</strong> e em que região do campo cada time circulou mais.</span>
-        </li>
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Identifiquei <strong>quem criou mais chances</strong> de gol e descrevi como as jogadas foram construídas.</span>
-        </li>
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-task-text">Comparei as <strong>finalizações</strong> de cada time: quantidade, precisão e chutes no alvo.</span>
-        </li>
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Analisei a <strong>defesa de cada time</strong> e o nível de organização sem a bola.</span>
-        </li>
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Escrevi o <strong>resumo analítico completo</strong> com contexto, análise dos indicadores e conclusão pessoal.</span>
-        </li>
-      </ul>
-      <div class="progress-wrap">
-        <div class="progress-label">
-          <span>Progresso</span>
-          <span id="progress-count">0 / 6</span>
+          <!-- ── TIME A: posse alta, ataque elaborado ── -->
+          <!-- label -->
+          <rect x="28" y="26" width="130" height="22" fill="rgba(30,64,175,0.85)" rx="6" />
+          <text x="93" y="41" text-anchor="middle" font-size="11" fill="white" font-family="DM Sans,sans-serif"
+            font-weight="600">🔵 Time A – Posse alta</text>
+
+          <!-- jogadores espalhados no campo (posse) -->
+          <!-- goleiro -->
+          <circle cx="40" cy="150" r="13" fill="#7c3aed" stroke="white" stroke-width="1.5" />
+          <text x="40" y="155" text-anchor="middle" font-size="9" fill="white"
+            font-family="DM Sans,sans-serif">GK</text>
+          <!-- zagueiros -->
+          <circle cx="80" cy="120" r="12" fill="#1e40af" stroke="white" stroke-width="1.5" />
+          <circle cx="80" cy="180" r="12" fill="#1e40af" stroke="white" stroke-width="1.5" />
+          <!-- meios -->
+          <circle cx="140" cy="100" r="12" fill="#1e40af" stroke="white" stroke-width="1.5" />
+          <circle cx="140" cy="150" r="12" fill="#1e40af" stroke="white" stroke-width="1.5" />
+          <circle cx="140" cy="200" r="12" fill="#1e40af" stroke="white" stroke-width="1.5" />
+          <!-- atacantes -->
+          <circle cx="210" cy="110" r="12" fill="#1e40af" stroke="white" stroke-width="1.5" />
+          <circle cx="220" cy="150" r="12" fill="#1e40af" stroke="white" stroke-width="1.5" />
+          <circle cx="210" cy="190" r="12" fill="#1e40af" stroke="white" stroke-width="1.5" />
+          <!-- bola -->
+          <circle cx="255" cy="148" r="8" fill="white" stroke="#ccc" stroke-width="1" />
+          <!-- seta de ataque -->
+          <line x1="263" y1="148" x2="290" y2="148" stroke="#4ade80" stroke-width="2.5" stroke-dasharray="4,3"
+            marker-end="url(#arrowG)" />
+
+          <!-- posse bar -->
+          <text x="60" y="268" text-anchor="middle" font-size="10" fill="rgba(255,255,255,.7)"
+            font-family="DM Sans,sans-serif">Posse: 65%</text>
+          <rect x="26" y="273" width="168" height="6" rx="3" fill="rgba(255,255,255,.2)" />
+          <rect x="26" y="273" width="109" height="6" rx="3" fill="#4ade80" />
+
+          <!-- ── TIME B: contra-ataque, bloco baixo ── -->
+          <rect x="462" y="26" width="148" height="22" fill="rgba(220,38,38,0.85)" rx="6" />
+          <text x="536" y="41" text-anchor="middle" font-size="11" fill="white" font-family="DM Sans,sans-serif"
+            font-weight="600">🔴 Time B – Contra-ataque</text>
+
+          <!-- bloco defensivo compacto -->
+          <circle cx="580" cy="150" r="13" fill="#7c3aed" stroke="white" stroke-width="1.5" />
+          <text x="580" y="155" text-anchor="middle" font-size="9" fill="white"
+            font-family="DM Sans,sans-serif">GK</text>
+          <circle cx="530" cy="125" r="12" fill="#dc2626" stroke="white" stroke-width="1.5" />
+          <circle cx="530" cy="175" r="12" fill="#dc2626" stroke="white" stroke-width="1.5" />
+          <circle cx="490" cy="110" r="12" fill="#dc2626" stroke="white" stroke-width="1.5" />
+          <circle cx="490" cy="150" r="12" fill="#dc2626" stroke="white" stroke-width="1.5" />
+          <circle cx="490" cy="190" r="12" fill="#dc2626" stroke="white" stroke-width="1.5" />
+          <!-- atacante isolado para contra -->
+          <circle cx="400" cy="148" r="12" fill="#dc2626" stroke="white" stroke-width="1.5" />
+          <text x="400" y="153" text-anchor="middle" font-size="8" fill="white"
+            font-family="DM Sans,sans-serif">ATK</text>
+          <!-- seta contra-ataque -->
+          <defs>
+            <marker id="arrowG" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto">
+              <path d="M0,0 L7,3.5 L0,7 Z" fill="#4ade80" />
+            </marker>
+            <marker id="arrowR" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto">
+              <path d="M0,0 L7,3.5 L0,7 Z" fill="#f87171" />
+            </marker>
+          </defs>
+          <line x1="412" y1="148" x2="370" y2="148" stroke="#f87171" stroke-width="2.5" stroke-dasharray="4,3"
+            marker-end="url(#arrowR)" />
+
+          <!-- posse bar B -->
+          <text x="536" y="268" text-anchor="middle" font-size="10" fill="rgba(255,255,255,.7)"
+            font-family="DM Sans,sans-serif">Posse: 35%</text>
+          <rect x="426" y="273" width="168" height="6" rx="3" fill="rgba(255,255,255,.2)" />
+          <rect x="426" y="273" width="58" height="6" rx="3" fill="#f87171" />
+
+          <!-- linha central label -->
+          <text x="310" y="295" text-anchor="middle" font-size="9" fill="rgba(255,255,255,.45)"
+            font-family="DM Sans,sans-serif">dois estilos de jogo, um mesmo campo</text>
+        </svg>
+
+        <p style="font-size:13px;color:var(--gray-600);margin-top:1rem;line-height:1.6;">
+          O diagrama compara dois estilos opostos. O <strong>Time A</strong> domina a posse e constrói o ataque com
+          muitos passes — analise onde a bola circula. O <strong>Time B</strong> defende em bloco compacto e usa o
+          contra-ataque — analise a velocidade da transição defesa-ataque.
+        </p>
+      </div>
+    </section>
+
+    <!-- FICHA DE ANÁLISE -->
+    <section id="ficha" class="section">
+      <div class="section-header">
+        <div class="section-icon">📝</div>
+        <div class="section-title">Ficha de Análise</div>
+      </div>
+      <div class="ficha-wrap">
+        <p class="ficha-intro">Preencha a ficha enquanto assiste à partida. Use-a como base para escrever o seu resumo
+          analítico.</p>
+
+        <div class="ficha-row">
+          <div class="ficha-field">
+            <span class="ficha-label">Time da Casa</span>
+            <input class="ficha-input" type="text" placeholder="Ex: Flamengo" id="f-casa" />
+          </div>
+          <div class="ficha-field">
+            <span class="ficha-label">Time Visitante</span>
+            <input class="ficha-input" type="text" placeholder="Ex: Palmeiras" id="f-visit" />
+          </div>
         </div>
-        <div class="progress-bar">
-          <div class="progress-fill" id="progress-fill"></div>
+
+        <div class="ficha-row">
+          <div class="ficha-field">
+            <span class="ficha-label">Placar Final</span>
+            <input class="ficha-input" type="text" placeholder="Ex: 2 × 1" id="f-placar" />
+          </div>
+          <div class="ficha-field">
+            <span class="ficha-label">Competição</span>
+            <input class="ficha-input" type="text" placeholder="Ex: Campeonato Brasileiro" id="f-comp" />
+          </div>
+        </div>
+
+        <div class="ficha-row">
+          <div class="ficha-field full">
+            <span class="ficha-label">Quem dominou a posse de bola?</span>
+            <input class="ficha-input" type="text" placeholder="Descreva o controle territorial de cada time"
+              id="f-posse" />
+          </div>
+        </div>
+
+        <div class="ficha-row">
+          <div class="ficha-field full">
+            <span class="ficha-label">Quem criou mais chances de gol?</span>
+            <input class="ficha-input" type="text" placeholder="Cite jogadas perigosas e como foram construídas"
+              id="f-chances" />
+          </div>
+        </div>
+
+        <div class="ficha-row">
+          <div class="ficha-field full">
+            <span class="ficha-label">Como foi a finalização de cada time?</span>
+            <input class="ficha-input" type="text" placeholder="Quantidade, qualidade e precisão dos chutes"
+              id="f-final" />
+          </div>
+        </div>
+
+        <div class="ficha-row">
+          <div class="ficha-field full">
+            <span class="ficha-label">Como cada time se defendeu?</span>
+            <textarea class="ficha-input" rows="3"
+              placeholder="Bloco baixo, médio ou pressão alta? Time compacto ou com espaços?" id="f-defesa"></textarea>
+          </div>
+        </div>
+
+        <div class="ficha-row">
+          <div class="ficha-field full">
+            <span class="ficha-label">O resultado foi justo?</span>
+            <div class="rating-row" id="justo-row">
+              <button class="rating-btn" onclick="selectRating(this, 'justo-row')">✅ Sim, foi justo</button>
+              <button class="rating-btn" onclick="selectRating(this, 'justo-row')">⚖️ Mais ou menos</button>
+              <button class="rating-btn" onclick="selectRating(this, 'justo-row')">❌ Não foi justo</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ficha-row">
+          <div class="ficha-field full">
+            <span class="ficha-label">Destaque da partida (jogador ou jogada)</span>
+            <input class="ficha-input" type="text"
+              placeholder="Ex: Gol de fora da área no 2º tempo, passe decisivo do meia..." id="f-destaque" />
+          </div>
+        </div>
+
+        <div class="ficha-actions">
+          <button class="btn-primary" onclick="salvarFicha()">💾 Salvar ficha</button>
+          <button class="btn-secondary" onclick="limparFicha()">🗑️ Limpar</button>
+        </div>
+        <div class="ficha-saved" id="ficha-saved">✅ Ficha salva! Use estas anotações para escrever seu resumo analítico.
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- QUIZ -->
-  <section id="quiz" class="section">
-    <div class="section-header">
-      <div class="section-icon">❓</div>
-      <div class="section-title">Quiz Rápido</div>
-    </div>
-    <div class="quiz-wrap">
-
-      <div class="question-card">
-        <div class="question-num">Pergunta 01</div>
-        <div class="question-text">Um time com 70% de posse de bola necessariamente domina a partida e vai vencer?</div>
-        <div class="options" id="q1">
-          <button class="opt" onclick="answer('q1',this,false,'Posse alta não garante vitória. Times que jogam no contra-ataque podem ter menos posse e ainda assim vencer.')">Sim, quem tem mais posse sempre vence</button>
-          <button class="opt" onclick="answer('q1',this,true,'Correto! Ter mais posse não garante vitória. Times eficientes no contra-ataque podem ter posse baixa e vencer com poucos chutes precisos.')">Não — posse alta não garante vitória</button>
-          <button class="opt" onclick="answer('q1',this,false,'Não é correto. Posse reflete controle, não apenas defesa.')">Sim, mas só quando a defesa é ruim</button>
-          <button class="opt" onclick="answer('q1',this,false,'Não é uma regra que a posse leve ao empate.')">A partida sempre termina empatada com tanta posse</button>
+    <!-- ATIVIDADE -->
+    <section id="atividade" class="section">
+      <div class="section-header">
+        <div class="section-icon">✏️</div>
+        <div class="section-title">Atividade</div>
+      </div>
+      <div class="activity-card">
+        <p class="activity-intro">
+          Assista a uma partida completa e escreva um resumo analítico. Siga os passos abaixo e marque cada etapa
+          concluída!
+        </p>
+        <ul class="task-list" id="tasks">
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Escolhi uma partida para analisar e anotei as informações básicas: times, competição
+              e placar.</span>
+          </li>
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Observei e anotei <strong>quem dominou a posse de bola</strong> e em que região do
+              campo cada time circulou mais.</span>
+          </li>
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Identifiquei <strong>quem criou mais chances</strong> de gol e descrevi como as
+              jogadas foram construídas.</span>
+          </li>
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-task-text">Comparei as <strong>finalizações</strong> de cada time: quantidade, precisão e
+              chutes no alvo.</span>
+          </li>
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Analisei a <strong>defesa de cada time</strong> e o nível de organização sem a
+              bola.</span>
+          </li>
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Escrevi o <strong>resumo analítico completo</strong> com contexto, análise dos
+              indicadores e conclusão pessoal.</span>
+          </li>
+        </ul>
+        <div class="progress-wrap">
+          <div class="progress-label">
+            <span>Progresso</span>
+            <span id="progress-count">0 / 6</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
         </div>
-        <div class="feedback" id="q1-fb"></div>
       </div>
+    </section>
 
-      <div class="question-card">
-        <div class="question-num">Pergunta 02</div>
-        <div class="question-text">O que é "bloco baixo" na organização defensiva?</div>
-        <div class="options" id="q2">
-          <button class="opt" onclick="answer('q2',this,false,'Pressionar o adversário no campo dele é chamado de pressão alta, não bloco baixo.')">Pressionar o adversário no campo dele</button>
-          <button class="opt" onclick="answer('q2',this,true,'Correto! Bloco baixo é quando o time recua e se organiza defensivamente próximo ao próprio gol, comprimindo os espaços.')">Recuar e se organizar próximo ao próprio gol</button>
-          <button class="opt" onclick="answer('q2',this,false,'Isso descreve um estilo ofensivo, não bloco baixo.')">Atacar com muitos jogadores no campo adversário</button>
-          <button class="opt" onclick="answer('q2',this,false,'Isso seria pressão imediata após perder a bola, não bloco baixo.')">Pressionar logo após perder a bola</button>
+    <!-- QUIZ -->
+    <section id="quiz" class="section">
+      <div class="section-header">
+        <div class="section-icon">❓</div>
+        <div class="section-title">Quiz Rápido</div>
+      </div>
+      <div class="quiz-wrap">
+
+        <div class="question-card">
+          <div class="question-num">Pergunta 01</div>
+          <div class="question-text">Um time com 70% de posse de bola necessariamente domina a partida e vai vencer?
+          </div>
+          <div class="options" id="q1">
+            <button class="opt"
+              onclick="answer('q1',this,false,'Posse alta não garante vitória. Times que jogam no contra-ataque podem ter menos posse e ainda assim vencer.')">Sim,
+              quem tem mais posse sempre vence</button>
+            <button class="opt"
+              onclick="answer('q1',this,true,'Correto! Ter mais posse não garante vitória. Times eficientes no contra-ataque podem ter posse baixa e vencer com poucos chutes precisos.')">Não
+              — posse alta não garante vitória</button>
+            <button class="opt"
+              onclick="answer('q1',this,false,'Não é correto. Posse reflete controle, não apenas defesa.')">Sim, mas só
+              quando a defesa é ruim</button>
+            <button class="opt" onclick="answer('q1',this,false,'Não é uma regra que a posse leve ao empate.')">A
+              partida sempre termina empatada com tanta posse</button>
+          </div>
+          <div class="feedback" id="q1-fb"></div>
         </div>
-        <div class="feedback" id="q2-fb"></div>
-      </div>
 
-      <div class="question-card">
-        <div class="question-num">Pergunta 03</div>
-        <div class="question-text">O que deve conter a parte de "Análise" de um resumo analítico de futebol?</div>
-        <div class="options" id="q3">
-          <button class="opt" onclick="answer('q3',this,false,'Só o placar é o mínimo. Um resumo analítico precisa ir além.')">Apenas o placar e os gols marcados</button>
-          <button class="opt" onclick="answer('q3',this,false,'Estatísticas sem interpretação não configuram análise.')">Somente as estatísticas de chutes e faltas</button>
-          <button class="opt" onclick="answer('q3',this,true,'Correto! A análise deve cobrir os quatro indicadores: posse, criação de chances, finalizações e organização defensiva dos dois times.')">O comportamento dos times nos quatro indicadores: posse, chances, finalizações e defesa</button>
-          <button class="opt" onclick="answer('q3',this,false,'A escalação é um dado de contexto, não de análise tática.')">A escalação e os nomes dos jogadores de cada time</button>
+        <div class="question-card">
+          <div class="question-num">Pergunta 02</div>
+          <div class="question-text">O que é "bloco baixo" na organização defensiva?</div>
+          <div class="options" id="q2">
+            <button class="opt"
+              onclick="answer('q2',this,false,'Pressionar o adversário no campo dele é chamado de pressão alta, não bloco baixo.')">Pressionar
+              o adversário no campo dele</button>
+            <button class="opt"
+              onclick="answer('q2',this,true,'Correto! Bloco baixo é quando o time recua e se organiza defensivamente próximo ao próprio gol, comprimindo os espaços.')">Recuar
+              e se organizar próximo ao próprio gol</button>
+            <button class="opt"
+              onclick="answer('q2',this,false,'Isso descreve um estilo ofensivo, não bloco baixo.')">Atacar com muitos
+              jogadores no campo adversário</button>
+            <button class="opt"
+              onclick="answer('q2',this,false,'Isso seria pressão imediata após perder a bola, não bloco baixo.')">Pressionar
+              logo após perder a bola</button>
+          </div>
+          <div class="feedback" id="q2-fb"></div>
         </div>
-        <div class="feedback" id="q3-fb"></div>
-      </div>
 
-      <div class="question-card">
-        <div class="question-num">Pergunta 04</div>
-        <div class="question-text">O que a métrica "xG" (gols esperados) mede no futebol?</div>
-        <div class="options" id="q4">
-          <button class="opt" onclick="answer('q4',this,false,'xG não mede a velocidade do chute.')">A velocidade média dos chutes</button>
-          <button class="opt" onclick="answer('q4',this,true,'Correto! O xG mede a qualidade das chances de gol, indicando a probabilidade de cada finalização resultar em gol com base na posição e situação do lance.')">A qualidade das chances de gol e a probabilidade de cada chute resultar em gol</button>
-          <button class="opt" onclick="answer('q4',this,false,'xG não conta o número de chutes — isso são apenas as finalizações.')">O número total de chutes a gol</button>
-          <button class="opt" onclick="answer('q4',this,false,'xG não prevê o placar — é uma métrica probabilística por lance.')">O placar previsto antes do jogo começar</button>
+        <div class="question-card">
+          <div class="question-num">Pergunta 03</div>
+          <div class="question-text">O que deve conter a parte de "Análise" de um resumo analítico de futebol?</div>
+          <div class="options" id="q3">
+            <button class="opt"
+              onclick="answer('q3',this,false,'Só o placar é o mínimo. Um resumo analítico precisa ir além.')">Apenas o
+              placar e os gols marcados</button>
+            <button class="opt"
+              onclick="answer('q3',this,false,'Estatísticas sem interpretação não configuram análise.')">Somente as
+              estatísticas de chutes e faltas</button>
+            <button class="opt"
+              onclick="answer('q3',this,true,'Correto! A análise deve cobrir os quatro indicadores: posse, criação de chances, finalizações e organização defensiva dos dois times.')">O
+              comportamento dos times nos quatro indicadores: posse, chances, finalizações e defesa</button>
+            <button class="opt"
+              onclick="answer('q3',this,false,'A escalação é um dado de contexto, não de análise tática.')">A escalação
+              e os nomes dos jogadores de cada time</button>
+          </div>
+          <div class="feedback" id="q3-fb"></div>
         </div>
-        <div class="feedback" id="q4-fb"></div>
-      </div>
 
-      <div class="question-card">
-        <div class="question-num">Pergunta 05</div>
-        <div class="question-text">Qual é a diferença entre "contra-ataque" e "ataque posicional"?</div>
-        <div class="options" id="q5">
-          <button class="opt" onclick="answer('q5',this,false,'Não é uma questão de força física, mas de estratégia tática.')">O contra-ataque é usado por times mais fortes fisicamente</button>
-          <button class="opt" onclick="answer('q5',this,false,'Não é correto — o contra-ataque é rápido e vertical, enquanto o posicional é mais elaborado.')">São iguais, apenas nomes diferentes para a mesma estratégia</button>
-          <button class="opt" onclick="answer('q5',this,true,'Correto! O contra-ataque é rápido e vertical após recuperar a bola, enquanto o ataque posicional constrói jogadas com muitos passes e domínio do espaço.')">O contra-ataque é rápido e vertical; o posicional constrói com muitos passes e domínio do espaço</button>
-          <button class="opt" onclick="answer('q5',this,false,'O ataque posicional costuma usar mais a posse de bola, não o contra-ataque.')">O ataque posicional é exclusivo de times que jogam no contra-ataque</button>
+        <div class="question-card">
+          <div class="question-num">Pergunta 04</div>
+          <div class="question-text">O que a métrica "xG" (gols esperados) mede no futebol?</div>
+          <div class="options" id="q4">
+            <button class="opt" onclick="answer('q4',this,false,'xG não mede a velocidade do chute.')">A velocidade
+              média dos chutes</button>
+            <button class="opt"
+              onclick="answer('q4',this,true,'Correto! O xG mede a qualidade das chances de gol, indicando a probabilidade de cada finalização resultar em gol com base na posição e situação do lance.')">A
+              qualidade das chances de gol e a probabilidade de cada chute resultar em gol</button>
+            <button class="opt"
+              onclick="answer('q4',this,false,'xG não conta o número de chutes — isso são apenas as finalizações.')">O
+              número total de chutes a gol</button>
+            <button class="opt"
+              onclick="answer('q4',this,false,'xG não prevê o placar — é uma métrica probabilística por lance.')">O
+              placar previsto antes do jogo começar</button>
+          </div>
+          <div class="feedback" id="q4-fb"></div>
         </div>
-        <div class="feedback" id="q5-fb"></div>
+
+        <div class="question-card">
+          <div class="question-num">Pergunta 05</div>
+          <div class="question-text">Qual é a diferença entre "contra-ataque" e "ataque posicional"?</div>
+          <div class="options" id="q5">
+            <button class="opt"
+              onclick="answer('q5',this,false,'Não é uma questão de força física, mas de estratégia tática.')">O
+              contra-ataque é usado por times mais fortes fisicamente</button>
+            <button class="opt"
+              onclick="answer('q5',this,false,'Não é correto — o contra-ataque é rápido e vertical, enquanto o posicional é mais elaborado.')">São
+              iguais, apenas nomes diferentes para a mesma estratégia</button>
+            <button class="opt"
+              onclick="answer('q5',this,true,'Correto! O contra-ataque é rápido e vertical após recuperar a bola, enquanto o ataque posicional constrói jogadas com muitos passes e domínio do espaço.')">O
+              contra-ataque é rápido e vertical; o posicional constrói com muitos passes e domínio do espaço</button>
+            <button class="opt"
+              onclick="answer('q5',this,false,'O ataque posicional costuma usar mais a posse de bola, não o contra-ataque.')">O
+              ataque posicional é exclusivo de times que jogam no contra-ataque</button>
+          </div>
+          <div class="feedback" id="q5-fb"></div>
+        </div>
+
+        <div class="score-card" id="score-card">
+          <div style="font-size:40px;margin-bottom:.5rem">🏆</div>
+          <div class="score-num" id="score-num">0/5</div>
+          <div class="score-label">respostas corretas</div>
+          <div class="score-msg" id="score-msg"></div>
+        </div>
+
       </div>
+    </section>
 
-      <div class="score-card" id="score-card">
-        <div style="font-size:40px;margin-bottom:.5rem">🏆</div>
-        <div class="score-num" id="score-num">0/5</div>
-        <div class="score-label">respostas corretas</div>
-        <div class="score-msg" id="score-msg"></div>
-      </div>
+  </div>
 
-    </div>
-  </section>
-
-</div>
-
-<script src="../js/aula9_analise_partida.js"></script>
+  <script src="../js/aula9_analise_partida.js"></script>
 
 
   <a href="../index.html" class="btn-voltar">⬅ Voltar</a>
 </body>
+
 </html>

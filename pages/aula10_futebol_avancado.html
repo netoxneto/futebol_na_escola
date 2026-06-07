@@ -1,397 +1,508 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Aula 10 – Futebol Avançado</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="../css/aula10_futebol_avancado.css"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aula 10 – Futebol Avançado</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="../css/aula10_futebol_avancado.css" />
 </head>
+
 <body>
 
-<!-- HERO -->
-<header class="hero">
-  <div class="hero-inner">
-    <div class="hero-badge">Educação Física · Futebol</div>
-    <h1>Futebol<br><span>Avançado</span></h1>
-    <p class="hero-desc">Conceitos usados por comentaristas, analistas e treinadores. Entenda o jogo além do que os olhos veem.</p>
-    <div class="hero-stats">
-      <div class="hero-stat"><div class="val">10</div><div class="lbl">Aula</div></div>
-      <div class="hero-stat"><div class="val">7</div><div class="lbl">Conceitos</div></div>
-      <div class="hero-stat"><div class="val">5</div><div class="lbl">Questões</div></div>
-    </div>
-  </div>
-  <div class="hero-ball">🧠</div>
-</header>
-
-<!-- NAV -->
-<nav class="nav-tabs">
-  <button class="nav-tab active" onclick="showSection('objetivos',event)">🎯 Objetivos</button>
-  <button class="nav-tab" onclick="showSection('conteudo',event)">📚 Conceitos</button>
-  <button class="nav-tab" onclick="showSection('estatisticas',event)">📊 Estatísticas</button>
-  <button class="nav-tab" onclick="showSection('atividade',event)">✏️ Atividade</button>
-  <button class="nav-tab" onclick="showSection('quiz',event)">❓ Quiz</button>
-</nav>
-
-<div class="container">
-
-  <!-- OBJETIVOS -->
-  <section id="objetivos" class="section active">
-    <div class="section-header">
-      <div class="section-icon">🎯</div>
-      <div class="section-title">Objetivos</div>
-    </div>
-    <div class="obj-grid">
-      <div class="obj-card">
-        <div class="obj-num">01</div>
-        <div class="obj-text"><strong>Compreender conceitos táticos avançados</strong> usados por comentaristas, treinadores e analistas.</div>
-      </div>
-      <div class="obj-card">
-        <div class="obj-num">02</div>
-        <div class="obj-text"><strong>Interpretar estatísticas modernas</strong> do futebol, como xG, posse e pressão.</div>
-      </div>
-      <div class="obj-card">
-        <div class="obj-num">03</div>
-        <div class="obj-text"><strong>Analisar uma partida completa</strong> usando os conceitos aprendidos ao longo do módulo.</div>
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge">Educação Física · Futebol</div>
+      <h1>Futebol<br><span>Avançado</span></h1>
+      <p class="hero-desc">Conceitos usados por comentaristas, analistas e treinadores. Entenda o jogo além do que os
+        olhos veem.</p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="val">10</div>
+          <div class="lbl">Aula</div>
+        </div>
+        <div class="hero-stat">
+          <div class="val">7</div>
+          <div class="lbl">Conceitos</div>
+        </div>
+        <div class="hero-stat">
+          <div class="val">5</div>
+          <div class="lbl">Questões</div>
+        </div>
       </div>
     </div>
-  </section>
+    <div class="hero-ball">🧠</div>
+  </header>
 
-  <!-- CONCEITOS -->
-  <section id="conteudo" class="section">
-    <div class="section-header">
-      <div class="section-icon">📚</div>
-      <div class="section-title">Conceitos</div>
-    </div>
-    <div class="content-list">
+  <!-- NAV -->
+  <nav class="nav-tabs">
+    <button class="nav-tab active" onclick="showSection('objetivos',event)">🎯 Objetivos</button>
+    <button class="nav-tab" onclick="showSection('conteudo',event)">📚 Conceitos</button>
+    <button class="nav-tab" onclick="showSection('estatisticas',event)">📊 Estatísticas</button>
+    <button class="nav-tab" onclick="showSection('atividade',event)">✏️ Atividade</button>
+    <button class="nav-tab" onclick="showSection('quiz',event)">❓ Quiz</button>
+  </nav>
 
-      <div class="content-card" id="c1">
-        <div class="content-header" onclick="toggleCard(document.getElementById('c1'))">
-          <div class="content-left">
-            <div class="content-icon">⬆️</div>
-            <div class="content-title">Linha Alta</div>
+  <div class="container">
+
+    <!-- OBJETIVOS -->
+    <section id="objetivos" class="section active">
+      <div class="section-header">
+        <div class="section-icon">🎯</div>
+        <div class="section-title">Objetivos</div>
+      </div>
+      <div class="obj-grid">
+        <div class="obj-card">
+          <div class="obj-num">01</div>
+          <div class="obj-text"><strong>Compreender conceitos táticos avançados</strong> usados por comentaristas,
+            treinadores e analistas.</div>
+        </div>
+        <div class="obj-card">
+          <div class="obj-num">02</div>
+          <div class="obj-text"><strong>Interpretar estatísticas modernas</strong> do futebol, como xG, posse e pressão.
           </div>
-          <div class="content-arrow">▾</div>
         </div>
-        <div class="content-body">
-          <p>A <strong>linha alta</strong> é quando os defensores se posicionam bastante avançados no campo, perto da linha do meio. O objetivo é comprimir o espaço disponível para o adversário, forçando-o a jogar em um campo menor. Esse sistema exige uma defesa muito bem sincronizada, pois um avanço errado pode deixar espaço atrás dos zagueiros para exploração por passes longos ou jogadores velozes.</p>
-          <div class="illustration">
-            <svg viewBox="0 0 340 130" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
-              <rect width="340" height="130" fill="#2d8a3e"/>
-              <rect x="8" y="8" width="324" height="114" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
-              <line x1="8" y1="65" x2="332" y2="65" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
-              <!-- linha alta (defensores avançados) -->
-              <line x1="8" y1="42" x2="332" y2="42" stroke="#4ade80" stroke-width="2" stroke-dasharray="6,4"/>
-              <text x="170" y="38" text-anchor="middle" font-size="9" fill="#4ade80" font-family="DM Sans,sans-serif" font-weight="600">LINHA ALTA DOS DEFENSORES</text>
-              <!-- defensores -->
-              <circle cx="80"  cy="48" r="10" fill="rgba(255,255,255,0.9)"/>
-              <circle cx="140" cy="48" r="10" fill="rgba(255,255,255,0.9)"/>
-              <circle cx="200" cy="48" r="10" fill="rgba(255,255,255,0.9)"/>
-              <circle cx="260" cy="48" r="10" fill="rgba(255,255,255,0.9)"/>
-              <text x="80"  y="52" text-anchor="middle" font-size="8" fill="#1a6b2e" font-family="DM Sans,sans-serif" font-weight="700">ZG</text>
-              <text x="140" y="52" text-anchor="middle" font-size="8" fill="#1a6b2e" font-family="DM Sans,sans-serif" font-weight="700">ZG</text>
-              <text x="200" y="52" text-anchor="middle" font-size="8" fill="#1a6b2e" font-family="DM Sans,sans-serif" font-weight="700">ZG</text>
-              <text x="260" y="52" text-anchor="middle" font-size="8" fill="#1a6b2e" font-family="DM Sans,sans-serif" font-weight="700">ZG</text>
-              <!-- seta indicando espaço comprimido -->
-              <text x="170" y="95" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.7)" font-family="DM Sans,sans-serif">↕ espaço reduzido para o adversário</text>
-            </svg>
-          </div>
-          <span class="tag">⬆️ Comprime o espaço adversário</span>
+        <div class="obj-card">
+          <div class="obj-num">03</div>
+          <div class="obj-text"><strong>Analisar uma partida completa</strong> usando os conceitos aprendidos ao longo
+            do módulo.</div>
         </div>
       </div>
+    </section>
 
-      <div class="content-card" id="c2">
-        <div class="content-header" onclick="toggleCard(document.getElementById('c2'))">
-          <div class="content-left">
-            <div class="content-icon">⬇️</div>
-            <div class="content-title">Linha Baixa</div>
-          </div>
-          <div class="content-arrow">▾</div>
-        </div>
-        <div class="content-body">
-          <p>Na <strong>linha baixa</strong>, os defensores ficam recuados, próximos à própria área. O objetivo é proteger o gol, fechar espaços centrais e dificultar a entrada adversária. Times que jogam com linha baixa geralmente abrem mão da posse de bola e aguardam o adversário para sair em contra-ataques rápidos. É comum em equipes que enfrentam adversários tecnicamente superiores.</p>
-          <div class="illustration">
-            <svg viewBox="0 0 340 130" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
-              <rect width="340" height="130" fill="#2d8a3e"/>
-              <rect x="8" y="8" width="324" height="114" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
-              <line x1="8" y1="65" x2="332" y2="65" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
-              <line x1="8" y1="98" x2="332" y2="98" stroke="#4ade80" stroke-width="2" stroke-dasharray="6,4"/>
-              <text x="170" y="94" text-anchor="middle" font-size="9" fill="#4ade80" font-family="DM Sans,sans-serif" font-weight="600">LINHA BAIXA DOS DEFENSORES</text>
-              <circle cx="80"  cy="104" r="10" fill="rgba(255,255,255,0.9)"/>
-              <circle cx="140" cy="104" r="10" fill="rgba(255,255,255,0.9)"/>
-              <circle cx="200" cy="104" r="10" fill="rgba(255,255,255,0.9)"/>
-              <circle cx="260" cy="104" r="10" fill="rgba(255,255,255,0.9)"/>
-              <text x="80"  y="108" text-anchor="middle" font-size="8" fill="#1a6b2e" font-family="DM Sans,sans-serif" font-weight="700">ZG</text>
-              <text x="140" y="108" text-anchor="middle" font-size="8" fill="#1a6b2e" font-family="DM Sans,sans-serif" font-weight="700">ZG</text>
-              <text x="200" y="108" text-anchor="middle" font-size="8" fill="#1a6b2e" font-family="DM Sans,sans-serif" font-weight="700">ZG</text>
-              <text x="260" y="108" text-anchor="middle" font-size="8" fill="#1a6b2e" font-family="DM Sans,sans-serif" font-weight="700">ZG</text>
-              <text x="170" y="45" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.7)" font-family="DM Sans,sans-serif">↕ muito espaço para o adversário</text>
-            </svg>
-          </div>
-          <span class="tag">⬇️ Proteção do gol · Contra-ataque</span>
-        </div>
+    <!-- CONCEITOS -->
+    <section id="conteudo" class="section">
+      <div class="section-header">
+        <div class="section-icon">📚</div>
+        <div class="section-title">Conceitos</div>
       </div>
+      <div class="content-list">
 
-      <div class="content-card" id="c3">
-        <div class="content-header" onclick="toggleCard(document.getElementById('c3'))">
-          <div class="content-left">
-            <div class="content-icon">⚡</div>
-            <div class="content-title">Pressão Pós-Perda</div>
+        <div class="content-card" id="c1">
+          <div class="content-header" onclick="toggleCard(document.getElementById('c1'))">
+            <div class="content-left">
+              <div class="content-icon">⬆️</div>
+              <div class="content-title">Linha Alta</div>
+            </div>
+            <div class="content-arrow">▾</div>
           </div>
-          <div class="content-arrow">▾</div>
-        </div>
-        <div class="content-body">
-          <p>A <strong>pressão pós-perda</strong> (ou "gegenpressing" em alemão) é uma estratégia em que, imediatamente após perder a bola, os jogadores do time que perdeu pressionam coletivamente o adversário nos primeiros segundos. O objetivo é recuperar a posse antes que o time adversário se organize para contra-atacar. É mais eficaz logo após a perda, pois o adversário ainda não está bem posicionado. Exige altíssimo condicionamento físico.</p>
-          <span class="tag">⚡ Pressão imediata · Recuperação rápida</span>
-        </div>
-      </div>
-
-      <div class="content-card" id="c4">
-        <div class="content-header" onclick="toggleCard(document.getElementById('c4'))">
-          <div class="content-left">
-            <div class="content-icon">🔧</div>
-            <div class="content-title">Construção de Jogo</div>
+          <div class="content-body">
+            <p>A <strong>linha alta</strong> é quando os defensores se posicionam bastante avançados no campo, perto da
+              linha do meio. O objetivo é comprimir o espaço disponível para o adversário, forçando-o a jogar em um
+              campo menor. Esse sistema exige uma defesa muito bem sincronizada, pois um avanço errado pode deixar
+              espaço atrás dos zagueiros para exploração por passes longos ou jogadores velozes.</p>
+            <div class="illustration">
+              <svg viewBox="0 0 340 130" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+                <rect width="340" height="130" fill="#2d8a3e" />
+                <rect x="8" y="8" width="324" height="114" fill="none" stroke="rgba(255,255,255,0.5)"
+                  stroke-width="1" />
+                <line x1="8" y1="65" x2="332" y2="65" stroke="rgba(255,255,255,0.5)" stroke-width="1" />
+                <!-- linha alta (defensores avançados) -->
+                <line x1="8" y1="42" x2="332" y2="42" stroke="#4ade80" stroke-width="2" stroke-dasharray="6,4" />
+                <text x="170" y="38" text-anchor="middle" font-size="9" fill="#4ade80" font-family="DM Sans,sans-serif"
+                  font-weight="600">LINHA ALTA DOS DEFENSORES</text>
+                <!-- defensores -->
+                <circle cx="80" cy="48" r="10" fill="rgba(255,255,255,0.9)" />
+                <circle cx="140" cy="48" r="10" fill="rgba(255,255,255,0.9)" />
+                <circle cx="200" cy="48" r="10" fill="rgba(255,255,255,0.9)" />
+                <circle cx="260" cy="48" r="10" fill="rgba(255,255,255,0.9)" />
+                <text x="80" y="52" text-anchor="middle" font-size="8" fill="#1a6b2e" font-family="DM Sans,sans-serif"
+                  font-weight="700">ZG</text>
+                <text x="140" y="52" text-anchor="middle" font-size="8" fill="#1a6b2e" font-family="DM Sans,sans-serif"
+                  font-weight="700">ZG</text>
+                <text x="200" y="52" text-anchor="middle" font-size="8" fill="#1a6b2e" font-family="DM Sans,sans-serif"
+                  font-weight="700">ZG</text>
+                <text x="260" y="52" text-anchor="middle" font-size="8" fill="#1a6b2e" font-family="DM Sans,sans-serif"
+                  font-weight="700">ZG</text>
+                <!-- seta indicando espaço comprimido -->
+                <text x="170" y="95" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.7)"
+                  font-family="DM Sans,sans-serif">↕ espaço reduzido para o adversário</text>
+              </svg>
+            </div>
+            <span class="tag">⬆️ Comprime o espaço adversário</span>
           </div>
-          <div class="content-arrow">▾</div>
         </div>
-        <div class="content-body">
-          <p>A <strong>construção de jogo</strong> é a forma como um time organiza a saída de bola desde os defensores até o ataque, criando superioridades numéricas e espaciais ao longo do campo. Times que fazem boa construção buscam atrair a pressão do adversário para liberar espaços atrás da sua marcação. Envolve passes curtos, triangulações e posicionamento calculado dos jogadores. Goleiros e zagueiros têm papel fundamental nessa fase.</p>
-          <span class="tag">🔧 Saída de bola organizada</span>
-        </div>
-      </div>
 
-      <div class="content-card" id="c5">
-        <div class="content-header" onclick="toggleCard(document.getElementById('c5'))">
-          <div class="content-left">
-            <div class="content-icon">🔲</div>
-            <div class="content-title">Compactação</div>
+        <div class="content-card" id="c2">
+          <div class="content-header" onclick="toggleCard(document.getElementById('c2'))">
+            <div class="content-left">
+              <div class="content-icon">⬇️</div>
+              <div class="content-title">Linha Baixa</div>
+            </div>
+            <div class="content-arrow">▾</div>
           </div>
-          <div class="content-arrow">▾</div>
-        </div>
-        <div class="content-body">
-          <p>A <strong>compactação</strong> é quando um time mantém as linhas (defesa, meio e ataque) muito próximas entre si, formando um bloco denso e difícil de penetrar. O objetivo é fechar os espaços internos e forçar o adversário para as laterais ou para trás. Times compactos são difíceis de jogar contra porque não deixam espaços entre as linhas, tornando os passes em profundidade mais complicados.</p>
-          <div class="illustration">
-            <svg viewBox="0 0 340 120" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
-              <rect width="340" height="120" fill="#2d8a3e"/>
-              <rect x="8" y="8" width="324" height="104" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
-              <!-- bloco compacto -->
-              <rect x="70" y="25" width="200" height="70" rx="6" fill="rgba(74,222,128,0.15)" stroke="#4ade80" stroke-width="1.5" stroke-dasharray="4,3"/>
-              <text x="170" y="20" text-anchor="middle" font-size="9" fill="#4ade80" font-family="DM Sans,sans-serif" font-weight="600">BLOCO COMPACTO</text>
-              <!-- jogadores em bloco -->
-              <circle cx="100" cy="45" r="9" fill="rgba(255,255,255,0.9)"/><text x="100" y="49" text-anchor="middle" font-size="7" fill="#1a6b2e" font-weight="700" font-family="DM Sans,sans-serif">MC</text>
-              <circle cx="140" cy="45" r="9" fill="rgba(255,255,255,0.9)"/><text x="140" y="49" text-anchor="middle" font-size="7" fill="#1a6b2e" font-weight="700" font-family="DM Sans,sans-serif">MC</text>
-              <circle cx="200" cy="45" r="9" fill="rgba(255,255,255,0.9)"/><text x="200" y="49" text-anchor="middle" font-size="7" fill="#1a6b2e" font-weight="700" font-family="DM Sans,sans-serif">MC</text>
-              <circle cx="240" cy="45" r="9" fill="rgba(255,255,255,0.9)"/><text x="240" y="49" text-anchor="middle" font-size="7" fill="#1a6b2e" font-weight="700" font-family="DM Sans,sans-serif">MC</text>
-              <circle cx="110" cy="80" r="9" fill="rgba(255,255,255,0.9)"/><text x="110" y="84" text-anchor="middle" font-size="7" fill="#1a6b2e" font-weight="700" font-family="DM Sans,sans-serif">ZG</text>
-              <circle cx="160" cy="80" r="9" fill="rgba(255,255,255,0.9)"/><text x="160" y="84" text-anchor="middle" font-size="7" fill="#1a6b2e" font-weight="700" font-family="DM Sans,sans-serif">ZG</text>
-              <circle cx="210" cy="80" r="9" fill="rgba(255,255,255,0.9)"/><text x="210" y="84" text-anchor="middle" font-size="7" fill="#1a6b2e" font-weight="700" font-family="DM Sans,sans-serif">ZG</text>
-            </svg>
+          <div class="content-body">
+            <p>Na <strong>linha baixa</strong>, os defensores ficam recuados, próximos à própria área. O objetivo é
+              proteger o gol, fechar espaços centrais e dificultar a entrada adversária. Times que jogam com linha baixa
+              geralmente abrem mão da posse de bola e aguardam o adversário para sair em contra-ataques rápidos. É comum
+              em equipes que enfrentam adversários tecnicamente superiores.</p>
+            <div class="illustration">
+              <svg viewBox="0 0 340 130" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+                <rect width="340" height="130" fill="#2d8a3e" />
+                <rect x="8" y="8" width="324" height="114" fill="none" stroke="rgba(255,255,255,0.5)"
+                  stroke-width="1" />
+                <line x1="8" y1="65" x2="332" y2="65" stroke="rgba(255,255,255,0.5)" stroke-width="1" />
+                <line x1="8" y1="98" x2="332" y2="98" stroke="#4ade80" stroke-width="2" stroke-dasharray="6,4" />
+                <text x="170" y="94" text-anchor="middle" font-size="9" fill="#4ade80" font-family="DM Sans,sans-serif"
+                  font-weight="600">LINHA BAIXA DOS DEFENSORES</text>
+                <circle cx="80" cy="104" r="10" fill="rgba(255,255,255,0.9)" />
+                <circle cx="140" cy="104" r="10" fill="rgba(255,255,255,0.9)" />
+                <circle cx="200" cy="104" r="10" fill="rgba(255,255,255,0.9)" />
+                <circle cx="260" cy="104" r="10" fill="rgba(255,255,255,0.9)" />
+                <text x="80" y="108" text-anchor="middle" font-size="8" fill="#1a6b2e" font-family="DM Sans,sans-serif"
+                  font-weight="700">ZG</text>
+                <text x="140" y="108" text-anchor="middle" font-size="8" fill="#1a6b2e" font-family="DM Sans,sans-serif"
+                  font-weight="700">ZG</text>
+                <text x="200" y="108" text-anchor="middle" font-size="8" fill="#1a6b2e" font-family="DM Sans,sans-serif"
+                  font-weight="700">ZG</text>
+                <text x="260" y="108" text-anchor="middle" font-size="8" fill="#1a6b2e" font-family="DM Sans,sans-serif"
+                  font-weight="700">ZG</text>
+                <text x="170" y="45" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.7)"
+                  font-family="DM Sans,sans-serif">↕ muito espaço para o adversário</text>
+              </svg>
+            </div>
+            <span class="tag">⬇️ Proteção do gol · Contra-ataque</span>
           </div>
-          <span class="tag">🔲 Bloco fechado · Espaços reduzidos</span>
         </div>
-      </div>
 
-      <div class="content-card" id="c6">
-        <div class="content-header" onclick="toggleCard(document.getElementById('c6'))">
-          <div class="content-left">
-            <div class="content-icon">🕳️</div>
-            <div class="content-title">Espaços Entre Linhas</div>
+        <div class="content-card" id="c3">
+          <div class="content-header" onclick="toggleCard(document.getElementById('c3'))">
+            <div class="content-left">
+              <div class="content-icon">⚡</div>
+              <div class="content-title">Pressão Pós-Perda</div>
+            </div>
+            <div class="content-arrow">▾</div>
           </div>
-          <div class="content-arrow">▾</div>
+          <div class="content-body">
+            <p>A <strong>pressão pós-perda</strong> (ou "gegenpressing" em alemão) é uma estratégia em que,
+              imediatamente após perder a bola, os jogadores do time que perdeu pressionam coletivamente o adversário
+              nos primeiros segundos. O objetivo é recuperar a posse antes que o time adversário se organize para
+              contra-atacar. É mais eficaz logo após a perda, pois o adversário ainda não está bem posicionado. Exige
+              altíssimo condicionamento físico.</p>
+            <span class="tag">⚡ Pressão imediata · Recuperação rápida</span>
+          </div>
         </div>
-        <div class="content-body">
-          <p>Os <strong>espaços entre linhas</strong> são as regiões do campo que ficam entre a defesa, o meio-campo e o ataque adversário. Jogadores habilidosos buscam receber a bola nesses espaços, pois ficam "nas costas" de uma linha e na frente de outra, dificultando a marcação. Um meia que se movimenta nessa zona obriga dois jogadores adversários a decidirem quem vai marcar, criando desequilíbrio defensivo.</p>
-          <span class="tag">🕳️ Zona de exploração ofensiva</span>
+
+        <div class="content-card" id="c4">
+          <div class="content-header" onclick="toggleCard(document.getElementById('c4'))">
+            <div class="content-left">
+              <div class="content-icon">🔧</div>
+              <div class="content-title">Construção de Jogo</div>
+            </div>
+            <div class="content-arrow">▾</div>
+          </div>
+          <div class="content-body">
+            <p>A <strong>construção de jogo</strong> é a forma como um time organiza a saída de bola desde os defensores
+              até o ataque, criando superioridades numéricas e espaciais ao longo do campo. Times que fazem boa
+              construção buscam atrair a pressão do adversário para liberar espaços atrás da sua marcação. Envolve
+              passes curtos, triangulações e posicionamento calculado dos jogadores. Goleiros e zagueiros têm papel
+              fundamental nessa fase.</p>
+            <span class="tag">🔧 Saída de bola organizada</span>
+          </div>
         </div>
-      </div>
 
-    </div>
-  </section>
+        <div class="content-card" id="c5">
+          <div class="content-header" onclick="toggleCard(document.getElementById('c5'))">
+            <div class="content-left">
+              <div class="content-icon">🔲</div>
+              <div class="content-title">Compactação</div>
+            </div>
+            <div class="content-arrow">▾</div>
+          </div>
+          <div class="content-body">
+            <p>A <strong>compactação</strong> é quando um time mantém as linhas (defesa, meio e ataque) muito próximas
+              entre si, formando um bloco denso e difícil de penetrar. O objetivo é fechar os espaços internos e forçar
+              o adversário para as laterais ou para trás. Times compactos são difíceis de jogar contra porque não deixam
+              espaços entre as linhas, tornando os passes em profundidade mais complicados.</p>
+            <div class="illustration">
+              <svg viewBox="0 0 340 120" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+                <rect width="340" height="120" fill="#2d8a3e" />
+                <rect x="8" y="8" width="324" height="104" fill="none" stroke="rgba(255,255,255,0.3)"
+                  stroke-width="1" />
+                <!-- bloco compacto -->
+                <rect x="70" y="25" width="200" height="70" rx="6" fill="rgba(74,222,128,0.15)" stroke="#4ade80"
+                  stroke-width="1.5" stroke-dasharray="4,3" />
+                <text x="170" y="20" text-anchor="middle" font-size="9" fill="#4ade80" font-family="DM Sans,sans-serif"
+                  font-weight="600">BLOCO COMPACTO</text>
+                <!-- jogadores em bloco -->
+                <circle cx="100" cy="45" r="9" fill="rgba(255,255,255,0.9)" /><text x="100" y="49" text-anchor="middle"
+                  font-size="7" fill="#1a6b2e" font-weight="700" font-family="DM Sans,sans-serif">MC</text>
+                <circle cx="140" cy="45" r="9" fill="rgba(255,255,255,0.9)" /><text x="140" y="49" text-anchor="middle"
+                  font-size="7" fill="#1a6b2e" font-weight="700" font-family="DM Sans,sans-serif">MC</text>
+                <circle cx="200" cy="45" r="9" fill="rgba(255,255,255,0.9)" /><text x="200" y="49" text-anchor="middle"
+                  font-size="7" fill="#1a6b2e" font-weight="700" font-family="DM Sans,sans-serif">MC</text>
+                <circle cx="240" cy="45" r="9" fill="rgba(255,255,255,0.9)" /><text x="240" y="49" text-anchor="middle"
+                  font-size="7" fill="#1a6b2e" font-weight="700" font-family="DM Sans,sans-serif">MC</text>
+                <circle cx="110" cy="80" r="9" fill="rgba(255,255,255,0.9)" /><text x="110" y="84" text-anchor="middle"
+                  font-size="7" fill="#1a6b2e" font-weight="700" font-family="DM Sans,sans-serif">ZG</text>
+                <circle cx="160" cy="80" r="9" fill="rgba(255,255,255,0.9)" /><text x="160" y="84" text-anchor="middle"
+                  font-size="7" fill="#1a6b2e" font-weight="700" font-family="DM Sans,sans-serif">ZG</text>
+                <circle cx="210" cy="80" r="9" fill="rgba(255,255,255,0.9)" /><text x="210" y="84" text-anchor="middle"
+                  font-size="7" fill="#1a6b2e" font-weight="700" font-family="DM Sans,sans-serif">ZG</text>
+              </svg>
+            </div>
+            <span class="tag">🔲 Bloco fechado · Espaços reduzidos</span>
+          </div>
+        </div>
 
-  <!-- ESTATÍSTICAS AVANÇADAS -->
-  <section id="estatisticas" class="section">
-    <div class="section-header">
-      <div class="section-icon">📊</div>
-      <div class="section-title">Estatísticas Avançadas</div>
-    </div>
-    <p style="font-size:14px;color:var(--gray-600);margin-bottom:1.25rem;line-height:1.65;">
-      O futebol moderno usa dados para entender o desempenho além do placar. Conheça as principais métricas utilizadas por analistas e clubes profissionais.
-    </p>
-    <div class="stats-grid">
-      <div class="stat-card">
-        <div class="stat-icon">🎯</div>
-        <div class="stat-val">xG</div>
-        <div class="stat-label">Gols Esperados</div>
-        <div class="stat-desc">Mede a qualidade das chances criadas. Um xG de 2,5 significa que, em média, um time marcaria 2,5 gols naquela situação.</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-icon">⚽</div>
-        <div class="stat-val">PPDA</div>
-        <div class="stat-label">Pressão Defensiva</div>
-        <div class="stat-desc">Mede a intensidade da pressão alta. Quanto menor o PPDA, mais agressiva é a pressão do time sem a bola.</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-icon">🏃</div>
-        <div class="stat-val">km/h</div>
-        <div class="stat-label">Velocidade Máxima</div>
-        <div class="stat-desc">Velocidade máxima atingida por jogadores. Profissionais de elite chegam a 35–37 km/h em sprints.</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-icon">🗺️</div>
-        <div class="stat-val">%</div>
-        <div class="stat-label">Posse de Bola</div>
-        <div class="stat-desc">Percentual de tempo que cada time deteve a bola. Alta posse não garante vitória — a qualidade das ações importa mais.</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-icon">🔁</div>
-        <div class="stat-val">xA</div>
-        <div class="stat-label">Assistências Esperadas</div>
-        <div class="stat-desc">Similar ao xG, mas mede a qualidade dos passes que geraram finalizações. Avalia a criação de oportunidades.</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-icon">📐</div>
-        <div class="stat-val">BLK</div>
-        <div class="stat-label">Bloqueios</div>
-        <div class="stat-desc">Quantidade de vezes que um jogador bloqueou chutes ou passes com o corpo. Mede a contribuição defensiva.</div>
-      </div>
-    </div>
-  </section>
+        <div class="content-card" id="c6">
+          <div class="content-header" onclick="toggleCard(document.getElementById('c6'))">
+            <div class="content-left">
+              <div class="content-icon">🕳️</div>
+              <div class="content-title">Espaços Entre Linhas</div>
+            </div>
+            <div class="content-arrow">▾</div>
+          </div>
+          <div class="content-body">
+            <p>Os <strong>espaços entre linhas</strong> são as regiões do campo que ficam entre a defesa, o meio-campo e
+              o ataque adversário. Jogadores habilidosos buscam receber a bola nesses espaços, pois ficam "nas costas"
+              de uma linha e na frente de outra, dificultando a marcação. Um meia que se movimenta nessa zona obriga
+              dois jogadores adversários a decidirem quem vai marcar, criando desequilíbrio defensivo.</p>
+            <span class="tag">🕳️ Zona de exploração ofensiva</span>
+          </div>
+        </div>
 
-  <!-- ATIVIDADE FINAL -->
-  <section id="atividade" class="section">
-    <div class="section-header">
-      <div class="section-icon">✏️</div>
-      <div class="section-title">Atividade Final</div>
-    </div>
-    <div class="activity-card">
-      <p class="activity-intro">
-        Assista a um jogo completo de futebol e responda às perguntas abaixo com base no que você observou. Use os conceitos aprendidos na aula para justificar suas respostas!
+      </div>
+    </section>
+
+    <!-- ESTATÍSTICAS AVANÇADAS -->
+    <section id="estatisticas" class="section">
+      <div class="section-header">
+        <div class="section-icon">📊</div>
+        <div class="section-title">Estatísticas Avançadas</div>
+      </div>
+      <p style="font-size:14px;color:var(--gray-600);margin-bottom:1.25rem;line-height:1.65;">
+        O futebol moderno usa dados para entender o desempenho além do placar. Conheça as principais métricas utilizadas
+        por analistas e clubes profissionais.
       </p>
-      <div class="questions-list">
-        <div class="question-item">
-          <div class="question-label">
-            <div class="question-num-badge">1</div>
-            <span>Qual foi a formação tática dos dois times?</span>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon">🎯</div>
+          <div class="stat-val">xG</div>
+          <div class="stat-label">Gols Esperados</div>
+          <div class="stat-desc">Mede a qualidade das chances criadas. Um xG de 2,5 significa que, em média, um time
+            marcaria 2,5 gols naquela situação.</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">⚽</div>
+          <div class="stat-val">PPDA</div>
+          <div class="stat-label">Pressão Defensiva</div>
+          <div class="stat-desc">Mede a intensidade da pressão alta. Quanto menor o PPDA, mais agressiva é a pressão do
+            time sem a bola.</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🏃</div>
+          <div class="stat-val">km/h</div>
+          <div class="stat-label">Velocidade Máxima</div>
+          <div class="stat-desc">Velocidade máxima atingida por jogadores. Profissionais de elite chegam a 35–37 km/h em
+            sprints.</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🗺️</div>
+          <div class="stat-val">%</div>
+          <div class="stat-label">Posse de Bola</div>
+          <div class="stat-desc">Percentual de tempo que cada time deteve a bola. Alta posse não garante vitória — a
+            qualidade das ações importa mais.</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🔁</div>
+          <div class="stat-val">xA</div>
+          <div class="stat-label">Assistências Esperadas</div>
+          <div class="stat-desc">Similar ao xG, mas mede a qualidade dos passes que geraram finalizações. Avalia a
+            criação de oportunidades.</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">📐</div>
+          <div class="stat-val">BLK</div>
+          <div class="stat-label">Bloqueios</div>
+          <div class="stat-desc">Quantidade de vezes que um jogador bloqueou chutes ou passes com o corpo. Mede a
+            contribuição defensiva.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ATIVIDADE FINAL -->
+    <section id="atividade" class="section">
+      <div class="section-header">
+        <div class="section-icon">✏️</div>
+        <div class="section-title">Atividade Final</div>
+      </div>
+      <div class="activity-card">
+        <p class="activity-intro">
+          Assista a um jogo completo de futebol e responda às perguntas abaixo com base no que você observou. Use os
+          conceitos aprendidos na aula para justificar suas respostas!
+        </p>
+        <div class="questions-list">
+          <div class="question-item">
+            <div class="question-label">
+              <div class="question-num-badge">1</div>
+              <span>Qual foi a formação tática dos dois times?</span>
+            </div>
+            <textarea class="question-textarea" placeholder="Ex: Time A jogou no 4-3-3 e Time B no 5-3-2…"></textarea>
           </div>
-          <textarea class="question-textarea" placeholder="Ex: Time A jogou no 4-3-3 e Time B no 5-3-2…"></textarea>
-        </div>
-        <div class="question-item">
-          <div class="question-label">
-            <div class="question-num-badge">2</div>
-            <span>Qual time teve mais posse de bola? Como isso influenciou o jogo?</span>
+          <div class="question-item">
+            <div class="question-label">
+              <div class="question-num-badge">2</div>
+              <span>Qual time teve mais posse de bola? Como isso influenciou o jogo?</span>
+            </div>
+            <textarea class="question-textarea"
+              placeholder="Ex: O Time A dominou a posse, forçando o Time B a jogar recuado…"></textarea>
           </div>
-          <textarea class="question-textarea" placeholder="Ex: O Time A dominou a posse, forçando o Time B a jogar recuado…"></textarea>
-        </div>
-        <div class="question-item">
-          <div class="question-label">
-            <div class="question-num-badge">3</div>
-            <span>Qual estratégia cada equipe utilizou? (linha alta/baixa, pressão, compactação…)</span>
+          <div class="question-item">
+            <div class="question-label">
+              <div class="question-num-badge">3</div>
+              <span>Qual estratégia cada equipe utilizou? (linha alta/baixa, pressão, compactação…)</span>
+            </div>
+            <textarea class="question-textarea"
+              placeholder="Ex: O Time A usou linha alta e pressão pós-perda, enquanto o Time B optou por…"></textarea>
           </div>
-          <textarea class="question-textarea" placeholder="Ex: O Time A usou linha alta e pressão pós-perda, enquanto o Time B optou por…"></textarea>
-        </div>
-        <div class="question-item">
-          <div class="question-label">
-            <div class="question-num-badge">4</div>
-            <span>Quais jogadores se destacaram e por quê?</span>
+          <div class="question-item">
+            <div class="question-label">
+              <div class="question-num-badge">4</div>
+              <span>Quais jogadores se destacaram e por quê?</span>
+            </div>
+            <textarea class="question-textarea"
+              placeholder="Ex: O meia do Time A foi o destaque por explorar bem os espaços entre linhas…"></textarea>
           </div>
-          <textarea class="question-textarea" placeholder="Ex: O meia do Time A foi o destaque por explorar bem os espaços entre linhas…"></textarea>
-        </div>
-        <div class="question-item">
-          <div class="question-label">
-            <div class="question-num-badge">5</div>
-            <span>O resultado foi justo? Justifique com base nas chances criadas.</span>
+          <div class="question-item">
+            <div class="question-label">
+              <div class="question-num-badge">5</div>
+              <span>O resultado foi justo? Justifique com base nas chances criadas.</span>
+            </div>
+            <textarea class="question-textarea"
+              placeholder="Ex: O resultado foi justo pois o Time A criou mais chances e teve xG maior…"></textarea>
           </div>
-          <textarea class="question-textarea" placeholder="Ex: O resultado foi justo pois o Time A criou mais chances e teve xG maior…"></textarea>
         </div>
+        <button class="save-btn" onclick="salvarRespostas()">💾 SALVAR RESPOSTAS</button>
+        <div class="save-success" id="save-success">✅ Respostas salvas com sucesso!</div>
       </div>
-      <button class="save-btn" onclick="salvarRespostas()">💾 SALVAR RESPOSTAS</button>
-      <div class="save-success" id="save-success">✅ Respostas salvas com sucesso!</div>
-    </div>
-  </section>
+    </section>
 
-  <!-- QUIZ -->
-  <section id="quiz" class="section">
-    <div class="section-header">
-      <div class="section-icon">❓</div>
-      <div class="section-title">Quiz Rápido</div>
-    </div>
-    <div class="quiz-wrap">
+    <!-- QUIZ -->
+    <section id="quiz" class="section">
+      <div class="section-header">
+        <div class="section-icon">❓</div>
+        <div class="section-title">Quiz Rápido</div>
+      </div>
+      <div class="quiz-wrap">
 
-      <div class="qcard">
-        <div class="q-num">Pergunta 01</div>
-        <div class="q-text">O que significa "pressão pós-perda" no futebol?</div>
-        <div class="options" id="q1">
-          <button class="opt" onclick="answer('q1',this,false,'A pressão pós-perda ocorre logo após o time perder a bola, tentando recuperá-la imediatamente.')">Pressionar o árbitro após um erro</button>
-          <button class="opt" onclick="answer('q1',this,true,'Correto! Imediatamente após perder a bola, o time pressiona coletivamente para recuperá-la antes do adversário se organizar.')">Pressionar para recuperar a bola logo após perdê-la</button>
-          <button class="opt" onclick="answer('q1',this,false,'A pressão pós-perda ocorre logo após o time perder a bola, tentando recuperá-la imediatamente.')">Fazer falta logo após perder o jogo</button>
-          <button class="opt" onclick="answer('q1',this,false,'A pressão pós-perda ocorre logo após o time perder a bola, tentando recuperá-la imediatamente.')">Pressionar nos minutos finais da partida</button>
+        <div class="qcard">
+          <div class="q-num">Pergunta 01</div>
+          <div class="q-text">O que significa "pressão pós-perda" no futebol?</div>
+          <div class="options" id="q1">
+            <button class="opt"
+              onclick="answer('q1',this,false,'A pressão pós-perda ocorre logo após o time perder a bola, tentando recuperá-la imediatamente.')">Pressionar
+              o árbitro após um erro</button>
+            <button class="opt"
+              onclick="answer('q1',this,true,'Correto! Imediatamente após perder a bola, o time pressiona coletivamente para recuperá-la antes do adversário se organizar.')">Pressionar
+              para recuperar a bola logo após perdê-la</button>
+            <button class="opt"
+              onclick="answer('q1',this,false,'A pressão pós-perda ocorre logo após o time perder a bola, tentando recuperá-la imediatamente.')">Fazer
+              falta logo após perder o jogo</button>
+            <button class="opt"
+              onclick="answer('q1',this,false,'A pressão pós-perda ocorre logo após o time perder a bola, tentando recuperá-la imediatamente.')">Pressionar
+              nos minutos finais da partida</button>
+          </div>
+          <div class="feedback" id="q1-fb"></div>
         </div>
-        <div class="feedback" id="q1-fb"></div>
-      </div>
 
-      <div class="qcard">
-        <div class="q-num">Pergunta 02</div>
-        <div class="q-text">O que é "xG" nas estatísticas avançadas do futebol?</div>
-        <div class="options" id="q2">
-          <button class="opt" onclick="answer('q2',this,false,'xG significa "gols esperados", medindo a qualidade das chances de gol criadas.')">Número de gols marcados por um jogador</button>
-          <button class="opt" onclick="answer('q2',this,false,'xG significa "gols esperados", medindo a qualidade das chances de gol criadas.')">Quantidade de chutes a gol</button>
-          <button class="opt" onclick="answer('q2',this,true,'Correto! xG (gols esperados) mede a qualidade das chances criadas — um xG alto indica ótimas oportunidades de gol.')">Gols esperados — qualidade das chances criadas</button>
-          <button class="opt" onclick="answer('q2',this,false,'xG significa "gols esperados", medindo a qualidade das chances de gol criadas.')">Velocidade máxima do chute</button>
+        <div class="qcard">
+          <div class="q-num">Pergunta 02</div>
+          <div class="q-text">O que é "xG" nas estatísticas avançadas do futebol?</div>
+          <div class="options" id="q2">
+            <button class="opt" onclick="answer('q2',this,false,'xG significa " gols esperados", medindo a qualidade das
+              chances de gol criadas.')">Número de gols marcados por um jogador</button>
+            <button class="opt" onclick="answer('q2',this,false,'xG significa " gols esperados", medindo a qualidade das
+              chances de gol criadas.')">Quantidade de chutes a gol</button>
+            <button class="opt"
+              onclick="answer('q2',this,true,'Correto! xG (gols esperados) mede a qualidade das chances criadas — um xG alto indica ótimas oportunidades de gol.')">Gols
+              esperados — qualidade das chances criadas</button>
+            <button class="opt" onclick="answer('q2',this,false,'xG significa " gols esperados", medindo a qualidade das
+              chances de gol criadas.')">Velocidade máxima do chute</button>
+          </div>
+          <div class="feedback" id="q2-fb"></div>
         </div>
-        <div class="feedback" id="q2-fb"></div>
-      </div>
 
-      <div class="qcard">
-        <div class="q-num">Pergunta 03</div>
-        <div class="q-text">Qual é a principal vantagem da "linha alta" para um time?</div>
-        <div class="options" id="q3">
-          <button class="opt" onclick="answer('q3',this,false,'A linha alta comprime o espaço disponível para o adversário, forçando-o a jogar em um campo menor.')">Proteger melhor o próprio gol</button>
-          <button class="opt" onclick="answer('q3',this,true,'Correto! A linha alta comprime o espaço adversário, dificultando as jogadas e a progressão do time rival.')">Comprimir o espaço disponível para o adversário</button>
-          <button class="opt" onclick="answer('q3',this,false,'A linha alta comprime o espaço disponível para o adversário, forçando-o a jogar em um campo menor.')">Facilitar o contra-ataque rápido</button>
-          <button class="opt" onclick="answer('q3',this,false,'A linha alta comprime o espaço disponível para o adversário, forçando-o a jogar em um campo menor.')">Dar mais espaço para os atacantes</button>
+        <div class="qcard">
+          <div class="q-num">Pergunta 03</div>
+          <div class="q-text">Qual é a principal vantagem da "linha alta" para um time?</div>
+          <div class="options" id="q3">
+            <button class="opt"
+              onclick="answer('q3',this,false,'A linha alta comprime o espaço disponível para o adversário, forçando-o a jogar em um campo menor.')">Proteger
+              melhor o próprio gol</button>
+            <button class="opt"
+              onclick="answer('q3',this,true,'Correto! A linha alta comprime o espaço adversário, dificultando as jogadas e a progressão do time rival.')">Comprimir
+              o espaço disponível para o adversário</button>
+            <button class="opt"
+              onclick="answer('q3',this,false,'A linha alta comprime o espaço disponível para o adversário, forçando-o a jogar em um campo menor.')">Facilitar
+              o contra-ataque rápido</button>
+            <button class="opt"
+              onclick="answer('q3',this,false,'A linha alta comprime o espaço disponível para o adversário, forçando-o a jogar em um campo menor.')">Dar
+              mais espaço para os atacantes</button>
+          </div>
+          <div class="feedback" id="q3-fb"></div>
         </div>
-        <div class="feedback" id="q3-fb"></div>
-      </div>
 
-      <div class="qcard">
-        <div class="q-num">Pergunta 04</div>
-        <div class="q-text">O que são os "espaços entre linhas" no futebol?</div>
-        <div class="options" id="q4">
-          <button class="opt" onclick="answer('q4',this,false,'Espaços entre linhas são as regiões entre a defesa e o meio-campo, ou entre o meio e o ataque adversário.')">O corredor lateral do campo</button>
-          <button class="opt" onclick="answer('q4',this,false,'Espaços entre linhas são as regiões entre a defesa e o meio-campo, ou entre o meio e o ataque adversário.')">As marcas pintadas no gramado</button>
-          <button class="opt" onclick="answer('q4',this,true,'Correto! São regiões entre as linhas adversárias (defesa-meio ou meio-ataque), onde é difícil saber quem marca.')">Regiões entre as linhas defensivas e ofensivas adversárias</button>
-          <button class="opt" onclick="answer('q4',this,false,'Espaços entre linhas são as regiões entre a defesa e o meio-campo, ou entre o meio e o ataque adversário.')">O intervalo entre os dois tempos</button>
+        <div class="qcard">
+          <div class="q-num">Pergunta 04</div>
+          <div class="q-text">O que são os "espaços entre linhas" no futebol?</div>
+          <div class="options" id="q4">
+            <button class="opt"
+              onclick="answer('q4',this,false,'Espaços entre linhas são as regiões entre a defesa e o meio-campo, ou entre o meio e o ataque adversário.')">O
+              corredor lateral do campo</button>
+            <button class="opt"
+              onclick="answer('q4',this,false,'Espaços entre linhas são as regiões entre a defesa e o meio-campo, ou entre o meio e o ataque adversário.')">As
+              marcas pintadas no gramado</button>
+            <button class="opt"
+              onclick="answer('q4',this,true,'Correto! São regiões entre as linhas adversárias (defesa-meio ou meio-ataque), onde é difícil saber quem marca.')">Regiões
+              entre as linhas defensivas e ofensivas adversárias</button>
+            <button class="opt"
+              onclick="answer('q4',this,false,'Espaços entre linhas são as regiões entre a defesa e o meio-campo, ou entre o meio e o ataque adversário.')">O
+              intervalo entre os dois tempos</button>
+          </div>
+          <div class="feedback" id="q4-fb"></div>
         </div>
-        <div class="feedback" id="q4-fb"></div>
-      </div>
 
-      <div class="qcard">
-        <div class="q-num">Pergunta 05</div>
-        <div class="q-text">Um time com alta posse de bola necessariamente vai vencer a partida?</div>
-        <div class="options" id="q5">
-          <button class="opt" onclick="answer('q5',this,false,'Posse alta não garante vitória. O que importa é a qualidade das ações e das chances criadas.')">Sim, quem tem mais posse sempre vence</button>
-          <button class="opt" onclick="answer('q5',this,true,'Correto! Alta posse não garante vitória. O que importa é a qualidade das ações — muitos times vencem com menos posse usando contra-ataques eficientes.')">Não, a qualidade das ações é mais importante</button>
-          <button class="opt" onclick="answer('q5',this,false,'Posse alta não garante vitória. O que importa é a qualidade das ações e das chances criadas.')">Sim, porque cansa mais o adversário</button>
-          <button class="opt" onclick="answer('q5',this,false,'Posse alta não garante vitória. O que importa é a qualidade das ações e das chances criadas.')">Depende só do número de chutes</button>
+        <div class="qcard">
+          <div class="q-num">Pergunta 05</div>
+          <div class="q-text">Um time com alta posse de bola necessariamente vai vencer a partida?</div>
+          <div class="options" id="q5">
+            <button class="opt"
+              onclick="answer('q5',this,false,'Posse alta não garante vitória. O que importa é a qualidade das ações e das chances criadas.')">Sim,
+              quem tem mais posse sempre vence</button>
+            <button class="opt"
+              onclick="answer('q5',this,true,'Correto! Alta posse não garante vitória. O que importa é a qualidade das ações — muitos times vencem com menos posse usando contra-ataques eficientes.')">Não,
+              a qualidade das ações é mais importante</button>
+            <button class="opt"
+              onclick="answer('q5',this,false,'Posse alta não garante vitória. O que importa é a qualidade das ações e das chances criadas.')">Sim,
+              porque cansa mais o adversário</button>
+            <button class="opt"
+              onclick="answer('q5',this,false,'Posse alta não garante vitória. O que importa é a qualidade das ações e das chances criadas.')">Depende
+              só do número de chutes</button>
+          </div>
+          <div class="feedback" id="q5-fb"></div>
         </div>
-        <div class="feedback" id="q5-fb"></div>
+
+        <div class="score-card" id="score-card">
+          <div style="font-size:40px;margin-bottom:.5rem">🏆</div>
+          <div class="score-num" id="score-num">0/5</div>
+          <div class="score-label">respostas corretas</div>
+          <div class="score-msg" id="score-msg"></div>
+        </div>
+
       </div>
+    </section>
 
-      <div class="score-card" id="score-card">
-        <div style="font-size:40px;margin-bottom:.5rem">🏆</div>
-        <div class="score-num" id="score-num">0/5</div>
-        <div class="score-label">respostas corretas</div>
-        <div class="score-msg" id="score-msg"></div>
-      </div>
+  </div><!-- /container -->
 
-    </div>
-  </section>
-
-</div><!-- /container -->
-
-<script src="../js/aula10_futebol_avancado.js"></script>
+  <script src="../js/aula10_futebol_avancado.js"></script>
 
 
   <a href="../index.html" class="btn-voltar">⬅ Voltar</a>
 </body>
+
 </html>

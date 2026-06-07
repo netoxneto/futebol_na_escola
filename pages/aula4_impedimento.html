@@ -1,394 +1,481 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Aula 4 – Entendendo o Impedimento</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="../css/aula4_impedimento.css"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aula 4 – Entendendo o Impedimento</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="../css/aula4_impedimento.css" />
 </head>
+
 <body>
 
-<div class="hero">
-  <div class="hero-inner">
-    <span class="hero-badge">Educação Física · Aula 4</span>
-    <h1>ENTENDENDO O<br><span>IMPEDIMENTO</span></h1>
-    <p class="hero-desc">A regra mais famosa e debatida do futebol — explicada de forma clara e visual.</p>
-    <div class="hero-stats">
-      <div class="hero-stat">
-        <div class="val">1863</div>
-        <div class="lbl">regra criada</div>
-      </div>
-      <div class="hero-stat">
-        <div class="val">11</div>
-        <div class="lbl">regra da IFAB</div>
-      </div>
-      <div class="hero-stat">
-        <div class="val">VAR</div>
-        <div class="lbl">revisa o lance</div>
+  <div class="hero">
+    <div class="hero-inner">
+      <span class="hero-badge">Educação Física · Aula 4</span>
+      <h1>ENTENDENDO O<br><span>IMPEDIMENTO</span></h1>
+      <p class="hero-desc">A regra mais famosa e debatida do futebol — explicada de forma clara e visual.</p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="val">1863</div>
+          <div class="lbl">regra criada</div>
+        </div>
+        <div class="hero-stat">
+          <div class="val">11</div>
+          <div class="lbl">regra da IFAB</div>
+        </div>
+        <div class="hero-stat">
+          <div class="val">VAR</div>
+          <div class="lbl">revisa o lance</div>
+        </div>
       </div>
     </div>
+    <div class="hero-ball">🚩</div>
+
+    <nav class="nav-tabs">
+      <button class="nav-tab active" onclick="showSection('objetivos', event)">🎯 Objetivos</button>
+      <button class="nav-tab" onclick="showSection('conteudo', event)">📖 Conteúdo</button>
+      <button class="nav-tab" onclick="showSection('diagrama', event)">📐 Diagrama</button>
+      <button class="nav-tab" onclick="showSection('metodo', event)">🎬 Método</button>
+      <button class="nav-tab" onclick="showSection('atividade', event)">✏️ Atividade</button>
+      <button class="nav-tab" onclick="showSection('quiz', event)">❓ Quiz</button>
+    </nav>
   </div>
-  <div class="hero-ball">🚩</div>
 
-  <nav class="nav-tabs">
-    <button class="nav-tab active" onclick="showSection('objetivos', event)">🎯 Objetivos</button>
-    <button class="nav-tab" onclick="showSection('conteudo', event)">📖 Conteúdo</button>
-    <button class="nav-tab" onclick="showSection('diagrama', event)">📐 Diagrama</button>
-    <button class="nav-tab" onclick="showSection('metodo', event)">🎬 Método</button>
-    <button class="nav-tab" onclick="showSection('atividade', event)">✏️ Atividade</button>
-    <button class="nav-tab" onclick="showSection('quiz', event)">❓ Quiz</button>
-  </nav>
-</div>
+  <div class="container">
 
-<div class="container">
-
-  <!-- OBJETIVOS -->
-  <section id="objetivos" class="section active">
-    <div class="section-header">
-      <div class="section-icon">🎯</div>
-      <div class="section-title">Objetivos da Aula</div>
-    </div>
-    <div class="obj-grid">
-      <div class="obj-card">
-        <div class="obj-num">01</div>
-        <div class="obj-text">Compreender a <strong>regra mais famosa</strong> do futebol: o impedimento.</div>
+    <!-- OBJETIVOS -->
+    <section id="objetivos" class="section active">
+      <div class="section-header">
+        <div class="section-icon">🎯</div>
+        <div class="section-title">Objetivos da Aula</div>
       </div>
-      <div class="obj-card">
-        <div class="obj-num">02</div>
-        <div class="obj-text">Identificar <strong>quando ocorre</strong> e <strong>quando não ocorre</strong> o impedimento.</div>
+      <div class="obj-grid">
+        <div class="obj-card">
+          <div class="obj-num">01</div>
+          <div class="obj-text">Compreender a <strong>regra mais famosa</strong> do futebol: o impedimento.</div>
+        </div>
+        <div class="obj-card">
+          <div class="obj-num">02</div>
+          <div class="obj-text">Identificar <strong>quando ocorre</strong> e <strong>quando não ocorre</strong> o
+            impedimento.</div>
+        </div>
+        <div class="obj-card">
+          <div class="obj-num">03</div>
+          <div class="obj-text">Reconhecer lances de impedimento em <strong>situações reais de jogo</strong>.</div>
+        </div>
       </div>
-      <div class="obj-card">
-        <div class="obj-num">03</div>
-        <div class="obj-text">Reconhecer lances de impedimento em <strong>situações reais de jogo</strong>.</div>
+    </section>
+
+    <!-- CONTEÚDO -->
+    <section id="conteudo" class="section">
+      <div class="section-header">
+        <div class="section-icon">📖</div>
+        <div class="section-title">Conteúdo</div>
       </div>
-    </div>
-  </section>
+      <div class="content-list">
 
-  <!-- CONTEÚDO -->
-  <section id="conteudo" class="section">
-    <div class="section-header">
-      <div class="section-icon">📖</div>
-      <div class="section-title">Conteúdo</div>
-    </div>
-    <div class="content-list">
-
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon">🚩</div>
-            <div class="content-title">O que é o impedimento</div>
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon">🚩</div>
+              <div class="content-title">O que é o impedimento</div>
+            </div>
+            <span class="content-arrow">▾</span>
           </div>
-          <span class="content-arrow">▾</span>
-        </div>
-        <div class="content-body">
-          <p>O impedimento é uma regra oficial do futebol (Regra 11 da IFAB) que impede um jogador de receber a bola em posição de vantagem irregular. Um atleta está em impedimento quando, no momento do passe, qualquer parte do seu corpo que possa marcar gol — cabeça, tronco ou pé — está <strong>mais próxima da linha de fundo do adversário</strong> do que a bola e o <strong>penúltimo defensor</strong> adversário (normalmente o último jogador de linha, já que o goleiro costuma ser o último).</p>
-          <span class="tag">Conceito central</span>
-        </div>
-      </div>
-
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon">✅</div>
-            <div class="content-title">Quando ocorre o impedimento</div>
+          <div class="content-body">
+            <p>O impedimento é uma regra oficial do futebol (Regra 11 da IFAB) que impede um jogador de receber a bola
+              em posição de vantagem irregular. Um atleta está em impedimento quando, no momento do passe, qualquer
+              parte do seu corpo que possa marcar gol — cabeça, tronco ou pé — está <strong>mais próxima da linha de
+                fundo do adversário</strong> do que a bola e o <strong>penúltimo defensor</strong> adversário
+              (normalmente o último jogador de linha, já que o goleiro costuma ser o último).</p>
+            <span class="tag">Conceito central</span>
           </div>
-          <span class="content-arrow">▾</span>
         </div>
-        <div class="content-body">
-          <p>O impedimento só é marcado quando <strong>três condições</strong> acontecem ao mesmo tempo: (1) o jogador está em posição de impedimento; (2) a bola é tocada por um companheiro de equipe; (3) o jogador está <strong>ativamente envolvido</strong> no lance — ou seja, recebe a bola, disputando-a ou interferindo na ação do adversário. A posição é verificada no instante exato em que o companheiro toca a bola, não quando o jogador a recebe.</p>
-          <span class="tag">Quando acontece</span>
-        </div>
-      </div>
 
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon">❌</div>
-            <div class="content-title">Quando não ocorre o impedimento</div>
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon">✅</div>
+              <div class="content-title">Quando ocorre o impedimento</div>
+            </div>
+            <span class="content-arrow">▾</span>
           </div>
-          <span class="content-arrow">▾</span>
-        </div>
-        <div class="content-body">
-          <p>Não existe impedimento em diversas situações: quando o jogador recebe a bola diretamente de um <strong>tiro de meta</strong>, escanteio ou lateral; quando o jogador está na <strong>sua própria metade de campo</strong> no momento do passe; quando está <strong>alinhado</strong> com o penúltimo defensor; ou quando a bola parte de um adversário (rebote ou desvio intencional). Também não é impedimento se apenas os braços ou mãos estiverem adiantados, pois essas partes do corpo não podem marcar gols.</p>
-          <span class="tag">Exceções importantes</span>
-        </div>
-      </div>
-
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon">📏</div>
-            <div class="content-title">A linha imaginária e o VAR</div>
+          <div class="content-body">
+            <p>O impedimento só é marcado quando <strong>três condições</strong> acontecem ao mesmo tempo: (1) o jogador
+              está em posição de impedimento; (2) a bola é tocada por um companheiro de equipe; (3) o jogador está
+              <strong>ativamente envolvido</strong> no lance — ou seja, recebe a bola, disputando-a ou interferindo na
+              ação do adversário. A posição é verificada no instante exato em que o companheiro toca a bola, não quando
+              o jogador a recebe.</p>
+            <span class="tag">Quando acontece</span>
           </div>
-          <span class="content-arrow">▾</span>
         </div>
-        <div class="content-body">
-          <p>O árbitro assistente (bandeirinha) traça mentalmente uma <strong>linha imaginária vertical</strong> passando pelo penúltimo defensor. Se qualquer parte do corpo do atacante que possa marcar gol ultrapassar essa linha no momento do passe, há impedimento. O <strong>VAR (árbitro de vídeo)</strong>, quando disponível, desenha linhas digitais quadro a quadro para confirmar ou anular a decisão com máxima precisão.</p>
-          <span class="tag">Tecnologia no futebol</span>
+
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon">❌</div>
+              <div class="content-title">Quando não ocorre o impedimento</div>
+            </div>
+            <span class="content-arrow">▾</span>
+          </div>
+          <div class="content-body">
+            <p>Não existe impedimento em diversas situações: quando o jogador recebe a bola diretamente de um
+              <strong>tiro de meta</strong>, escanteio ou lateral; quando o jogador está na <strong>sua própria metade
+                de campo</strong> no momento do passe; quando está <strong>alinhado</strong> com o penúltimo defensor;
+              ou quando a bola parte de um adversário (rebote ou desvio intencional). Também não é impedimento se apenas
+              os braços ou mãos estiverem adiantados, pois essas partes do corpo não podem marcar gols.</p>
+            <span class="tag">Exceções importantes</span>
+          </div>
+        </div>
+
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon">📏</div>
+              <div class="content-title">A linha imaginária e o VAR</div>
+            </div>
+            <span class="content-arrow">▾</span>
+          </div>
+          <div class="content-body">
+            <p>O árbitro assistente (bandeirinha) traça mentalmente uma <strong>linha imaginária vertical</strong>
+              passando pelo penúltimo defensor. Se qualquer parte do corpo do atacante que possa marcar gol ultrapassar
+              essa linha no momento do passe, há impedimento. O <strong>VAR (árbitro de vídeo)</strong>, quando
+              disponível, desenha linhas digitais quadro a quadro para confirmar ou anular a decisão com máxima
+              precisão.</p>
+            <span class="tag">Tecnologia no futebol</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- DIAGRAMA -->
+    <section id="diagrama" class="section">
+      <div class="section-header">
+        <div class="section-icon">📐</div>
+        <div class="section-title">Diagrama do Impedimento</div>
+      </div>
+      <div class="diagram-wrap">
+
+        <!-- SVG: campo simplificado mostrando impedimento e não-impedimento -->
+        <svg class="offside" viewBox="0 0 620 360" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="str2" x="0" y="0" width="40" height="360" patternUnits="userSpaceOnUse">
+              <rect x="0" y="0" width="20" height="360" fill="#339944" />
+            </pattern>
+            <marker id="arrow-red" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+              <path d="M0,0 L8,4 L0,8 Z" fill="#ef4444" />
+            </marker>
+            <marker id="arrow-grn" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+              <path d="M0,0 L8,4 L0,8 Z" fill="#22c55e" />
+            </marker>
+          </defs>
+
+          <!-- fundo campo -->
+          <rect width="620" height="360" fill="#2d8a3e" rx="10" />
+          <rect width="620" height="360" fill="url(#str2)" rx="10" opacity=".35" />
+
+          <!-- metade direita do campo (ataque) -->
+          <rect x="20" y="20" width="580" height="320" fill="none" stroke="white" stroke-width="2" rx="2" />
+          <!-- linha central -->
+          <line x1="310" y1="20" x2="310" y2="340" stroke="white" stroke-width="2" stroke-dasharray="6,4" />
+          <!-- grande área direita (defesa, lado direito) -->
+          <rect x="490" y="100" width="110" height="160" fill="none" stroke="white" stroke-width="1.5" />
+          <!-- gol direito -->
+          <rect x="598" y="153" width="14" height="54" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="2" />
+          <!-- linha de impedimento (vertical) -->
+          <line x1="430" y1="20" x2="430" y2="340" stroke="#facc15" stroke-width="2" stroke-dasharray="7,4" />
+
+          <!-- LABEL: linha do impedimento -->
+          <text x="430" y="14" text-anchor="middle" font-size="10" fill="#facc15" font-family="DM Sans,sans-serif"
+            font-weight="600">linha do penúltimo defensor</text>
+
+          <!-- ── SITUAÇÃO A: IMPEDIMENTO ── -->
+          <!-- label situação A -->
+          <rect x="30" y="28" width="140" height="22" fill="rgba(239,68,68,0.85)" rx="6" />
+          <text x="100" y="43" text-anchor="middle" font-size="11" fill="white" font-family="DM Sans,sans-serif"
+            font-weight="600">❌ Em impedimento</text>
+
+          <!-- defensor (penúltimo) -->
+          <circle cx="430" cy="130" r="16" fill="#1e40af" stroke="white" stroke-width="2" />
+          <text x="430" y="135" text-anchor="middle" font-size="10" fill="white" font-family="DM Sans,sans-serif"
+            font-weight="600">DEF</text>
+          <text x="430" y="152" text-anchor="middle" font-size="9" fill="rgba(255,255,255,.75)"
+            font-family="DM Sans,sans-serif">penúltimo</text>
+
+          <!-- goleiro -->
+          <circle cx="585" cy="180" r="16" fill="#7c3aed" stroke="white" stroke-width="2" />
+          <text x="585" y="185" text-anchor="middle" font-size="10" fill="white" font-family="DM Sans,sans-serif"
+            font-weight="600">GOL</text>
+
+          <!-- atacante em impedimento (além da linha) -->
+          <circle cx="478" cy="130" r="16" fill="#ef4444" stroke="white" stroke-width="2" />
+          <text x="478" y="135" text-anchor="middle" font-size="10" fill="white" font-family="DM Sans,sans-serif"
+            font-weight="600">ATK</text>
+          <!-- seta do passe -->
+          <line x1="260" y1="180" x2="462" y2="136" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="6,3"
+            marker-end="url(#arrow-red)" />
+          <!-- passador -->
+          <circle cx="245" cy="185" r="14" fill="#ef4444" stroke="white" stroke-width="1.5" />
+          <text x="245" y="190" text-anchor="middle" font-size="10" fill="white"
+            font-family="DM Sans,sans-serif">ATK</text>
+          <!-- ícone x -->
+          <text x="358" y="156" font-size="18" fill="#ef4444" font-family="sans-serif">✕</text>
+
+          <!-- ── SITUAÇÃO B: SEM IMPEDIMENTO ── -->
+          <!-- label situação B -->
+          <rect x="30" y="220" width="160" height="22" fill="rgba(34,197,94,0.85)" rx="6" />
+          <text x="110" y="235" text-anchor="middle" font-size="11" fill="white" font-family="DM Sans,sans-serif"
+            font-weight="600">✓ Sem impedimento</text>
+
+          <!-- defensor 2 (mesma linha) -->
+          <circle cx="430" cy="280" r="16" fill="#1e40af" stroke="white" stroke-width="2" />
+          <text x="430" y="285" text-anchor="middle" font-size="10" fill="white" font-family="DM Sans,sans-serif"
+            font-weight="600">DEF</text>
+
+          <!-- atacante alinhado com defensor (sem impedimento) -->
+          <circle cx="405" cy="280" r="16" fill="#22c55e" stroke="white" stroke-width="2" />
+          <text x="405" y="285" text-anchor="middle" font-size="10" fill="white" font-family="DM Sans,sans-serif"
+            font-weight="600">ATK</text>
+
+          <!-- seta do passe -->
+          <line x1="260" y1="280" x2="388" y2="280" stroke="#22c55e" stroke-width="2.5" stroke-dasharray="6,3"
+            marker-end="url(#arrow-grn)" />
+          <!-- passador 2 -->
+          <circle cx="245" cy="280" r="14" fill="#22c55e" stroke="white" stroke-width="1.5" />
+          <text x="245" y="285" text-anchor="middle" font-size="10" fill="white"
+            font-family="DM Sans,sans-serif">ATK</text>
+          <!-- ícone check -->
+          <text x="320" y="272" font-size="16" fill="#22c55e" font-family="sans-serif">✓</text>
+
+          <!-- bola no passe A -->
+          <circle cx="320" cy="175" r="7" fill="white" stroke="#ccc" stroke-width="1" />
+          <!-- bola no passe B -->
+          <circle cx="320" cy="276" r="7" fill="white" stroke="#ccc" stroke-width="1" />
+
+          <!-- rodapé -->
+          <text x="310" y="354" text-anchor="middle" font-size="9" fill="rgba(255,255,255,.55)"
+            font-family="DM Sans,sans-serif">A posição é medida no instante em que o companheiro toca a bola</text>
+        </svg>
+
+        <div class="diagram-caption">
+          <strong>Leia o diagrama:</strong> A linha amarela tracejada representa o <em>penúltimo defensor</em>. No lance
+          vermelho (❌), o atacante está além dessa linha quando recebe o passe — impedimento. No lance verde (✓), o
+          atacante está alinhado ou atrás da linha — jogo válido. Lembre-se: braços e mãos <strong>não</strong> contam
+          para a medição.
         </div>
       </div>
+    </section>
 
-    </div>
-  </section>
-
-  <!-- DIAGRAMA -->
-  <section id="diagrama" class="section">
-    <div class="section-header">
-      <div class="section-icon">📐</div>
-      <div class="section-title">Diagrama do Impedimento</div>
-    </div>
-    <div class="diagram-wrap">
-
-      <!-- SVG: campo simplificado mostrando impedimento e não-impedimento -->
-      <svg class="offside" viewBox="0 0 620 360" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <pattern id="str2" x="0" y="0" width="40" height="360" patternUnits="userSpaceOnUse">
-            <rect x="0" y="0" width="20" height="360" fill="#339944"/>
-          </pattern>
-          <marker id="arrow-red" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
-            <path d="M0,0 L8,4 L0,8 Z" fill="#ef4444"/>
-          </marker>
-          <marker id="arrow-grn" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
-            <path d="M0,0 L8,4 L0,8 Z" fill="#22c55e"/>
-          </marker>
-        </defs>
-
-        <!-- fundo campo -->
-        <rect width="620" height="360" fill="#2d8a3e" rx="10"/>
-        <rect width="620" height="360" fill="url(#str2)" rx="10" opacity=".35"/>
-
-        <!-- metade direita do campo (ataque) -->
-        <rect x="20" y="20" width="580" height="320" fill="none" stroke="white" stroke-width="2" rx="2"/>
-        <!-- linha central -->
-        <line x1="310" y1="20" x2="310" y2="340" stroke="white" stroke-width="2" stroke-dasharray="6,4"/>
-        <!-- grande área direita (defesa, lado direito) -->
-        <rect x="490" y="100" width="110" height="160" fill="none" stroke="white" stroke-width="1.5"/>
-        <!-- gol direito -->
-        <rect x="598" y="153" width="14" height="54" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="2"/>
-        <!-- linha de impedimento (vertical) -->
-        <line x1="430" y1="20" x2="430" y2="340" stroke="#facc15" stroke-width="2" stroke-dasharray="7,4"/>
-
-        <!-- LABEL: linha do impedimento -->
-        <text x="430" y="14" text-anchor="middle" font-size="10" fill="#facc15" font-family="DM Sans,sans-serif" font-weight="600">linha do penúltimo defensor</text>
-
-        <!-- ── SITUAÇÃO A: IMPEDIMENTO ── -->
-        <!-- label situação A -->
-        <rect x="30" y="28" width="140" height="22" fill="rgba(239,68,68,0.85)" rx="6"/>
-        <text x="100" y="43" text-anchor="middle" font-size="11" fill="white" font-family="DM Sans,sans-serif" font-weight="600">❌ Em impedimento</text>
-
-        <!-- defensor (penúltimo) -->
-        <circle cx="430" cy="130" r="16" fill="#1e40af" stroke="white" stroke-width="2"/>
-        <text x="430" y="135" text-anchor="middle" font-size="10" fill="white" font-family="DM Sans,sans-serif" font-weight="600">DEF</text>
-        <text x="430" y="152" text-anchor="middle" font-size="9" fill="rgba(255,255,255,.75)" font-family="DM Sans,sans-serif">penúltimo</text>
-
-        <!-- goleiro -->
-        <circle cx="585" cy="180" r="16" fill="#7c3aed" stroke="white" stroke-width="2"/>
-        <text x="585" y="185" text-anchor="middle" font-size="10" fill="white" font-family="DM Sans,sans-serif" font-weight="600">GOL</text>
-
-        <!-- atacante em impedimento (além da linha) -->
-        <circle cx="478" cy="130" r="16" fill="#ef4444" stroke="white" stroke-width="2"/>
-        <text x="478" y="135" text-anchor="middle" font-size="10" fill="white" font-family="DM Sans,sans-serif" font-weight="600">ATK</text>
-        <!-- seta do passe -->
-        <line x1="260" y1="180" x2="462" y2="136" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="6,3" marker-end="url(#arrow-red)"/>
-        <!-- passador -->
-        <circle cx="245" cy="185" r="14" fill="#ef4444" stroke="white" stroke-width="1.5"/>
-        <text x="245" y="190" text-anchor="middle" font-size="10" fill="white" font-family="DM Sans,sans-serif">ATK</text>
-        <!-- ícone x -->
-        <text x="358" y="156" font-size="18" fill="#ef4444" font-family="sans-serif">✕</text>
-
-        <!-- ── SITUAÇÃO B: SEM IMPEDIMENTO ── -->
-        <!-- label situação B -->
-        <rect x="30" y="220" width="160" height="22" fill="rgba(34,197,94,0.85)" rx="6"/>
-        <text x="110" y="235" text-anchor="middle" font-size="11" fill="white" font-family="DM Sans,sans-serif" font-weight="600">✓ Sem impedimento</text>
-
-        <!-- defensor 2 (mesma linha) -->
-        <circle cx="430" cy="280" r="16" fill="#1e40af" stroke="white" stroke-width="2"/>
-        <text x="430" y="285" text-anchor="middle" font-size="10" fill="white" font-family="DM Sans,sans-serif" font-weight="600">DEF</text>
-
-        <!-- atacante alinhado com defensor (sem impedimento) -->
-        <circle cx="405" cy="280" r="16" fill="#22c55e" stroke="white" stroke-width="2"/>
-        <text x="405" y="285" text-anchor="middle" font-size="10" fill="white" font-family="DM Sans,sans-serif" font-weight="600">ATK</text>
-
-        <!-- seta do passe -->
-        <line x1="260" y1="280" x2="388" y2="280" stroke="#22c55e" stroke-width="2.5" stroke-dasharray="6,3" marker-end="url(#arrow-grn)"/>
-        <!-- passador 2 -->
-        <circle cx="245" cy="280" r="14" fill="#22c55e" stroke="white" stroke-width="1.5"/>
-        <text x="245" y="285" text-anchor="middle" font-size="10" fill="white" font-family="DM Sans,sans-serif">ATK</text>
-        <!-- ícone check -->
-        <text x="320" y="272" font-size="16" fill="#22c55e" font-family="sans-serif">✓</text>
-
-        <!-- bola no passe A -->
-        <circle cx="320" cy="175" r="7" fill="white" stroke="#ccc" stroke-width="1"/>
-        <!-- bola no passe B -->
-        <circle cx="320" cy="276" r="7" fill="white" stroke="#ccc" stroke-width="1"/>
-
-        <!-- rodapé -->
-        <text x="310" y="354" text-anchor="middle" font-size="9" fill="rgba(255,255,255,.55)" font-family="DM Sans,sans-serif">A posição é medida no instante em que o companheiro toca a bola</text>
-      </svg>
-
-      <div class="diagram-caption">
-        <strong>Leia o diagrama:</strong> A linha amarela tracejada representa o <em>penúltimo defensor</em>. No lance vermelho (❌), o atacante está além dessa linha quando recebe o passe — impedimento. No lance verde (✓), o atacante está alinhado ou atrás da linha — jogo válido. Lembre-se: braços e mãos <strong>não</strong> contam para a medição.
+    <!-- MÉTODO -->
+    <section id="metodo" class="section">
+      <div class="section-header">
+        <div class="section-icon">🎬</div>
+        <div class="section-title">Método da Aula</div>
       </div>
-    </div>
-  </section>
-
-  <!-- MÉTODO -->
-  <section id="metodo" class="section">
-    <div class="section-header">
-      <div class="section-icon">🎬</div>
-      <div class="section-title">Método da Aula</div>
-    </div>
-    <div class="metodo-wrap">
-      <p class="metodo-intro">A aula utiliza vídeos e análise pausada de lances reais para fixar a regra na prática. Siga os passos abaixo durante os estudos:</p>
-      <div class="metodo-steps">
-        <div class="metodo-step">
-          <div class="metodo-step-num">1</div>
-          <div class="metodo-step-text"><strong>Assista ao vídeo explicativo</strong> sobre a regra do impedimento, prestando atenção na posição dos jogadores no momento do passe.</div>
-        </div>
-        <div class="metodo-step">
-          <div class="metodo-step-num">2</div>
-          <div class="metodo-step-text"><strong>Pause e reveja</strong> os lances de impedimento destacados — observe a linha imaginária traçada pelo árbitro assistente ou pelo VAR.</div>
-        </div>
-        <div class="metodo-step">
-          <div class="metodo-step-num">3</div>
-          <div class="metodo-step-text"><strong>Compare situações</strong> de impedimento e não-impedimento para internalizar a diferença entre as posições dos jogadores.</div>
-        </div>
-        <div class="metodo-step">
-          <div class="metodo-step-num">4</div>
-          <div class="metodo-step-text"><strong>Discuta com os colegas</strong> lances polêmicos reais, justificando sua opinião com base na regra oficial.</div>
+      <div class="metodo-wrap">
+        <p class="metodo-intro">A aula utiliza vídeos e análise pausada de lances reais para fixar a regra na prática.
+          Siga os passos abaixo durante os estudos:</p>
+        <div class="metodo-steps">
+          <div class="metodo-step">
+            <div class="metodo-step-num">1</div>
+            <div class="metodo-step-text"><strong>Assista ao vídeo explicativo</strong> sobre a regra do impedimento,
+              prestando atenção na posição dos jogadores no momento do passe.</div>
+          </div>
+          <div class="metodo-step">
+            <div class="metodo-step-num">2</div>
+            <div class="metodo-step-text"><strong>Pause e reveja</strong> os lances de impedimento destacados — observe
+              a linha imaginária traçada pelo árbitro assistente ou pelo VAR.</div>
+          </div>
+          <div class="metodo-step">
+            <div class="metodo-step-num">3</div>
+            <div class="metodo-step-text"><strong>Compare situações</strong> de impedimento e não-impedimento para
+              internalizar a diferença entre as posições dos jogadores.</div>
+          </div>
+          <div class="metodo-step">
+            <div class="metodo-step-num">4</div>
+            <div class="metodo-step-text"><strong>Discuta com os colegas</strong> lances polêmicos reais, justificando
+              sua opinião com base na regra oficial.</div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ATIVIDADE -->
-  <section id="atividade" class="section">
-    <div class="section-header">
-      <div class="section-icon">✏️</div>
-      <div class="section-title">Atividade</div>
-    </div>
-    <div class="activity-card">
-      <p class="activity-intro">
-        Assista a vídeos de partidas de futebol e identifique lances de impedimento. Marque cada item conforme você completa a tarefa!
-      </p>
-      <ul class="task-list" id="tasks">
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Identifiquei o <strong>1º lance de impedimento</strong> e descrevi a posição do atacante em relação ao penúltimo defensor.</span>
-        </li>
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Identifiquei o <strong>2º lance de impedimento</strong> e expliquei por que a jogada foi anulada.</span>
-        </li>
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Identifiquei o <strong>3º lance de impedimento</strong> e indiquei qual parte do corpo ultrapassou a linha imaginária.</span>
-        </li>
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Encontrei ao menos <strong>um lance que pareceu impedimento, mas não foi marcado</strong>, e justifiquei por quê é válido.</span>
-        </li>
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Registrei minhas observações por escrito ou em áudio, indicando o tempo do vídeo de cada lance.</span>
-        </li>
-      </ul>
-      <div class="progress-wrap">
-        <div class="progress-label">
-          <span>Progresso</span>
-          <span id="progress-count">0 / 5</span>
-        </div>
-        <div class="progress-bar">
-          <div class="progress-fill" id="progress-fill"></div>
+    <!-- ATIVIDADE -->
+    <section id="atividade" class="section">
+      <div class="section-header">
+        <div class="section-icon">✏️</div>
+        <div class="section-title">Atividade</div>
+      </div>
+      <div class="activity-card">
+        <p class="activity-intro">
+          Assista a vídeos de partidas de futebol e identifique lances de impedimento. Marque cada item conforme você
+          completa a tarefa!
+        </p>
+        <ul class="task-list" id="tasks">
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Identifiquei o <strong>1º lance de impedimento</strong> e descrevi a posição do
+              atacante em relação ao penúltimo defensor.</span>
+          </li>
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Identifiquei o <strong>2º lance de impedimento</strong> e expliquei por que a jogada
+              foi anulada.</span>
+          </li>
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Identifiquei o <strong>3º lance de impedimento</strong> e indiquei qual parte do
+              corpo ultrapassou a linha imaginária.</span>
+          </li>
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Encontrei ao menos <strong>um lance que pareceu impedimento, mas não foi
+                marcado</strong>, e justifiquei por quê é válido.</span>
+          </li>
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Registrei minhas observações por escrito ou em áudio, indicando o tempo do vídeo de
+              cada lance.</span>
+          </li>
+        </ul>
+        <div class="progress-wrap">
+          <div class="progress-label">
+            <span>Progresso</span>
+            <span id="progress-count">0 / 5</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- QUIZ -->
-  <section id="quiz" class="section">
-    <div class="section-header">
-      <div class="section-icon">❓</div>
-      <div class="section-title">Quiz Rápido</div>
-    </div>
-    <div class="quiz-wrap">
+    <!-- QUIZ -->
+    <section id="quiz" class="section">
+      <div class="section-header">
+        <div class="section-icon">❓</div>
+        <div class="section-title">Quiz Rápido</div>
+      </div>
+      <div class="quiz-wrap">
 
-      <div class="question-card">
-        <div class="question-num">Pergunta 01</div>
-        <div class="question-text">Em qual momento exato a posição de impedimento é verificada?</div>
-        <div class="options" id="q1">
-          <button class="opt" onclick="answer('q1',this,false,'A posição é verificada no instante em que o companheiro toca a bola, não quando o jogador a recebe.')">Quando o atacante recebe a bola</button>
-          <button class="opt" onclick="answer('q1',this,true,'Correto! A posição de impedimento é medida no instante exato em que um companheiro de equipe toca a bola.')">No instante em que o companheiro toca a bola</button>
-          <button class="opt" onclick="answer('q1',this,false,'A posição é verificada no instante em que o companheiro toca a bola, não quando o jogador a recebe.')">Quando o atacante marca o gol</button>
-          <button class="opt" onclick="answer('q1',this,false,'A posição é verificada no instante em que o companheiro toca a bola, não quando o jogador a recebe.')">Quando o árbitro apita</button>
+        <div class="question-card">
+          <div class="question-num">Pergunta 01</div>
+          <div class="question-text">Em qual momento exato a posição de impedimento é verificada?</div>
+          <div class="options" id="q1">
+            <button class="opt"
+              onclick="answer('q1',this,false,'A posição é verificada no instante em que o companheiro toca a bola, não quando o jogador a recebe.')">Quando
+              o atacante recebe a bola</button>
+            <button class="opt"
+              onclick="answer('q1',this,true,'Correto! A posição de impedimento é medida no instante exato em que um companheiro de equipe toca a bola.')">No
+              instante em que o companheiro toca a bola</button>
+            <button class="opt"
+              onclick="answer('q1',this,false,'A posição é verificada no instante em que o companheiro toca a bola, não quando o jogador a recebe.')">Quando
+              o atacante marca o gol</button>
+            <button class="opt"
+              onclick="answer('q1',this,false,'A posição é verificada no instante em que o companheiro toca a bola, não quando o jogador a recebe.')">Quando
+              o árbitro apita</button>
+          </div>
+          <div class="feedback" id="q1-fb"></div>
         </div>
-        <div class="feedback" id="q1-fb"></div>
-      </div>
 
-      <div class="question-card">
-        <div class="question-num">Pergunta 02</div>
-        <div class="question-text">Quem é o "penúltimo defensor" mencionado na regra do impedimento?</div>
-        <div class="options" id="q2">
-          <button class="opt" onclick="answer('q2',this,false,'O penúltimo defensor é geralmente o último jogador de linha, pois o goleiro costuma ser o último defensor.')">O goleiro adversário</button>
-          <button class="opt" onclick="answer('q2',this,true,'Correto! O penúltimo defensor é geralmente o último zagueiro ou defensor de linha, pois o goleiro é o último.')">O último defensor de linha (geralmente um zagueiro)</button>
-          <button class="opt" onclick="answer('q2',this,false,'O penúltimo defensor é geralmente o último jogador de linha, pois o goleiro costuma ser o último defensor.')">O árbitro assistente</button>
-          <button class="opt" onclick="answer('q2',this,false,'O penúltimo defensor é geralmente o último jogador de linha, pois o goleiro costuma ser o último defensor.')">O capitão do time defensivo</button>
+        <div class="question-card">
+          <div class="question-num">Pergunta 02</div>
+          <div class="question-text">Quem é o "penúltimo defensor" mencionado na regra do impedimento?</div>
+          <div class="options" id="q2">
+            <button class="opt"
+              onclick="answer('q2',this,false,'O penúltimo defensor é geralmente o último jogador de linha, pois o goleiro costuma ser o último defensor.')">O
+              goleiro adversário</button>
+            <button class="opt"
+              onclick="answer('q2',this,true,'Correto! O penúltimo defensor é geralmente o último zagueiro ou defensor de linha, pois o goleiro é o último.')">O
+              último defensor de linha (geralmente um zagueiro)</button>
+            <button class="opt"
+              onclick="answer('q2',this,false,'O penúltimo defensor é geralmente o último jogador de linha, pois o goleiro costuma ser o último defensor.')">O
+              árbitro assistente</button>
+            <button class="opt"
+              onclick="answer('q2',this,false,'O penúltimo defensor é geralmente o último jogador de linha, pois o goleiro costuma ser o último defensor.')">O
+              capitão do time defensivo</button>
+          </div>
+          <div class="feedback" id="q2-fb"></div>
         </div>
-        <div class="feedback" id="q2-fb"></div>
-      </div>
 
-      <div class="question-card">
-        <div class="question-num">Pergunta 03</div>
-        <div class="question-text">Em qual dessas situações NÃO existe impedimento?</div>
-        <div class="options" id="q3">
-          <button class="opt" onclick="answer('q3',this,false,'Receber passe em posição adiantada durante o jogo comum configura impedimento, se as demais condições forem atendidas.')">O atacante está além do último defensor e recebe passe de companheiro</button>
-          <button class="opt" onclick="answer('q3',this,true,'Correto! Quando a bola é cobrada de escanteio, não há impedimento — independentemente da posição dos atacantes.')">O atacante recebe a bola diretamente de um escanteio</button>
-          <button class="opt" onclick="answer('q3',this,false,'A posição é medida no instante do passe, então a saída do defensor não muda o fato do impedimento.')">O defensor saiu correndo logo antes do passe</button>
-          <button class="opt" onclick="answer('q3',this,false,'Apenas braços e mãos não contam para impedimento — cabeça, tronco e pé contam.')">A cabeça do atacante está além da linha do defensor</button>
+        <div class="question-card">
+          <div class="question-num">Pergunta 03</div>
+          <div class="question-text">Em qual dessas situações NÃO existe impedimento?</div>
+          <div class="options" id="q3">
+            <button class="opt"
+              onclick="answer('q3',this,false,'Receber passe em posição adiantada durante o jogo comum configura impedimento, se as demais condições forem atendidas.')">O
+              atacante está além do último defensor e recebe passe de companheiro</button>
+            <button class="opt"
+              onclick="answer('q3',this,true,'Correto! Quando a bola é cobrada de escanteio, não há impedimento — independentemente da posição dos atacantes.')">O
+              atacante recebe a bola diretamente de um escanteio</button>
+            <button class="opt"
+              onclick="answer('q3',this,false,'A posição é medida no instante do passe, então a saída do defensor não muda o fato do impedimento.')">O
+              defensor saiu correndo logo antes do passe</button>
+            <button class="opt"
+              onclick="answer('q3',this,false,'Apenas braços e mãos não contam para impedimento — cabeça, tronco e pé contam.')">A
+              cabeça do atacante está além da linha do defensor</button>
+          </div>
+          <div class="feedback" id="q3-fb"></div>
         </div>
-        <div class="feedback" id="q3-fb"></div>
-      </div>
 
-      <div class="question-card">
-        <div class="question-num">Pergunta 04</div>
-        <div class="question-text">Qual parte do corpo NÃO é considerada na medição do impedimento?</div>
-        <div class="options" id="q4">
-          <button class="opt" onclick="answer('q4',this,false,'A cabeça pode marcar gol e portanto é considerada na medição do impedimento.')">Cabeça</button>
-          <button class="opt" onclick="answer('q4',this,false,'O pé pode marcar gol e portanto é considerado na medição do impedimento.')">Pé</button>
-          <button class="opt" onclick="answer('q4',this,true,'Correto! Braços e mãos não podem marcar gols, portanto não são considerados na medição do impedimento.')">Braços e mãos</button>
-          <button class="opt" onclick="answer('q4',this,false,'O tronco pode marcar gol e portanto é considerado na medição do impedimento.')">Tronco</button>
+        <div class="question-card">
+          <div class="question-num">Pergunta 04</div>
+          <div class="question-text">Qual parte do corpo NÃO é considerada na medição do impedimento?</div>
+          <div class="options" id="q4">
+            <button class="opt"
+              onclick="answer('q4',this,false,'A cabeça pode marcar gol e portanto é considerada na medição do impedimento.')">Cabeça</button>
+            <button class="opt"
+              onclick="answer('q4',this,false,'O pé pode marcar gol e portanto é considerado na medição do impedimento.')">Pé</button>
+            <button class="opt"
+              onclick="answer('q4',this,true,'Correto! Braços e mãos não podem marcar gols, portanto não são considerados na medição do impedimento.')">Braços
+              e mãos</button>
+            <button class="opt"
+              onclick="answer('q4',this,false,'O tronco pode marcar gol e portanto é considerado na medição do impedimento.')">Tronco</button>
+          </div>
+          <div class="feedback" id="q4-fb"></div>
         </div>
-        <div class="feedback" id="q4-fb"></div>
-      </div>
 
-      <div class="question-card">
-        <div class="question-num">Pergunta 05</div>
-        <div class="question-text">O que é o VAR e qual sua função na regra do impedimento?</div>
-        <div class="options" id="q5">
-          <button class="opt" onclick="answer('q5',this,false,'O VAR não substitui o árbitro em campo — ele auxilia com imagens de vídeo para revisar decisões.')">É o árbitro principal que substitui o bandeirinha</button>
-          <button class="opt" onclick="answer('q5',this,false,'O VAR é uma tecnologia de vídeo, não um sistema de GPS.')">É um sistema de GPS instalado na bola</button>
-          <button class="opt" onclick="answer('q5',this,true,'Correto! O VAR (árbitro de vídeo) usa linhas digitais quadro a quadro para revisar lances de impedimento com máxima precisão.')">É o árbitro de vídeo que usa linhas digitais para revisar o impedimento com precisão</button>
-          <button class="opt" onclick="answer('q5',this,false,'O VAR não marca faltas — ele revisa decisões do árbitro, como impedimentos e pênaltis.')">É um assistente que marca faltas automaticamente</button>
+        <div class="question-card">
+          <div class="question-num">Pergunta 05</div>
+          <div class="question-text">O que é o VAR e qual sua função na regra do impedimento?</div>
+          <div class="options" id="q5">
+            <button class="opt"
+              onclick="answer('q5',this,false,'O VAR não substitui o árbitro em campo — ele auxilia com imagens de vídeo para revisar decisões.')">É
+              o árbitro principal que substitui o bandeirinha</button>
+            <button class="opt"
+              onclick="answer('q5',this,false,'O VAR é uma tecnologia de vídeo, não um sistema de GPS.')">É um sistema
+              de GPS instalado na bola</button>
+            <button class="opt"
+              onclick="answer('q5',this,true,'Correto! O VAR (árbitro de vídeo) usa linhas digitais quadro a quadro para revisar lances de impedimento com máxima precisão.')">É
+              o árbitro de vídeo que usa linhas digitais para revisar o impedimento com precisão</button>
+            <button class="opt"
+              onclick="answer('q5',this,false,'O VAR não marca faltas — ele revisa decisões do árbitro, como impedimentos e pênaltis.')">É
+              um assistente que marca faltas automaticamente</button>
+          </div>
+          <div class="feedback" id="q5-fb"></div>
         </div>
-        <div class="feedback" id="q5-fb"></div>
+
+        <div class="score-card" id="score-card">
+          <div style="font-size:40px;margin-bottom:.5rem">🏆</div>
+          <div class="score-num" id="score-num">0/5</div>
+          <div class="score-label">respostas corretas</div>
+          <div class="score-msg" id="score-msg"></div>
+        </div>
+
       </div>
+    </section>
 
-      <div class="score-card" id="score-card">
-        <div style="font-size:40px;margin-bottom:.5rem">🏆</div>
-        <div class="score-num" id="score-num">0/5</div>
-        <div class="score-label">respostas corretas</div>
-        <div class="score-msg" id="score-msg"></div>
-      </div>
+  </div>
 
-    </div>
-  </section>
-
-</div>
-
-<script src="../js/aula4_impedimento.js"></script>
+  <script src="../js/aula4_impedimento.js"></script>
 
 
   <a href="../index.html" class="btn-voltar">⬅ Voltar</a>
 </body>
+
 </html>

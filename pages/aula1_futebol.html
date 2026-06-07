@@ -1,362 +1,440 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Aula 1 – O que é Futebol?</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="../css/aula1_futebol.css"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aula 1 – O que é Futebol?</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="../css/aula1_futebol.css" />
 </head>
+
 <body>
 
-<div class="hero">
-  <div class="hero-inner">
-    <span class="hero-badge">Educação Física · Aula 1</span>
-    <h1>O QUE É<br><span>FUTEBOL?</span></h1>
-    <p class="hero-desc">Fundamentos, história e estrutura do jogo mais popular do mundo.</p>
-    <div class="hero-stats">
-      <div class="hero-stat">
-        <div class="val">11</div>
-        <div class="lbl">jogadores por time</div>
-      </div>
-      <div class="hero-stat">
-        <div class="val">90</div>
-        <div class="lbl">minutos de jogo</div>
-      </div>
-      <div class="hero-stat">
-        <div class="val">200+</div>
-        <div class="lbl">países praticam</div>
+  <div class="hero">
+    <div class="hero-inner">
+      <span class="hero-badge">Educação Física · Aula 1</span>
+      <h1>O QUE É<br><span>FUTEBOL?</span></h1>
+      <p class="hero-desc">Fundamentos, história e estrutura do jogo mais popular do mundo.</p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="val">11</div>
+          <div class="lbl">jogadores por time</div>
+        </div>
+        <div class="hero-stat">
+          <div class="val">90</div>
+          <div class="lbl">minutos de jogo</div>
+        </div>
+        <div class="hero-stat">
+          <div class="val">200+</div>
+          <div class="lbl">países praticam</div>
+        </div>
       </div>
     </div>
+    <div class="hero-ball">⚽</div>
+
+    <nav class="nav-tabs">
+      <button class="nav-tab active" onclick="showSection('objetivos')">🎯 Objetivos</button>
+      <button class="nav-tab" onclick="showSection('conteudo')">📖 Conteúdo</button>
+      <button class="nav-tab" onclick="showSection('campo')">🏟️ O Campo</button>
+      <button class="nav-tab" onclick="showSection('atividade')">✏️ Atividade</button>
+      <button class="nav-tab" onclick="showSection('quiz')">❓ Quiz</button>
+    </nav>
   </div>
-  <div class="hero-ball">⚽</div>
 
-  <nav class="nav-tabs">
-    <button class="nav-tab active" onclick="showSection('objetivos')">🎯 Objetivos</button>
-    <button class="nav-tab" onclick="showSection('conteudo')">📖 Conteúdo</button>
-    <button class="nav-tab" onclick="showSection('campo')">🏟️ O Campo</button>
-    <button class="nav-tab" onclick="showSection('atividade')">✏️ Atividade</button>
-    <button class="nav-tab" onclick="showSection('quiz')">❓ Quiz</button>
-  </nav>
-</div>
+  <div class="container">
 
-<div class="container">
-
-  <!-- OBJETIVOS -->
-  <section id="objetivos" class="section active">
-    <div class="section-header">
-      <div class="section-icon">🎯</div>
-      <div class="section-title">Objetivos da Aula</div>
-    </div>
-    <div class="obj-grid">
-      <div class="obj-card">
-        <div class="obj-num">01</div>
-        <div class="obj-text">Entender a <strong>origem do futebol</strong> e como ele surgiu historicamente.</div>
+    <!-- OBJETIVOS -->
+    <section id="objetivos" class="section active">
+      <div class="section-header">
+        <div class="section-icon">🎯</div>
+        <div class="section-title">Objetivos da Aula</div>
       </div>
-      <div class="obj-card">
-        <div class="obj-num">02</div>
-        <div class="obj-text">Conhecer o <strong>objetivo do jogo</strong> e o que determina uma vitória.</div>
+      <div class="obj-grid">
+        <div class="obj-card">
+          <div class="obj-num">01</div>
+          <div class="obj-text">Entender a <strong>origem do futebol</strong> e como ele surgiu historicamente.</div>
+        </div>
+        <div class="obj-card">
+          <div class="obj-num">02</div>
+          <div class="obj-text">Conhecer o <strong>objetivo do jogo</strong> e o que determina uma vitória.</div>
+        </div>
+        <div class="obj-card">
+          <div class="obj-num">03</div>
+          <div class="obj-text">Identificar os <strong>elementos básicos</strong> de uma partida de futebol.</div>
+        </div>
       </div>
-      <div class="obj-card">
-        <div class="obj-num">03</div>
-        <div class="obj-text">Identificar os <strong>elementos básicos</strong> de uma partida de futebol.</div>
+    </section>
+
+    <!-- CONTEÚDO -->
+    <section id="conteudo" class="section">
+      <div class="section-header">
+        <div class="section-icon">📖</div>
+        <div class="section-title">Conteúdo</div>
       </div>
-    </div>
-  </section>
+      <div class="content-list">
 
-  <!-- CONTEÚDO -->
-  <section id="conteudo" class="section">
-    <div class="section-header">
-      <div class="section-icon">📖</div>
-      <div class="section-title">Conteúdo</div>
-    </div>
-    <div class="content-list">
-
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon">🌍</div>
-            <div class="content-title">O que é futebol</div>
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon">🌍</div>
+              <div class="content-title">O que é futebol</div>
+            </div>
+            <span class="content-arrow">▾</span>
           </div>
-          <span class="content-arrow">▾</span>
-        </div>
-        <div class="content-body">
-          <p>O futebol é um esporte coletivo criado e organizado pela primeira vez na <strong>Inglaterra em 1863</strong>, quando surgiu a Football Association — a primeira federação de futebol do mundo. O jogo consiste em duas equipes que tentam marcar gols na baliza adversária, utilizando principalmente os pés. O goleiro é o único jogador autorizado a usar as mãos dentro da própria área. Hoje, o futebol é o esporte mais popular do planeta, praticado em mais de 200 países e acompanhado por bilhões de pessoas.</p>
-          <span class="tag">História</span>
-        </div>
-      </div>
-
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon">👥</div>
-            <div class="content-title">Quantidade de jogadores</div>
+          <div class="content-body">
+            <p>O futebol é um esporte coletivo criado e organizado pela primeira vez na <strong>Inglaterra em
+                1863</strong>, quando surgiu a Football Association — a primeira federação de futebol do mundo. O jogo
+              consiste em duas equipes que tentam marcar gols na baliza adversária, utilizando principalmente os pés. O
+              goleiro é o único jogador autorizado a usar as mãos dentro da própria área. Hoje, o futebol é o esporte
+              mais popular do planeta, praticado em mais de 200 países e acompanhado por bilhões de pessoas.</p>
+            <span class="tag">História</span>
           </div>
-          <span class="content-arrow">▾</span>
         </div>
-        <div class="content-body">
-          <p>Cada time é composto por <strong>11 jogadores em campo</strong>, incluindo o goleiro. Além dos titulares, cada equipe pode ter jogadores reservas no banco. Ao longo da partida, são permitidas até <strong>5 substituições</strong> por time. Um jogador que é substituído não pode retornar ao jogo. O árbitro controla as substituições para garantir a fluidez do jogo.</p>
-          <span class="tag">Regras básicas</span>
-        </div>
-      </div>
 
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon">⏱️</div>
-            <div class="content-title">Duração da partida</div>
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon">👥</div>
+              <div class="content-title">Quantidade de jogadores</div>
+            </div>
+            <span class="content-arrow">▾</span>
           </div>
-          <span class="content-arrow">▾</span>
-        </div>
-        <div class="content-body">
-          <p>Uma partida oficial tem <strong>90 minutos</strong>, divididos em dois tempos de 45 minutos cada, com um intervalo de 15 minutos entre eles. O árbitro pode acrescentar minutos extras ao final de cada tempo para compensar paralisações, lesões ou substituições — isso é chamado de <strong>acréscimo</strong> ou "tempo adicionado". Em jogos eliminatórios com empate, pode haver prorrogação (2 × 15 min) e pênaltis.</p>
-          <span class="tag">Tempo de jogo</span>
-        </div>
-      </div>
-
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon">🏆</div>
-            <div class="content-title">Como se vence um jogo</div>
+          <div class="content-body">
+            <p>Cada time é composto por <strong>11 jogadores em campo</strong>, incluindo o goleiro. Além dos titulares,
+              cada equipe pode ter jogadores reservas no banco. Ao longo da partida, são permitidas até <strong>5
+                substituições</strong> por time. Um jogador que é substituído não pode retornar ao jogo. O árbitro
+              controla as substituições para garantir a fluidez do jogo.</p>
+            <span class="tag">Regras básicas</span>
           </div>
-          <span class="content-arrow">▾</span>
         </div>
-        <div class="content-body">
-          <p>Vence o time que <strong>marcar mais gols</strong> ao final dos 90 minutos regulamentares. Um gol é marcado quando a bola ultrapassa completamente a linha do gol entre os dois postes e abaixo da trave. Se o placar estiver igual, a partida termina em <strong>empate</strong>. Em fases eliminatórias, o empate pode levar à prorrogação e, se necessário, à disputa de pênaltis para definir o vencedor.</p>
-          <span class="tag">Objetivo do jogo</span>
-        </div>
-      </div>
 
-      <div class="content-card" onclick="toggleCard(this)">
-        <div class="content-header">
-          <div class="content-left">
-            <div class="content-icon">🏟️</div>
-            <div class="content-title">Estrutura do campo</div>
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon">⏱️</div>
+              <div class="content-title">Duração da partida</div>
+            </div>
+            <span class="content-arrow">▾</span>
           </div>
-          <span class="content-arrow">▾</span>
+          <div class="content-body">
+            <p>Uma partida oficial tem <strong>90 minutos</strong>, divididos em dois tempos de 45 minutos cada, com um
+              intervalo de 15 minutos entre eles. O árbitro pode acrescentar minutos extras ao final de cada tempo para
+              compensar paralisações, lesões ou substituições — isso é chamado de <strong>acréscimo</strong> ou "tempo
+              adicionado". Em jogos eliminatórios com empate, pode haver prorrogação (2 × 15 min) e pênaltis.</p>
+            <span class="tag">Tempo de jogo</span>
+          </div>
         </div>
-        <div class="content-body">
-          <p>O campo oficial tem entre <strong>90–120 m de comprimento</strong> e <strong>45–90 m de largura</strong>. Possui: linha lateral, linha de fundo, círculo central, grande área, área do goleiro, marca do pênalti e dois gols (7,32 m × 2,44 m). Para saber mais, veja a aba <em>O Campo</em> com o diagrama completo.</p>
-          <span class="tag">Estrutura</span>
+
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon">🏆</div>
+              <div class="content-title">Como se vence um jogo</div>
+            </div>
+            <span class="content-arrow">▾</span>
+          </div>
+          <div class="content-body">
+            <p>Vence o time que <strong>marcar mais gols</strong> ao final dos 90 minutos regulamentares. Um gol é
+              marcado quando a bola ultrapassa completamente a linha do gol entre os dois postes e abaixo da trave. Se o
+              placar estiver igual, a partida termina em <strong>empate</strong>. Em fases eliminatórias, o empate pode
+              levar à prorrogação e, se necessário, à disputa de pênaltis para definir o vencedor.</p>
+            <span class="tag">Objetivo do jogo</span>
+          </div>
+        </div>
+
+        <div class="content-card" onclick="toggleCard(this)">
+          <div class="content-header">
+            <div class="content-left">
+              <div class="content-icon">🏟️</div>
+              <div class="content-title">Estrutura do campo</div>
+            </div>
+            <span class="content-arrow">▾</span>
+          </div>
+          <div class="content-body">
+            <p>O campo oficial tem entre <strong>90–120 m de comprimento</strong> e <strong>45–90 m de largura</strong>.
+              Possui: linha lateral, linha de fundo, círculo central, grande área, área do goleiro, marca do pênalti e
+              dois gols (7,32 m × 2,44 m). Para saber mais, veja a aba <em>O Campo</em> com o diagrama completo.</p>
+            <span class="tag">Estrutura</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CAMPO -->
+    <section id="campo" class="section">
+      <div class="section-header">
+        <div class="section-icon">🏟️</div>
+        <div class="section-title">Estrutura do Campo</div>
+      </div>
+      <div class="field-wrap">
+        <svg class="field" viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+          <!-- fundo -->
+          <rect width="600" height="380" fill="#2d8a3e" rx="10" />
+          <!-- listras -->
+          <defs>
+            <pattern id="str" x="0" y="0" width="40" height="380" patternUnits="userSpaceOnUse">
+              <rect x="0" y="0" width="20" height="380" fill="#339944" />
+            </pattern>
+          </defs>
+          <rect width="600" height="380" fill="url(#str)" rx="10" opacity=".4" />
+          <!-- borda do campo -->
+          <rect x="24" y="24" width="552" height="332" fill="none" stroke="white" stroke-width="2.5" rx="2" />
+          <!-- linha central -->
+          <line x1="300" y1="24" x2="300" y2="356" stroke="white" stroke-width="2" />
+          <!-- círculo central -->
+          <circle cx="300" cy="190" r="52" fill="none" stroke="white" stroke-width="2" />
+          <circle cx="300" cy="190" r="4" fill="white" />
+          <!-- grande área esquerda -->
+          <rect x="24" y="114" width="100" height="152" fill="none" stroke="white" stroke-width="2" />
+          <!-- área do goleiro esquerda -->
+          <rect x="24" y="150" width="44" height="80" fill="none" stroke="white" stroke-width="2" />
+          <!-- gol esquerdo -->
+          <rect x="8" y="167" width="16" height="46" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="2.5" />
+          <!-- pênalti esquerdo -->
+          <circle cx="88" cy="190" r="3.5" fill="white" />
+          <!-- semicírculo grande área esquerda -->
+          <path d="M 124,143 A 52,52 0 0,1 124,237" fill="none" stroke="white" stroke-width="2"
+            stroke-dasharray="5,4" />
+          <!-- grande área direita -->
+          <rect x="476" y="114" width="100" height="152" fill="none" stroke="white" stroke-width="2" />
+          <!-- área do goleiro direita -->
+          <rect x="532" y="150" width="44" height="80" fill="none" stroke="white" stroke-width="2" />
+          <!-- gol direito -->
+          <rect x="576" y="167" width="16" height="46" fill="rgba(255,255,255,0.15)" stroke="white"
+            stroke-width="2.5" />
+          <!-- pênalti direito -->
+          <circle cx="512" cy="190" r="3.5" fill="white" />
+          <!-- semicírculo grande área direita -->
+          <path d="M 476,143 A 52,52 0 0,0 476,237" fill="none" stroke="white" stroke-width="2"
+            stroke-dasharray="5,4" />
+          <!-- cantos -->
+          <path d="M24,32 A12,12 0 0,1 32,24" fill="none" stroke="white" stroke-width="1.5" />
+          <path d="M568,24 A12,12 0 0,1 576,32" fill="none" stroke="white" stroke-width="1.5" />
+          <path d="M24,348 A12,12 0 0,0 32,356" fill="none" stroke="white" stroke-width="1.5" />
+          <path d="M576,348 A12,12 0 0,1 568,356" fill="none" stroke="white" stroke-width="1.5" />
+          <!-- LABELS -->
+          <!-- topo -->
+          <text x="300" y="14" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.75)"
+            font-family="DM Sans,sans-serif">linha lateral</text>
+          <!-- fundo -->
+          <text x="300" y="374" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.75)"
+            font-family="DM Sans,sans-serif">linha de fundo</text>
+          <!-- grande área esq -->
+          <text x="74" y="100" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.9)"
+            font-family="DM Sans,sans-serif">grande área</text>
+          <!-- área goleiro esq -->
+          <text x="44" y="245" text-anchor="middle" font-size="8.5" fill="rgba(255,255,255,0.85)"
+            font-family="DM Sans,sans-serif">área do</text>
+          <text x="44" y="256" text-anchor="middle" font-size="8.5" fill="rgba(255,255,255,0.85)"
+            font-family="DM Sans,sans-serif">goleiro</text>
+          <!-- pênalti esq -->
+          <text x="88" y="210" text-anchor="middle" font-size="8" fill="rgba(255,255,255,0.75)"
+            font-family="DM Sans,sans-serif">pênalti</text>
+          <!-- gol esq -->
+          <text x="4" y="193" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.9)"
+            font-family="DM Sans,sans-serif" writing-mode="tb">gol</text>
+          <!-- círculo central -->
+          <text x="300" y="178" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.85)"
+            font-family="DM Sans,sans-serif">círculo</text>
+          <text x="300" y="190" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.85)"
+            font-family="DM Sans,sans-serif">central</text>
+          <!-- linha central -->
+          <text x="300" y="370" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0)"
+            font-family="DM Sans,sans-serif"></text>
+          <!-- gol dir -->
+          <text x="596" y="193" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.9)"
+            font-family="DM Sans,sans-serif" writing-mode="tb">gol</text>
+          <!-- grande área dir -->
+          <text x="526" y="100" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.9)"
+            font-family="DM Sans,sans-serif">grande área</text>
+          <!-- medidas -->
+          <text x="300" y="43" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.5)"
+            font-family="DM Sans,sans-serif">⟵ 90–120 m ⟶</text>
+        </svg>
+
+        <div class="field-legend">
+          <div class="legend-item">
+            <div class="legend-dot" style="background:white;border:1px solid #aaa"></div> Linhas oficiais
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot" style="background:rgba(255,255,255,0.3);border:1px solid #aaa"></div> Gol (7,32 m ×
+            2,44 m)
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot" style="background:white;opacity:.5"></div> Marca do pênalti
+          </div>
+          <div class="legend-item" style="font-size:11px;color:var(--gray-400);">— — semicírculo (tracejado)</div>
         </div>
       </div>
+    </section>
 
-    </div>
-  </section>
-
-  <!-- CAMPO -->
-  <section id="campo" class="section">
-    <div class="section-header">
-      <div class="section-icon">🏟️</div>
-      <div class="section-title">Estrutura do Campo</div>
-    </div>
-    <div class="field-wrap">
-      <svg class="field" viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-        <!-- fundo -->
-        <rect width="600" height="380" fill="#2d8a3e" rx="10"/>
-        <!-- listras -->
-        <defs>
-          <pattern id="str" x="0" y="0" width="40" height="380" patternUnits="userSpaceOnUse">
-            <rect x="0" y="0" width="20" height="380" fill="#339944"/>
-          </pattern>
-        </defs>
-        <rect width="600" height="380" fill="url(#str)" rx="10" opacity=".4"/>
-        <!-- borda do campo -->
-        <rect x="24" y="24" width="552" height="332" fill="none" stroke="white" stroke-width="2.5" rx="2"/>
-        <!-- linha central -->
-        <line x1="300" y1="24" x2="300" y2="356" stroke="white" stroke-width="2"/>
-        <!-- círculo central -->
-        <circle cx="300" cy="190" r="52" fill="none" stroke="white" stroke-width="2"/>
-        <circle cx="300" cy="190" r="4" fill="white"/>
-        <!-- grande área esquerda -->
-        <rect x="24" y="114" width="100" height="152" fill="none" stroke="white" stroke-width="2"/>
-        <!-- área do goleiro esquerda -->
-        <rect x="24" y="150" width="44" height="80" fill="none" stroke="white" stroke-width="2"/>
-        <!-- gol esquerdo -->
-        <rect x="8" y="167" width="16" height="46" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="2.5"/>
-        <!-- pênalti esquerdo -->
-        <circle cx="88" cy="190" r="3.5" fill="white"/>
-        <!-- semicírculo grande área esquerda -->
-        <path d="M 124,143 A 52,52 0 0,1 124,237" fill="none" stroke="white" stroke-width="2" stroke-dasharray="5,4"/>
-        <!-- grande área direita -->
-        <rect x="476" y="114" width="100" height="152" fill="none" stroke="white" stroke-width="2"/>
-        <!-- área do goleiro direita -->
-        <rect x="532" y="150" width="44" height="80" fill="none" stroke="white" stroke-width="2"/>
-        <!-- gol direito -->
-        <rect x="576" y="167" width="16" height="46" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="2.5"/>
-        <!-- pênalti direito -->
-        <circle cx="512" cy="190" r="3.5" fill="white"/>
-        <!-- semicírculo grande área direita -->
-        <path d="M 476,143 A 52,52 0 0,0 476,237" fill="none" stroke="white" stroke-width="2" stroke-dasharray="5,4"/>
-        <!-- cantos -->
-        <path d="M24,32 A12,12 0 0,1 32,24" fill="none" stroke="white" stroke-width="1.5"/>
-        <path d="M568,24 A12,12 0 0,1 576,32" fill="none" stroke="white" stroke-width="1.5"/>
-        <path d="M24,348 A12,12 0 0,0 32,356" fill="none" stroke="white" stroke-width="1.5"/>
-        <path d="M576,348 A12,12 0 0,1 568,356" fill="none" stroke="white" stroke-width="1.5"/>
-        <!-- LABELS -->
-        <!-- topo -->
-        <text x="300" y="14" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.75)" font-family="DM Sans,sans-serif">linha lateral</text>
-        <!-- fundo -->
-        <text x="300" y="374" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.75)" font-family="DM Sans,sans-serif">linha de fundo</text>
-        <!-- grande área esq -->
-        <text x="74" y="100" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.9)" font-family="DM Sans,sans-serif">grande área</text>
-        <!-- área goleiro esq -->
-        <text x="44" y="245" text-anchor="middle" font-size="8.5" fill="rgba(255,255,255,0.85)" font-family="DM Sans,sans-serif">área do</text>
-        <text x="44" y="256" text-anchor="middle" font-size="8.5" fill="rgba(255,255,255,0.85)" font-family="DM Sans,sans-serif">goleiro</text>
-        <!-- pênalti esq -->
-        <text x="88" y="210" text-anchor="middle" font-size="8" fill="rgba(255,255,255,0.75)" font-family="DM Sans,sans-serif">pênalti</text>
-        <!-- gol esq -->
-        <text x="4" y="193" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.9)" font-family="DM Sans,sans-serif" writing-mode="tb">gol</text>
-        <!-- círculo central -->
-        <text x="300" y="178" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.85)" font-family="DM Sans,sans-serif">círculo</text>
-        <text x="300" y="190" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.85)" font-family="DM Sans,sans-serif">central</text>
-        <!-- linha central -->
-        <text x="300" y="370" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0)" font-family="DM Sans,sans-serif"></text>
-        <!-- gol dir -->
-        <text x="596" y="193" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.9)" font-family="DM Sans,sans-serif" writing-mode="tb">gol</text>
-        <!-- grande área dir -->
-        <text x="526" y="100" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.9)" font-family="DM Sans,sans-serif">grande área</text>
-        <!-- medidas -->
-        <text x="300" y="43" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.5)" font-family="DM Sans,sans-serif">⟵  90–120 m  ⟶</text>
-      </svg>
-
-      <div class="field-legend">
-        <div class="legend-item"><div class="legend-dot" style="background:white;border:1px solid #aaa"></div> Linhas oficiais</div>
-        <div class="legend-item"><div class="legend-dot" style="background:rgba(255,255,255,0.3);border:1px solid #aaa"></div> Gol (7,32 m × 2,44 m)</div>
-        <div class="legend-item"><div class="legend-dot" style="background:white;opacity:.5"></div> Marca do pênalti</div>
-        <div class="legend-item" style="font-size:11px;color:var(--gray-400);">— — semicírculo (tracejado)</div>
+    <!-- ATIVIDADE -->
+    <section id="atividade" class="section">
+      <div class="section-header">
+        <div class="section-icon">✏️</div>
+        <div class="section-title">Atividade</div>
       </div>
-    </div>
-  </section>
-
-  <!-- ATIVIDADE -->
-  <section id="atividade" class="section">
-    <div class="section-header">
-      <div class="section-icon">✏️</div>
-      <div class="section-title">Atividade</div>
-    </div>
-    <div class="activity-card">
-      <p class="activity-intro">
-        Assista aos melhores momentos de uma partida de futebol e marque os itens que você conseguiu identificar. Tente prestar atenção em todos os detalhes do jogo!
-      </p>
-      <ul class="task-list" id="tasks">
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Identifiquei quem fez os gols da partida e em que minuto cada gol foi marcado.</span>
-        </li>
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Identifiquei quem venceu o jogo e qual foi o placar final.</span>
-        </li>
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Observei quanto tempo durou o jogo e se houve acréscimos.</span>
-        </li>
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Percebi a divisão do campo e onde cada jogador atuava.</span>
-        </li>
-        <li class="task-item" onclick="checkTask(this)">
-          <div class="check-box">✓</div>
-          <span class="task-text">Observei o papel do árbitro durante a partida.</span>
-        </li>
-      </ul>
-      <div class="progress-wrap">
-        <div class="progress-label">
-          <span>Progresso</span>
-          <span id="progress-count">0 / 5</span>
-        </div>
-        <div class="progress-bar">
-          <div class="progress-fill" id="progress-fill"></div>
+      <div class="activity-card">
+        <p class="activity-intro">
+          Assista aos melhores momentos de uma partida de futebol e marque os itens que você conseguiu identificar.
+          Tente prestar atenção em todos os detalhes do jogo!
+        </p>
+        <ul class="task-list" id="tasks">
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Identifiquei quem fez os gols da partida e em que minuto cada gol foi
+              marcado.</span>
+          </li>
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Identifiquei quem venceu o jogo e qual foi o placar final.</span>
+          </li>
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Observei quanto tempo durou o jogo e se houve acréscimos.</span>
+          </li>
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Percebi a divisão do campo e onde cada jogador atuava.</span>
+          </li>
+          <li class="task-item" onclick="checkTask(this)">
+            <div class="check-box">✓</div>
+            <span class="task-text">Observei o papel do árbitro durante a partida.</span>
+          </li>
+        </ul>
+        <div class="progress-wrap">
+          <div class="progress-label">
+            <span>Progresso</span>
+            <span id="progress-count">0 / 5</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- QUIZ -->
-  <section id="quiz" class="section">
-    <div class="section-header">
-      <div class="section-icon">❓</div>
-      <div class="section-title">Quiz Rápido</div>
-    </div>
-    <div class="quiz-wrap">
+    <!-- QUIZ -->
+    <section id="quiz" class="section">
+      <div class="section-header">
+        <div class="section-icon">❓</div>
+        <div class="section-title">Quiz Rápido</div>
+      </div>
+      <div class="quiz-wrap">
 
-      <div class="question-card">
-        <div class="question-num">Pergunta 01</div>
-        <div class="question-text">Quantos jogadores cada time coloca em campo ao mesmo tempo?</div>
-        <div class="options" id="q1">
-          <button class="opt" onclick="answer('q1',this,false,'São 11 jogadores por time, incluindo o goleiro.')">9 jogadores</button>
-          <button class="opt" onclick="answer('q1',this,true,'Correto! Cada time joga com 11 jogadores, incluindo o goleiro.')">11 jogadores</button>
-          <button class="opt" onclick="answer('q1',this,false,'São 11 jogadores por time, incluindo o goleiro.')">10 jogadores</button>
-          <button class="opt" onclick="answer('q1',this,false,'São 11 jogadores por time, incluindo o goleiro.')">13 jogadores</button>
+        <div class="question-card">
+          <div class="question-num">Pergunta 01</div>
+          <div class="question-text">Quantos jogadores cada time coloca em campo ao mesmo tempo?</div>
+          <div class="options" id="q1">
+            <button class="opt" onclick="answer('q1',this,false,'São 11 jogadores por time, incluindo o goleiro.')">9
+              jogadores</button>
+            <button class="opt"
+              onclick="answer('q1',this,true,'Correto! Cada time joga com 11 jogadores, incluindo o goleiro.')">11
+              jogadores</button>
+            <button class="opt" onclick="answer('q1',this,false,'São 11 jogadores por time, incluindo o goleiro.')">10
+              jogadores</button>
+            <button class="opt" onclick="answer('q1',this,false,'São 11 jogadores por time, incluindo o goleiro.')">13
+              jogadores</button>
+          </div>
+          <div class="feedback" id="q1-fb"></div>
         </div>
-        <div class="feedback" id="q1-fb"></div>
-      </div>
 
-      <div class="question-card">
-        <div class="question-num">Pergunta 02</div>
-        <div class="question-text">Quantos minutos dura uma partida oficial de futebol?</div>
-        <div class="options" id="q2">
-          <button class="opt" onclick="answer('q2',this,false,'Uma partida oficial dura 90 minutos — dois tempos de 45 minutos.')">60 minutos</button>
-          <button class="opt" onclick="answer('q2',this,false,'Uma partida oficial dura 90 minutos — dois tempos de 45 minutos.')">80 minutos</button>
-          <button class="opt" onclick="answer('q2',this,true,'Correto! São 90 minutos, divididos em dois tempos de 45 minutos com intervalo de 15 minutos.')">90 minutos</button>
-          <button class="opt" onclick="answer('q2',this,false,'Uma partida oficial dura 90 minutos — dois tempos de 45 minutos.')">120 minutos</button>
+        <div class="question-card">
+          <div class="question-num">Pergunta 02</div>
+          <div class="question-text">Quantos minutos dura uma partida oficial de futebol?</div>
+          <div class="options" id="q2">
+            <button class="opt"
+              onclick="answer('q2',this,false,'Uma partida oficial dura 90 minutos — dois tempos de 45 minutos.')">60
+              minutos</button>
+            <button class="opt"
+              onclick="answer('q2',this,false,'Uma partida oficial dura 90 minutos — dois tempos de 45 minutos.')">80
+              minutos</button>
+            <button class="opt"
+              onclick="answer('q2',this,true,'Correto! São 90 minutos, divididos em dois tempos de 45 minutos com intervalo de 15 minutos.')">90
+              minutos</button>
+            <button class="opt"
+              onclick="answer('q2',this,false,'Uma partida oficial dura 90 minutos — dois tempos de 45 minutos.')">120
+              minutos</button>
+          </div>
+          <div class="feedback" id="q2-fb"></div>
         </div>
-        <div class="feedback" id="q2-fb"></div>
-      </div>
 
-      <div class="question-card">
-        <div class="question-num">Pergunta 03</div>
-        <div class="question-text">Onde o futebol foi organizado pela primeira vez como esporte oficial?</div>
-        <div class="options" id="q3">
-          <button class="opt" onclick="answer('q3',this,false,'O futebol foi organizado oficialmente na Inglaterra, em 1863, com a criação da Football Association.')">Brasil</button>
-          <button class="opt" onclick="answer('q3',this,true,'Correto! A Football Association foi fundada na Inglaterra em 1863, oficializando o futebol.')">Inglaterra</button>
-          <button class="opt" onclick="answer('q3',this,false,'O futebol foi organizado oficialmente na Inglaterra, em 1863, com a criação da Football Association.')">França</button>
-          <button class="opt" onclick="answer('q3',this,false,'O futebol foi organizado oficialmente na Inglaterra, em 1863, com a criação da Football Association.')">Alemanha</button>
+        <div class="question-card">
+          <div class="question-num">Pergunta 03</div>
+          <div class="question-text">Onde o futebol foi organizado pela primeira vez como esporte oficial?</div>
+          <div class="options" id="q3">
+            <button class="opt"
+              onclick="answer('q3',this,false,'O futebol foi organizado oficialmente na Inglaterra, em 1863, com a criação da Football Association.')">Brasil</button>
+            <button class="opt"
+              onclick="answer('q3',this,true,'Correto! A Football Association foi fundada na Inglaterra em 1863, oficializando o futebol.')">Inglaterra</button>
+            <button class="opt"
+              onclick="answer('q3',this,false,'O futebol foi organizado oficialmente na Inglaterra, em 1863, com a criação da Football Association.')">França</button>
+            <button class="opt"
+              onclick="answer('q3',this,false,'O futebol foi organizado oficialmente na Inglaterra, em 1863, com a criação da Football Association.')">Alemanha</button>
+          </div>
+          <div class="feedback" id="q3-fb"></div>
         </div>
-        <div class="feedback" id="q3-fb"></div>
-      </div>
 
-      <div class="question-card">
-        <div class="question-num">Pergunta 04</div>
-        <div class="question-text">O que é o "acréscimo" no futebol?</div>
-        <div class="options" id="q4">
-          <button class="opt" onclick="answer('q4',this,false,'O acréscimo são minutos extras adicionados pelo árbitro para compensar paralisações durante o jogo.')">Um gol extra marcado fora do tempo</button>
-          <button class="opt" onclick="answer('q4',this,false,'O acréscimo são minutos extras adicionados pelo árbitro para compensar paralisações durante o jogo.')">A prorrogação de 30 minutos</button>
-          <button class="opt" onclick="answer('q4',this,true,'Correto! O acréscimo é o tempo extra adicionado ao final de cada tempo para compensar paralisações, lesões e substituições.')">Minutos extras para compensar paralisações</button>
-          <button class="opt" onclick="answer('q4',this,false,'O acréscimo são minutos extras adicionados pelo árbitro para compensar paralisações durante o jogo.')">O intervalo entre os dois tempos</button>
+        <div class="question-card">
+          <div class="question-num">Pergunta 04</div>
+          <div class="question-text">O que é o "acréscimo" no futebol?</div>
+          <div class="options" id="q4">
+            <button class="opt"
+              onclick="answer('q4',this,false,'O acréscimo são minutos extras adicionados pelo árbitro para compensar paralisações durante o jogo.')">Um
+              gol extra marcado fora do tempo</button>
+            <button class="opt"
+              onclick="answer('q4',this,false,'O acréscimo são minutos extras adicionados pelo árbitro para compensar paralisações durante o jogo.')">A
+              prorrogação de 30 minutos</button>
+            <button class="opt"
+              onclick="answer('q4',this,true,'Correto! O acréscimo é o tempo extra adicionado ao final de cada tempo para compensar paralisações, lesões e substituições.')">Minutos
+              extras para compensar paralisações</button>
+            <button class="opt"
+              onclick="answer('q4',this,false,'O acréscimo são minutos extras adicionados pelo árbitro para compensar paralisações durante o jogo.')">O
+              intervalo entre os dois tempos</button>
+          </div>
+          <div class="feedback" id="q4-fb"></div>
         </div>
-        <div class="feedback" id="q4-fb"></div>
-      </div>
 
-      <div class="question-card">
-        <div class="question-num">Pergunta 05</div>
-        <div class="question-text">Quem é o único jogador que pode usar as mãos durante o jogo?</div>
-        <div class="options" id="q5">
-          <button class="opt" onclick="answer('q5',this,false,'Apenas o goleiro pode usar as mãos, e somente dentro de sua própria área.')">O capitão do time</button>
-          <button class="opt" onclick="answer('q5',this,true,'Correto! O goleiro é o único jogador autorizado a usar as mãos, mas somente dentro da própria grande área.')">O goleiro</button>
-          <button class="opt" onclick="answer('q5',this,false,'Apenas o goleiro pode usar as mãos, e somente dentro de sua própria área.')">Qualquer jogador em cobrança de lateral</button>
-          <button class="opt" onclick="answer('q5',this,false,'Apenas o goleiro pode usar as mãos, e somente dentro de sua própria área.')">O zagueiro</button>
+        <div class="question-card">
+          <div class="question-num">Pergunta 05</div>
+          <div class="question-text">Quem é o único jogador que pode usar as mãos durante o jogo?</div>
+          <div class="options" id="q5">
+            <button class="opt"
+              onclick="answer('q5',this,false,'Apenas o goleiro pode usar as mãos, e somente dentro de sua própria área.')">O
+              capitão do time</button>
+            <button class="opt"
+              onclick="answer('q5',this,true,'Correto! O goleiro é o único jogador autorizado a usar as mãos, mas somente dentro da própria grande área.')">O
+              goleiro</button>
+            <button class="opt"
+              onclick="answer('q5',this,false,'Apenas o goleiro pode usar as mãos, e somente dentro de sua própria área.')">Qualquer
+              jogador em cobrança de lateral</button>
+            <button class="opt"
+              onclick="answer('q5',this,false,'Apenas o goleiro pode usar as mãos, e somente dentro de sua própria área.')">O
+              zagueiro</button>
+          </div>
+          <div class="feedback" id="q5-fb"></div>
         </div>
-        <div class="feedback" id="q5-fb"></div>
+
+        <div class="score-card" id="score-card">
+          <div style="font-size:40px;margin-bottom:.5rem">🏆</div>
+          <div class="score-num" id="score-num">0/5</div>
+          <div class="score-label">respostas corretas</div>
+          <div class="score-msg" id="score-msg"></div>
+        </div>
+
       </div>
+    </section>
 
-      <div class="score-card" id="score-card">
-        <div style="font-size:40px;margin-bottom:.5rem">🏆</div>
-        <div class="score-num" id="score-num">0/5</div>
-        <div class="score-label">respostas corretas</div>
-        <div class="score-msg" id="score-msg"></div>
-      </div>
+  </div>
 
-    </div>
-  </section>
-
-</div>
-
-<script src="../js/aula1_futebol.js"></script>
+  <script src="../js/aula1_futebol.js"></script>
 
 
   <a href="../index.html" class="btn-voltar">⬅ Voltar</a>
 </body>
+
 </html>
