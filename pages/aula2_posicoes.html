@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Aula 2 – Conhecendo o Campo e as Posições</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/aula2_posicoes.css"/>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-inner">
+    <span class="hero-badge">Educação Física · Aula 2</span>
+    <h1>CAMPO E<br><span>POSIÇÕES</span></h1>
+    <p class="hero-desc">Entenda onde cada jogador atua e como o time se organiza no campo.</p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="val">11</div>
+        <div class="lbl">jogadores em campo</div>
+      </div>
+      <div class="hero-stat">
+        <div class="val">6</div>
+        <div class="lbl">posições principais</div>
+      </div>
+      <div class="hero-stat">
+        <div class="val">4-3-3</div>
+        <div class="lbl">formação clássica</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-ball">🧤</div>
+
+  <nav class="nav-tabs">
+    <button class="nav-tab active" onclick="showSection('objetivos', this)">🎯 Objetivos</button>
+    <button class="nav-tab" onclick="showSection('conteudo', this)">📖 Posições</button>
+    <button class="nav-tab" onclick="showSection('campo', this)">🏟️ O Campo</button>
+    <button class="nav-tab" onclick="showSection('atividade', this)">✏️ Atividade</button>
+    <button class="nav-tab" onclick="showSection('quiz', this)">❓ Quiz</button>
+  </nav>
+</div>
+
+<div class="container">
+
+  <!-- OBJETIVOS -->
+  <section id="objetivos" class="section active">
+    <div class="section-header">
+      <div class="section-icon">🎯</div>
+      <div class="section-title">Objetivos da Aula</div>
+    </div>
+    <div class="obj-grid">
+      <div class="obj-card">
+        <div class="obj-num">01</div>
+        <div class="obj-text">Entender <strong>onde cada jogador atua</strong> dentro do campo de futebol.</div>
+      </div>
+      <div class="obj-card">
+        <div class="obj-num">02</div>
+        <div class="obj-text">Conhecer a <strong>função de cada posição</strong> e sua importância para o time.</div>
+      </div>
+      <div class="obj-card">
+        <div class="obj-num">03</div>
+        <div class="obj-text">Identificar os <strong>11 jogadores</strong> e posicioná-los corretamente em um campo.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTEÚDO / POSIÇÕES -->
+  <section id="conteudo" class="section">
+    <div class="section-header">
+      <div class="section-icon">📖</div>
+      <div class="section-title">As Posições</div>
+    </div>
+    <div class="content-list">
+
+      <div class="content-card" onclick="toggleCard(this)">
+        <div class="content-header">
+          <div class="content-left">
+            <div class="content-icon">🧤</div>
+            <div class="content-title">Goleiro</div>
+          </div>
+          <span class="content-arrow">▾</span>
+        </div>
+        <div class="content-body">
+          <p>O <strong>goleiro</strong> é o único jogador que pode usar as mãos — mas somente dentro da própria grande área. Sua principal função é <strong>defender o gol</strong> e evitar que a bola entre. Ele também organiza a defesa, comanda os companheiros e inicia as jogadas com reposição de bola. Um bom goleiro precisa ter reflexos rápidos, boa posição e coragem.</p>
+          <span class="tag">Defesa</span>
+        </div>
+      </div>
+
+      <div class="content-card" onclick="toggleCard(this)">
+        <div class="content-header">
+          <div class="content-left">
+            <div class="content-icon">🛡️</div>
+            <div class="content-title">Zagueiro</div>
+          </div>
+          <span class="content-arrow">▾</span>
+        </div>
+        <div class="content-body">
+          <p>Os <strong>zagueiros</strong> atuam na linha defensiva, à frente do goleiro. Sua missão é <strong>proteger a defesa</strong>, interceptar passes e ganhar duelos aéreos. Normalmente um time usa dois ou três zagueiros. Eles precisam ser fortes fisicamente, ter boa leitura de jogo e saber se posicionar para não abrir espaços para o adversário.</p>
+          <span class="tag">Defesa</span>
+        </div>
+      </div>
+
+      <div class="content-card" onclick="toggleCard(this)">
+        <div class="content-header">
+          <div class="content-left">
+            <div class="content-icon">↕️</div>
+            <div class="content-title">Lateral</div>
+          </div>
+          <span class="content-arrow">▾</span>
+        </div>
+        <div class="content-body">
+          <p>Os <strong>laterais</strong> atuam pelas bordas do campo — um pelo lado direito e outro pelo esquerdo. Eles têm dupla função: <strong>defender os lados do campo</strong> e também atacar, apoiando as jogadas ofensivas pela faixa. Precisam ter muita resistência física, pois percorrem grande distância durante a partida. O lateral moderno é um dos jogadores mais exigidos fisicamente.</p>
+          <span class="tag">Defesa / Meio</span>
+        </div>
+      </div>
+
+      <div class="content-card" onclick="toggleCard(this)">
+        <div class="content-header">
+          <div class="content-left">
+            <div class="content-icon">⚙️</div>
+            <div class="content-title">Volante</div>
+          </div>
+          <span class="content-arrow">▾</span>
+        </div>
+        <div class="content-body">
+          <p>O <strong>volante</strong> atua no meio-campo, com função principalmente defensiva. Ele <strong>marca os adversários</strong>, recupera a bola e ajuda na saída de bola para o ataque. É o "filtro" do time — impede que os jogadores adversários cheguem facilmente à defesa. Um bom volante precisa ter força, visão de jogo e capacidade de distribuir passes com precisão.</p>
+          <span class="tag">Meio-campo</span>
+        </div>
+      </div>
+
+      <div class="content-card" onclick="toggleCard(this)">
+        <div class="content-header">
+          <div class="content-left">
+            <div class="content-icon">🎯</div>
+            <div class="content-title">Meio-campista</div>
+          </div>
+          <span class="content-arrow">▾</span>
+        </div>
+        <div class="content-body">
+          <p>O <strong>meio-campista</strong> é o organizador do jogo. Atua no centro do campo e é responsável por <strong>ligar a defesa ao ataque</strong>, criar jogadas e distribuir a bola. Geralmente é o jogador mais técnico do time — com boa visão de jogo, controle de bola e passes precisos. Pode atuar de forma mais criativa (meia armador) ou com mais dinamismo (meia box-to-box).</p>
+          <span class="tag">Meio-campo</span>
+        </div>
+      </div>
+
+      <div class="content-card" onclick="toggleCard(this)">
+        <div class="content-header">
+          <div class="content-left">
+            <div class="content-icon">⚡</div>
+            <div class="content-title">Atacante</div>
+          </div>
+          <span class="content-arrow">▾</span>
+        </div>
+        <div class="content-body">
+          <p>O <strong>atacante</strong> é o jogador responsável por <strong>fazer os gols</strong>. Atua na frente do campo, próximo à área adversária, e deve finalizar com precisão. Pode ser um centroavante (que joga pelo centro), um ponta (que joga pelas laterais com velocidade) ou um segundo atacante (que apoia e cria chances). Precisa ter instinto de gol, velocidade e habilidade no 1 a 1.</p>
+          <span class="tag">Ataque</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CAMPO INTERATIVO -->
+  <section id="campo" class="section">
+    <div class="section-header">
+      <div class="section-icon">🏟️</div>
+      <div class="section-title">Posições no Campo</div>
+    </div>
+    <div class="field-wrap">
+      <p class="field-desc">Clique em uma posição para destacá-la no campo e ver sua descrição. Formação 4-3-3.</p>
+
+      <div class="pos-filter">
+        <button class="pos-btn all-btn active" onclick="filterPos('todos', this)">Todos</button>
+        <button class="pos-btn" onclick="filterPos('goleiro', this)">🧤 Goleiro</button>
+        <button class="pos-btn" onclick="filterPos('zagueiro', this)">🛡️ Zagueiro</button>
+        <button class="pos-btn" onclick="filterPos('lateral', this)">↕️ Lateral</button>
+        <button class="pos-btn" onclick="filterPos('volante', this)">⚙️ Volante</button>
+        <button class="pos-btn" onclick="filterPos('meia', this)">🎯 Meio-campista</button>
+        <button class="pos-btn" onclick="filterPos('atacante', this)">⚡ Atacante</button>
+      </div>
+
+      <svg class="field" id="campo-svg" viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+        <!-- fundo -->
+        <rect width="600" height="380" fill="#2d8a3e" rx="10"/>
+        <!-- listras -->
+        <defs>
+          <pattern id="str2" x="0" y="0" width="40" height="380" patternUnits="userSpaceOnUse">
+            <rect x="0" y="0" width="20" height="380" fill="#339944"/>
+          </pattern>
+        </defs>
+        <rect width="600" height="380" fill="url(#str2)" rx="10" opacity=".4"/>
+        <!-- borda do campo -->
+        <rect x="24" y="24" width="552" height="332" fill="none" stroke="white" stroke-width="2.5" rx="2"/>
+        <!-- linha central -->
+        <line x1="300" y1="24" x2="300" y2="356" stroke="white" stroke-width="2"/>
+        <!-- círculo central -->
+        <circle cx="300" cy="190" r="52" fill="none" stroke="white" stroke-width="2"/>
+        <circle cx="300" cy="190" r="4" fill="white"/>
+        <!-- grande área esquerda -->
+        <rect x="24" y="114" width="100" height="152" fill="none" stroke="white" stroke-width="2"/>
+        <!-- área do goleiro esquerda -->
+        <rect x="24" y="150" width="44" height="80" fill="none" stroke="white" stroke-width="2"/>
+        <!-- gol esquerdo -->
+        <rect x="8" y="167" width="16" height="46" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="2.5"/>
+        <!-- pênalti esquerdo -->
+        <circle cx="88" cy="190" r="3.5" fill="white"/>
+        <!-- semicírculo grande área esquerda -->
+        <path d="M 124,143 A 52,52 0 0,1 124,237" fill="none" stroke="white" stroke-width="2" stroke-dasharray="5,4"/>
+        <!-- grande área direita -->
+        <rect x="476" y="114" width="100" height="152" fill="none" stroke="white" stroke-width="2"/>
+        <!-- área do goleiro direita -->
+        <rect x="532" y="150" width="44" height="80" fill="none" stroke="white" stroke-width="2"/>
+        <!-- gol direito -->
+        <rect x="576" y="167" width="16" height="46" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="2.5"/>
+        <!-- pênalti direito -->
+        <circle cx="512" cy="190" r="3.5" fill="white"/>
+        <!-- semicírculo grande área direita -->
+        <path d="M 476,143 A 52,52 0 0,0 476,237" fill="none" stroke="white" stroke-width="2" stroke-dasharray="5,4"/>
+        <!-- cantos -->
+        <path d="M24,32 A12,12 0 0,1 32,24" fill="none" stroke="white" stroke-width="1.5"/>
+        <path d="M568,24 A12,12 0 0,1 576,32" fill="none" stroke="white" stroke-width="1.5"/>
+        <path d="M24,348 A12,12 0 0,0 32,356" fill="none" stroke="white" stroke-width="1.5"/>
+        <path d="M576,348 A12,12 0 0,1 568,356" fill="none" stroke="white" stroke-width="1.5"/>
+
+        <!-- ======= JOGADORES (formação 4-3-3 ataque da esquerda p/ direita) ======= -->
+        <!-- GOLEIRO -->
+        <g class="jogador" data-pos="goleiro" onclick="selectJogador(this)" style="cursor:pointer">
+          <circle cx="46" cy="190" r="18" fill="#1a6b2e" stroke="white" stroke-width="2"/>
+          <text x="46" y="186" text-anchor="middle" font-size="11" font-weight="500" fill="white" font-family="DM Sans,sans-serif">GK</text>
+          <text x="46" y="198" text-anchor="middle" font-size="9" fill="rgba(255,255,255,.8)" font-family="DM Sans,sans-serif">1</text>
+        </g>
+
+        <!-- ZAGUEIROS (2) -->
+        <g class="jogador" data-pos="zagueiro" onclick="selectJogador(this)" style="cursor:pointer">
+          <circle cx="140" cy="140" r="18" fill="#1a6b2e" stroke="white" stroke-width="2"/>
+          <text x="140" y="136" text-anchor="middle" font-size="11" font-weight="500" fill="white" font-family="DM Sans,sans-serif">ZAG</text>
+          <text x="140" y="148" text-anchor="middle" font-size="9" fill="rgba(255,255,255,.8)" font-family="DM Sans,sans-serif">3</text>
+        </g>
+        <g class="jogador" data-pos="zagueiro" onclick="selectJogador(this)" style="cursor:pointer">
+          <circle cx="140" cy="240" r="18" fill="#1a6b2e" stroke="white" stroke-width="2"/>
+          <text x="140" y="236" text-anchor="middle" font-size="11" font-weight="500" fill="white" font-family="DM Sans,sans-serif">ZAG</text>
+          <text x="140" y="248" text-anchor="middle" font-size="9" fill="rgba(255,255,255,.8)" font-family="DM Sans,sans-serif">4</text>
+        </g>
+
+        <!-- LATERAIS (2) -->
+        <g class="jogador" data-pos="lateral" onclick="selectJogador(this)" style="cursor:pointer">
+          <circle cx="130" cy="60" r="18" fill="#1a6b2e" stroke="white" stroke-width="2"/>
+          <text x="130" y="56" text-anchor="middle" font-size="11" font-weight="500" fill="white" font-family="DM Sans,sans-serif">LAT</text>
+          <text x="130" y="68" text-anchor="middle" font-size="9" fill="rgba(255,255,255,.8)" font-family="DM Sans,sans-serif">2</text>
+        </g>
+        <g class="jogador" data-pos="lateral" onclick="selectJogador(this)" style="cursor:pointer">
+          <circle cx="130" cy="320" r="18" fill="#1a6b2e" stroke="white" stroke-width="2"/>
+          <text x="130" y="316" text-anchor="middle" font-size="11" font-weight="500" fill="white" font-family="DM Sans,sans-serif">LAT</text>
+          <text x="130" y="328" text-anchor="middle" font-size="9" fill="rgba(255,255,255,.8)" font-family="DM Sans,sans-serif">6</text>
+        </g>
+
+        <!-- VOLANTE (1) -->
+        <g class="jogador" data-pos="volante" onclick="selectJogador(this)" style="cursor:pointer">
+          <circle cx="230" cy="190" r="18" fill="#1a6b2e" stroke="white" stroke-width="2"/>
+          <text x="230" y="186" text-anchor="middle" font-size="11" font-weight="500" fill="white" font-family="DM Sans,sans-serif">VOL</text>
+          <text x="230" y="198" text-anchor="middle" font-size="9" fill="rgba(255,255,255,.8)" font-family="DM Sans,sans-serif">5</text>
+        </g>
+
+        <!-- MEIAS (2) -->
+        <g class="jogador" data-pos="meia" onclick="selectJogador(this)" style="cursor:pointer">
+          <circle cx="320" cy="120" r="18" fill="#1a6b2e" stroke="white" stroke-width="2"/>
+          <text x="320" y="116" text-anchor="middle" font-size="10" font-weight="500" fill="white" font-family="DM Sans,sans-serif">MEI</text>
+          <text x="320" y="128" text-anchor="middle" font-size="9" fill="rgba(255,255,255,.8)" font-family="DM Sans,sans-serif">8</text>
+        </g>
+        <g class="jogador" data-pos="meia" onclick="selectJogador(this)" style="cursor:pointer">
+          <circle cx="320" cy="260" r="18" fill="#1a6b2e" stroke="white" stroke-width="2"/>
+          <text x="320" y="256" text-anchor="middle" font-size="10" font-weight="500" fill="white" font-family="DM Sans,sans-serif">MEI</text>
+          <text x="320" y="268" text-anchor="middle" font-size="9" fill="rgba(255,255,255,.8)" font-family="DM Sans,sans-serif">10</text>
+        </g>
+
+        <!-- ATACANTES (3) -->
+        <g class="jogador" data-pos="atacante" onclick="selectJogador(this)" style="cursor:pointer">
+          <circle cx="450" cy="70" r="18" fill="#1a6b2e" stroke="white" stroke-width="2"/>
+          <text x="450" y="66" text-anchor="middle" font-size="10" font-weight="500" fill="white" font-family="DM Sans,sans-serif">ATA</text>
+          <text x="450" y="78" text-anchor="middle" font-size="9" fill="rgba(255,255,255,.8)" font-family="DM Sans,sans-serif">7</text>
+        </g>
+        <g class="jogador" data-pos="atacante" onclick="selectJogador(this)" style="cursor:pointer">
+          <circle cx="470" cy="190" r="18" fill="#1a6b2e" stroke="white" stroke-width="2"/>
+          <text x="470" y="186" text-anchor="middle" font-size="10" font-weight="500" fill="white" font-family="DM Sans,sans-serif">ATA</text>
+          <text x="470" y="198" text-anchor="middle" font-size="9" fill="rgba(255,255,255,.8)" font-family="DM Sans,sans-serif">9</text>
+        </g>
+        <g class="jogador" data-pos="atacante" onclick="selectJogador(this)" style="cursor:pointer">
+          <circle cx="450" cy="310" r="18" fill="#1a6b2e" stroke="white" stroke-width="2"/>
+          <text x="450" y="306" text-anchor="middle" font-size="10" font-weight="500" fill="white" font-family="DM Sans,sans-serif">ATA</text>
+          <text x="450" y="318" text-anchor="middle" font-size="9" fill="rgba(255,255,255,.8)" font-family="DM Sans,sans-serif">11</text>
+        </g>
+      </svg>
+
+      <div class="pos-info-box" id="pos-info-box">
+        <div class="pos-name" id="pos-info-name"></div>
+        <div class="pos-desc" id="pos-info-desc"></div>
+      </div>
+
+      <div class="field-legend">
+        <div class="legend-item"><div class="legend-dot" style="background:#1a6b2e;border:2px solid white"></div> Jogador</div>
+        <div class="legend-item"><div class="legend-dot" style="background:#4ade80;border:2px solid white"></div> Posição destacada</div>
+        <div class="legend-item" style="font-size:11px;color:var(--gray-400);">Clique em qualquer jogador para ver detalhes</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ATIVIDADE -->
+  <section id="atividade" class="section">
+    <div class="section-header">
+      <div class="section-icon">✏️</div>
+      <div class="section-title">Atividade</div>
+    </div>
+    <div class="activity-card">
+      <p class="activity-intro">
+        Observe o campo interativo na aba anterior e responda mentalmente: você consegue lembrar onde fica cada posição? Marque os itens abaixo conforme for revisando as posições!
+      </p>
+      <ul class="task-list" id="tasks">
+        <li class="task-item" onclick="checkTask(this)">
+          <div class="check-box">✓</div>
+          <span class="task-text">Identifiquei a posição do goleiro e lembrei que ele é o único que pode usar as mãos.</span>
+        </li>
+        <li class="task-item" onclick="checkTask(this)">
+          <div class="check-box">✓</div>
+          <span class="task-text">Localizei os zagueiros e entendi que eles protegem a defesa do time.</span>
+        </li>
+        <li class="task-item" onclick="checkTask(this)">
+          <div class="check-box">✓</div>
+          <span class="task-text">Identifiquei os laterais atuando pelos lados do campo, tanto na defesa quanto no ataque.</span>
+        </li>
+        <li class="task-item" onclick="checkTask(this)">
+          <div class="check-box">✓</div>
+          <span class="task-text">Compreendi o papel do volante como marcador e filtro no meio-campo.</span>
+        </li>
+        <li class="task-item" onclick="checkTask(this)">
+          <div class="check-box">✓</div>
+          <span class="task-text">Entendi que o meio-campista organiza as jogadas ligando a defesa ao ataque.</span>
+        </li>
+        <li class="task-item" onclick="checkTask(this)">
+          <div class="check-box">✓</div>
+          <span class="task-text">Reconheci os atacantes e sua função de buscar os gols na área adversária.</span>
+        </li>
+      </ul>
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span>Progresso</span>
+          <span id="progress-count">0 / 6</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="quiz" class="section">
+    <div class="section-header">
+      <div class="section-icon">❓</div>
+      <div class="section-title">Quiz Rápido</div>
+    </div>
+    <div class="quiz-wrap">
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 01</div>
+        <div class="question-text">Qual jogador é o único autorizado a usar as mãos durante a partida?</div>
+        <div class="options" id="q1">
+          <button class="opt" onclick="answer('q1',this,false,'Somente o goleiro pode usar as mãos, e apenas dentro de sua própria grande área.')">Zagueiro</button>
+          <button class="opt" onclick="answer('q1',this,true,'Correto! O goleiro é o único jogador que pode tocar a bola com as mãos, mas somente dentro de sua própria grande área.')">Goleiro</button>
+          <button class="opt" onclick="answer('q1',this,false,'Somente o goleiro pode usar as mãos, e apenas dentro de sua própria grande área.')">Lateral</button>
+          <button class="opt" onclick="answer('q1',this,false,'Somente o goleiro pode usar as mãos, e apenas dentro de sua própria grande área.')">Capitão</button>
+        </div>
+        <div class="feedback" id="q1-fb"></div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 02</div>
+        <div class="question-text">Qual posição é responsável por atuar pelos lados do campo, tanto defendendo quanto atacando?</div>
+        <div class="options" id="q2">
+          <button class="opt" onclick="answer('q2',this,false,'O lateral é quem atua pelas faixas laterais do campo com função defensiva e ofensiva.')">Volante</button>
+          <button class="opt" onclick="answer('q2',this,false,'O lateral é quem atua pelas faixas laterais do campo com função defensiva e ofensiva.')">Zagueiro</button>
+          <button class="opt" onclick="answer('q2',this,true,'Correto! O lateral percorre toda a faixa lateral do campo, ajudando na defesa e no ataque.')">Lateral</button>
+          <button class="opt" onclick="answer('q2',this,false,'O lateral é quem atua pelas faixas laterais do campo com função defensiva e ofensiva.')">Atacante</button>
+        </div>
+        <div class="feedback" id="q2-fb"></div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 03</div>
+        <div class="question-text">O jogador que "organiza as jogadas" e liga a defesa ao ataque é chamado de:</div>
+        <div class="options" id="q3">
+          <button class="opt" onclick="answer('q3',this,false,'É o meio-campista quem organiza o jogo e distribui a bola entre defesa e ataque.')">Volante</button>
+          <button class="opt" onclick="answer('q3',this,true,'Correto! O meio-campista é o organizador do jogo, responsável por criar jogadas e distribuir a bola.')">Meio-campista</button>
+          <button class="opt" onclick="answer('q3',this,false,'É o meio-campista quem organiza o jogo e distribui a bola entre defesa e ataque.')">Atacante</button>
+          <button class="opt" onclick="answer('q3',this,false,'É o meio-campista quem organiza o jogo e distribui a bola entre defesa e ataque.')">Zagueiro</button>
+        </div>
+        <div class="feedback" id="q3-fb"></div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 04</div>
+        <div class="question-text">Qual é a principal função do volante dentro de uma partida?</div>
+        <div class="options" id="q4">
+          <button class="opt" onclick="answer('q4',this,false,'O volante marca, recupera a bola e ajuda na saída de jogo — ele não é o principal finalizador.')">Fazer gols</button>
+          <button class="opt" onclick="answer('q4',this,false,'O volante marca, recupera a bola e ajuda na saída de jogo — ele não é o principal finalizador.')">Cobrar escanteios</button>
+          <button class="opt" onclick="answer('q4',this,true,'Correto! O volante é o marcador do meio-campo: recupera bolas, atrapalha o adversário e ajuda a iniciar as jogadas.')">Marcar e ajudar na saída de bola</button>
+          <button class="opt" onclick="answer('q4',this,false,'O volante marca, recupera a bola e ajuda na saída de jogo — ele não é o principal finalizador.')">Defender o gol</button>
+        </div>
+        <div class="feedback" id="q4-fb"></div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 05</div>
+        <div class="question-text">Em uma formação 4-3-3, quantos atacantes o time possui?</div>
+        <div class="options" id="q5">
+          <button class="opt" onclick="answer('q5',this,false,'Na formação 4-3-3, o último número (3) representa os três atacantes.')">1 atacante</button>
+          <button class="opt" onclick="answer('q5',this,false,'Na formação 4-3-3, o último número (3) representa os três atacantes.')">2 atacantes</button>
+          <button class="opt" onclick="answer('q5',this,true,'Correto! O 4-3-3 significa: 4 defensores, 3 meio-campistas e 3 atacantes.')">3 atacantes</button>
+          <button class="opt" onclick="answer('q5',this,false,'Na formação 4-3-3, o último número (3) representa os três atacantes.')">4 atacantes</button>
+        </div>
+        <div class="feedback" id="q5-fb"></div>
+      </div>
+
+      <div class="score-card" id="score-card">
+        <div style="font-size:40px;margin-bottom:.5rem">🏆</div>
+        <div class="score-num" id="score-num">0/5</div>
+        <div class="score-label">respostas corretas</div>
+        <div class="score-msg" id="score-msg"></div>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<script src="../js/aula2_posicoes.js"></script>
+
+
+  <a href="../index.html" class="btn-voltar">⬅ Voltar</a>
+</body>
+</html>

@@ -1,0 +1,285 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --green-dark: #0a2e14;
+    --green: #1a6b2e;
+    --green-mid: #2d8a3e;
+    --green-light: #4ade80;
+    --green-pale: #e8f5e9;
+    --white: #f9faf7;
+    --gray-100: #f3f4f0;
+    --gray-200: #e5e6e1;
+    --gray-400: #9a9b96;
+    --gray-600: #5a5b57;
+    --text: #1a1b18;
+    --radius: 12px;
+    --radius-lg: 18px;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--gray-100);
+    color: var(--text);
+    min-height: 100vh;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--green-dark);
+    position: relative;
+    overflow: hidden;
+    padding: 4rem 2rem 3rem;
+    text-align: center;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    width: 600px; height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(74,222,128,.12) 0%, transparent 70%);
+    top: -200px; left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+  }
+  /* field lines decoration */
+  .hero-field {
+    position: absolute;
+    inset: 0;
+    opacity: .04;
+    pointer-events: none;
+  }
+
+  .hero-inner { position: relative; z-index: 2; max-width: 700px; margin: 0 auto; }
+  .hero-ball {
+    font-size: 72px;
+    display: block;
+    margin-bottom: 1.25rem;
+    animation: bounce 3s ease-in-out infinite;
+    filter: drop-shadow(0 0 30px rgba(74,222,128,.35));
+  }
+  @keyframes bounce {
+    0%,100%{ transform: translateY(0); }
+    50%{ transform: translateY(-14px); }
+  }
+  .hero-eyebrow {
+    display: inline-block;
+    background: rgba(74,222,128,.15);
+    border: 1px solid rgba(74,222,128,.3);
+    color: var(--green-light);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 500;
+    padding: 5px 16px;
+    border-radius: 20px;
+    margin-bottom: 1.25rem;
+  }
+  .hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(52px, 12vw, 96px);
+    color: #fff;
+    line-height: .9;
+    letter-spacing: 2px;
+    margin-bottom: .75rem;
+  }
+  .hero h1 span { color: var(--green-light); }
+  .hero-desc {
+    font-size: 16px;
+    color: rgba(255,255,255,.6);
+    line-height: 1.7;
+    max-width: 500px;
+    margin: 0 auto 2rem;
+  }
+  .hero-stats {
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+  }
+  .stat { text-align: center; }
+  .stat .val {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 36px;
+    color: var(--green-light);
+    line-height: 1;
+    display: block;
+  }
+  .stat .lbl { font-size: 12px; color: rgba(255,255,255,.5); margin-top: 2px; }
+
+  /* ── PROGRESS BAR ── */
+  .progress-banner {
+    background: var(--green);
+    padding: .9rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+  .progress-text { font-size: 13px; color: rgba(255,255,255,.8); font-weight: 500; }
+  .progress-track {
+    width: 200px;
+    height: 6px;
+    background: rgba(255,255,255,.2);
+    border-radius: 20px;
+    overflow: hidden;
+  }
+  .progress-fill-bar {
+    height: 100%;
+    background: var(--green-light);
+    border-radius: 20px;
+    width: 0%;
+    transition: width .6s ease;
+  }
+  .progress-pct { font-size: 13px; color: var(--green-light); font-weight: 600; }
+
+  /* ── MAIN ── */
+  .main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem 5rem;
+  }
+
+  .section-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 1.5rem;
+  }
+  .section-head h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    letter-spacing: .5px;
+    color: var(--text);
+  }
+  .section-head .line {
+    flex: 1;
+    height: 1px;
+    background: var(--gray-200);
+  }
+
+  /* ── GRID ── */
+  .aulas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 14px;
+  }
+
+  .aula-card {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    transition: transform .2s, box-shadow .2s, border-color .2s;
+    position: relative;
+    cursor: pointer;
+  }
+  .aula-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0,0,0,.10);
+    border-color: var(--green-mid);
+  }
+  .aula-card.done { border-color: var(--green-mid); }
+
+  .card-top {
+    padding: 1.25rem 1.25rem .75rem;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .card-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 48px;
+    line-height: 1;
+    color: var(--gray-200);
+    transition: color .2s;
+    flex-shrink: 0;
+  }
+  .aula-card:hover .card-num { color: rgba(45,138,62,.2); }
+  .aula-card.done .card-num { color: rgba(45,138,62,.25); }
+
+  .card-icon {
+    width: 40px; height: 40px;
+    border-radius: 10px;
+    background: var(--green-pale);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+    transition: background .2s;
+  }
+  .aula-card:hover .card-icon { background: rgba(45,138,62,.15); }
+
+  .card-body { padding: 0 1.25rem 1rem; flex: 1; }
+  .card-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text);
+    line-height: 1.4;
+    margin-bottom: 6px;
+  }
+  .card-desc {
+    font-size: 13px;
+    color: var(--gray-600);
+    line-height: 1.55;
+  }
+
+  .card-footer {
+    padding: .85rem 1.25rem;
+    border-top: 1px solid var(--gray-200);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .card-tag {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: .5px;
+    color: var(--gray-400);
+    text-transform: uppercase;
+  }
+  .card-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--green);
+    transition: gap .2s;
+  }
+  .aula-card:hover .card-btn { gap: 8px; }
+
+  .done-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: var(--green);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 3px 10px;
+    border-radius: 20px;
+    display: none;
+  }
+  .aula-card.done .done-badge { display: block; }
+
+  /* ── FOOTER ── */
+  footer {
+    text-align: center;
+    padding: 2rem;
+    font-size: 13px;
+    color: var(--gray-400);
+    border-top: 1px solid var(--gray-200);
+    background: var(--white);
+  }
+
+  @media (max-width: 500px) {
+    .hero { padding: 3rem 1.25rem 2.5rem; }
+    .aulas-grid { grid-template-columns: 1fr; }
+  }

@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Aula 5 – Formações Táticas</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/aula5_formacoes_taticas.css"/>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">Educação Física · Futebol</div>
+    <h1>Formações<br><span>Táticas</span></h1>
+    <p class="hero-desc">Aprenda como os times se organizam em campo e como cada esquema tático influencia o jogo.</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="val">5</div><div class="lbl">Aula</div></div>
+      <div class="hero-stat"><div class="val">4</div><div class="lbl">Formações</div></div>
+      <div class="hero-stat"><div class="val">5</div><div class="lbl">Questões</div></div>
+    </div>
+  </div>
+  <div class="hero-ball">📋</div>
+</header>
+
+<!-- NAV -->
+<nav class="nav-tabs">
+  <button class="nav-tab active" onclick="showSection('objetivos', event)">🎯 Objetivos</button>
+  <button class="nav-tab" onclick="showSection('conteudo', event)">📚 Conteúdo</button>
+  <button class="nav-tab" onclick="showSection('campo', event)">🟩 Visualizar</button>
+  <button class="nav-tab" onclick="showSection('atividade', event)">✏️ Atividade</button>
+  <button class="nav-tab" onclick="showSection('quiz', event)">❓ Quiz</button>
+</nav>
+
+<div class="container">
+
+  <!-- OBJETIVOS -->
+  <section id="objetivos" class="section active">
+    <div class="section-header">
+      <div class="section-icon">🎯</div>
+      <div class="section-title">Objetivos</div>
+    </div>
+    <div class="obj-grid">
+      <div class="obj-card">
+        <div class="obj-num">01</div>
+        <div class="obj-text"><strong>Entender como os times se organizam</strong> em campo por meio de diferentes esquemas táticos.</div>
+      </div>
+      <div class="obj-card">
+        <div class="obj-num">02</div>
+        <div class="obj-text"><strong>Identificar as principais formações</strong> usadas no futebol moderno e suas características.</div>
+      </div>
+      <div class="obj-card">
+        <div class="obj-num">03</div>
+        <div class="obj-text"><strong>Relacionar a formação à estratégia</strong> de jogo: ataque, defesa ou equilíbrio.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTEÚDO -->
+  <section id="conteudo" class="section">
+    <div class="section-header">
+      <div class="section-icon">📚</div>
+      <div class="section-title">Conteúdo</div>
+    </div>
+    <div class="content-list">
+
+      <div class="content-card" id="card-442">
+        <div class="content-header" onclick="toggleCard(document.getElementById('card-442'))">
+          <div class="content-left">
+            <div class="content-icon">⚖️</div>
+            <div class="content-title">4-4-2 — Equilíbrio defensivo</div>
+          </div>
+          <div class="content-arrow">▾</div>
+        </div>
+        <div class="content-body">
+          <p>O esquema <strong>4-4-2</strong> é um dos mais tradicionais do futebol. Conta com 4 defensores, 4 meio-campistas e 2 atacantes. Oferece equilíbrio entre defesa e ataque, cobrindo bem as faixas laterais e dificultando a progressão adversária no centro do campo. É muito usado por equipes que valorizam a solidez defensiva sem abrir mão de ter dois atacantes fixos.</p>
+          <span class="tag">⚖️ Defensivamente equilibrado</span>
+        </div>
+      </div>
+
+      <div class="content-card" id="card-433">
+        <div class="content-header" onclick="toggleCard(document.getElementById('card-433'))">
+          <div class="content-left">
+            <div class="content-icon">⚡</div>
+            <div class="content-title">4-3-3 — Mais ofensivo</div>
+          </div>
+          <div class="content-arrow">▾</div>
+        </div>
+        <div class="content-body">
+          <p>O <strong>4-3-3</strong> utiliza 4 defensores, 3 meio-campistas e 3 atacantes. É um esquema mais ofensivo, que busca pressão alta, largura no ataque e triangulações. Permite explorar as faixas com os pontas abertos enquanto o centroavante ocupa o espaço central. Exige muito físico dos laterais, que precisam subir constantemente para apoiar.</p>
+          <span class="tag">⚡ Mais ofensivo</span>
+        </div>
+      </div>
+
+      <div class="content-card" id="card-352">
+        <div class="content-header" onclick="toggleCard(document.getElementById('card-352'))">
+          <div class="content-left">
+            <div class="content-icon">🔄</div>
+            <div class="content-title">3-5-2 — Controle do meio-campo</div>
+          </div>
+          <div class="content-arrow">▾</div>
+        </div>
+        <div class="content-body">
+          <p>O <strong>3-5-2</strong> escalona 3 zagueiros, 5 meio-campistas (incluindo dois alas que funcionam como laterais) e 2 atacantes. Oferece grande controle do meio de campo, com superioridade numérica nessa região. Os alas têm função híbrida — atacam e defendem. Ideal para equipes com jogadores versáteis e com boa capacidade física nos flancos.</p>
+          <span class="tag">🔄 Controle do meio-campo</span>
+        </div>
+      </div>
+
+      <div class="content-card" id="card-532">
+        <div class="content-header" onclick="toggleCard(document.getElementById('card-532'))">
+          <div class="content-left">
+            <div class="content-icon">🛡️</div>
+            <div class="content-title">5-3-2 — Mais defensivo</div>
+          </div>
+          <div class="content-arrow">▾</div>
+        </div>
+        <div class="content-body">
+          <p>O <strong>5-3-2</strong> prioriza a segurança defensiva, com 5 defensores formando uma linha sólida, 3 meio-campistas e 2 atacantes. As linhas ficam mais compactas e é difícil de penetrar. Usado frequentemente por equipes que jogam fora de casa ou contra adversários superiores. O contra-ataque rápido é a principal arma ofensiva deste esquema.</p>
+          <span class="tag">🛡️ Mais defensivo</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CAMPO / VISUALIZAR -->
+  <section id="campo" class="section">
+    <div class="section-header">
+      <div class="section-icon">🟩</div>
+      <div class="section-title">Visualizar Formação</div>
+    </div>
+    <div class="formation-wrap">
+      <div class="formation-selector">
+        <button class="form-btn active" onclick="showFormation('442',this)">4-4-2</button>
+        <button class="form-btn" onclick="showFormation('433',this)">4-3-3</button>
+        <button class="form-btn" onclick="showFormation('352',this)">3-5-2</button>
+        <button class="form-btn" onclick="showFormation('532',this)">5-3-2</button>
+      </div>
+      <div class="formation-label">
+        <div class="form-name" id="form-name">4-4-2</div>
+        <div class="form-desc" id="form-desc">Defensivamente equilibrado</div>
+      </div>
+
+      <!-- SVG CAMPO -->
+      <svg id="field-svg" class="field" viewBox="0 0 340 500" xmlns="http://www.w3.org/2000/svg">
+        <!-- gramado -->
+        <rect width="340" height="500" fill="#2d8a3e" rx="6"/>
+        <!-- listras -->
+        <rect x="0" y="0" width="340" height="50" fill="rgba(0,0,0,0.04)"/>
+        <rect x="0" y="100" width="340" height="50" fill="rgba(0,0,0,0.04)"/>
+        <rect x="0" y="200" width="340" height="50" fill="rgba(0,0,0,0.04)"/>
+        <rect x="0" y="300" width="340" height="50" fill="rgba(0,0,0,0.04)"/>
+        <rect x="0" y="400" width="340" height="50" fill="rgba(0,0,0,0.04)"/>
+        <!-- bordas -->
+        <rect x="12" y="12" width="316" height="476" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/>
+        <!-- linha central -->
+        <line x1="12" y1="250" x2="328" y2="250" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/>
+        <!-- círculo central -->
+        <circle cx="170" cy="250" r="40" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/>
+        <circle cx="170" cy="250" r="3" fill="rgba(255,255,255,0.7)"/>
+        <!-- grande área topo -->
+        <rect x="82" y="12" width="176" height="70" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/>
+        <!-- pequena área topo -->
+        <rect x="122" y="12" width="96" height="30" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/>
+        <!-- gol topo -->
+        <rect x="148" y="6" width="44" height="12" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="1.5"/>
+        <!-- pênalti topo -->
+        <circle cx="170" cy="62" r="2.5" fill="rgba(255,255,255,0.7)"/>
+        <!-- grande área baixo -->
+        <rect x="82" y="418" width="176" height="70" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/>
+        <!-- pequena área baixo -->
+        <rect x="122" y="458" width="96" height="30" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/>
+        <!-- gol baixo -->
+        <rect x="148" y="482" width="44" height="12" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="1.5"/>
+        <!-- pênalti baixo -->
+        <circle cx="170" cy="438" r="2.5" fill="rgba(255,255,255,0.7)"/>
+
+        <!-- JOGADORES — injetados via JS -->
+        <g id="players"></g>
+      </svg>
+
+      <p style="font-size:12px;color:var(--gray-400);margin-top:.75rem;text-align:center;">⬆ Ataque no topo · Defesa na base</p>
+    </div>
+  </section>
+
+  <!-- ATIVIDADE -->
+  <section id="atividade" class="section">
+    <div class="section-header">
+      <div class="section-icon">✏️</div>
+      <div class="section-title">Atividade</div>
+    </div>
+    <div class="activity-card">
+      <p class="activity-intro">
+        Assista a um jogo de futebol e tente identificar a formação utilizada pelos times. Marque os itens abaixo conforme você for observando durante a partida!
+      </p>
+      <ul class="task-list" id="tasks">
+        <li class="task-item" onclick="checkTask(this)">
+          <div class="check-box">✓</div>
+          <span class="task-text">Identifiquei quantos jogadores cada time escalou na defesa.</span>
+        </li>
+        <li class="task-item" onclick="checkTask(this)">
+          <div class="check-box">✓</div>
+          <span class="task-text">Identifiquei quantos jogadores atuaram no meio-campo de cada equipe.</span>
+        </li>
+        <li class="task-item" onclick="checkTask(this)">
+          <div class="check-box">✓</div>
+          <span class="task-text">Identifiquei quantos atacantes cada time utilizou.</span>
+        </li>
+        <li class="task-item" onclick="checkTask(this)">
+          <div class="check-box">✓</div>
+          <span class="task-text">Concluí qual era a formação tática dos times com base na contagem de jogadores.</span>
+        </li>
+        <li class="task-item" onclick="checkTask(this)">
+          <div class="check-box">✓</div>
+          <span class="task-text">Avaliei se a formação era mais ofensiva, defensiva ou equilibrada.</span>
+        </li>
+      </ul>
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span>Progresso</span>
+          <span id="progress-count">0 / 5</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="quiz" class="section">
+    <div class="section-header">
+      <div class="section-icon">❓</div>
+      <div class="section-title">Quiz Rápido</div>
+    </div>
+    <div class="quiz-wrap">
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 01</div>
+        <div class="question-text">Qual formação é considerada a mais defensiva entre as estudadas?</div>
+        <div class="options" id="q1">
+          <button class="opt" onclick="answer('q1',this,false,'O 5-3-2 é a formação mais defensiva, com 5 jogadores na linha de defesa.')">4-4-2</button>
+          <button class="opt" onclick="answer('q1',this,false,'O 5-3-2 é a formação mais defensiva, com 5 jogadores na linha de defesa.')">4-3-3</button>
+          <button class="opt" onclick="answer('q1',this,false,'O 5-3-2 é a formação mais defensiva, com 5 jogadores na linha de defesa.')">3-5-2</button>
+          <button class="opt" onclick="answer('q1',this,true,'Correto! O 5-3-2 coloca 5 defensores em campo, tornando o time mais sólido defensivamente.')">5-3-2</button>
+        </div>
+        <div class="feedback" id="q1-fb"></div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 02</div>
+        <div class="question-text">No esquema 4-3-3, quantos atacantes o time escala?</div>
+        <div class="options" id="q2">
+          <button class="opt" onclick="answer('q2',this,false,'No 4-3-3 são 3 atacantes.')">1 atacante</button>
+          <button class="opt" onclick="answer('q2',this,false,'No 4-3-3 são 3 atacantes.')">2 atacantes</button>
+          <button class="opt" onclick="answer('q2',this,true,'Correto! O 4-3-3 escala 3 atacantes, o que torna o esquema mais ofensivo.')">3 atacantes</button>
+          <button class="opt" onclick="answer('q2',this,false,'No 4-3-3 são 3 atacantes.')">4 atacantes</button>
+        </div>
+        <div class="feedback" id="q2-fb"></div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 03</div>
+        <div class="question-text">Qual formação oferece mais controle do meio-campo?</div>
+        <div class="options" id="q3">
+          <button class="opt" onclick="answer('q3',this,false,'O 3-5-2 domina o meio com 5 jogadores nessa linha.')">4-4-2</button>
+          <button class="opt" onclick="answer('q3',this,false,'O 3-5-2 domina o meio com 5 jogadores nessa linha.')">4-3-3</button>
+          <button class="opt" onclick="answer('q3',this,true,'Correto! O 3-5-2 coloca 5 jogadores no meio-campo, garantindo superioridade numérica nessa região.')">3-5-2</button>
+          <button class="opt" onclick="answer('q3',this,false,'O 3-5-2 domina o meio com 5 jogadores nessa linha.')">5-3-2</button>
+        </div>
+        <div class="feedback" id="q3-fb"></div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 04</div>
+        <div class="question-text">Os números em uma formação (ex: 4-4-2) representam o quê?</div>
+        <div class="options" id="q4">
+          <button class="opt" onclick="answer('q4',this,false,'Os números representam a quantidade de jogadores por linha: defensores, meio-campistas e atacantes.')">Número de passes, chutes e gols</button>
+          <button class="opt" onclick="answer('q4',this,true,'Correto! Os números mostram a quantidade de jogadores em cada linha: defensores, meio-campistas e atacantes.')">Quantidade de jogadores por linha do campo</button>
+          <button class="opt" onclick="answer('q4',this,false,'Os números representam a quantidade de jogadores por linha: defensores, meio-campistas e atacantes.')">Número de substituições</button>
+          <button class="opt" onclick="answer('q4',this,false,'Os números representam a quantidade de jogadores por linha: defensores, meio-campistas e atacantes.')">Posições numeradas dos jogadores</button>
+        </div>
+        <div class="feedback" id="q4-fb"></div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 05</div>
+        <div class="question-text">Qual esquema tático é mais indicado para um time que joga fora de casa contra um adversário mais forte?</div>
+        <div class="options" id="q5">
+          <button class="opt" onclick="answer('q5',this,false,'O 5-3-2 é mais defensivo e ideal para situações em que o time precisa se proteger e buscar o contra-ataque.')">4-3-3</button>
+          <button class="opt" onclick="answer('q5',this,false,'O 5-3-2 é mais defensivo e ideal para situações em que o time precisa se proteger e buscar o contra-ataque.')">3-5-2</button>
+          <button class="opt" onclick="answer('q5',this,true,'Correto! O 5-3-2 é mais defensivo e permite ao time se proteger bem e sair em contra-ataque.')">5-3-2</button>
+          <button class="opt" onclick="answer('q5',this,false,'O 5-3-2 é mais defensivo e ideal para situações em que o time precisa se proteger e buscar o contra-ataque.')">4-4-2</button>
+        </div>
+        <div class="feedback" id="q5-fb"></div>
+      </div>
+
+      <div class="score-card" id="score-card">
+        <div style="font-size:40px;margin-bottom:.5rem">🏆</div>
+        <div class="score-num" id="score-num">0/5</div>
+        <div class="score-label">respostas corretas</div>
+        <div class="score-msg" id="score-msg"></div>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<script src="../js/aula5_formacoes_taticas.js"></script>
+
+
+  <a href="../index.html" class="btn-voltar">⬅ Voltar</a>
+</body>
+</html>

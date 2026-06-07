@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Aula 7 – Campeonatos e Competições</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/aula7_campeonatos.css"/>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="hero-inner">
+    <span class="hero-badge">🏆 Educação Física · Aula 7</span>
+    <h1>CAMPEONATOS<br><span>E COMPETIÇÕES</span></h1>
+    <p class="hero-sub">Conheça os principais torneios do Brasil, da América do Sul e do mundo.</p>
+  </div>
+  <div class="hero-trophy">🏆</div>
+
+  <nav class="nav-tabs">
+    <button class="nav-tab active" onclick="showSection('objetivos',this)">🎯 Objetivos</button>
+    <button class="nav-tab" onclick="showSection('competicoes',this)">⚽ Competições</button>
+    <button class="nav-tab" onclick="showSection('campeoes',this)">🥇 Campeões Atuais</button>
+    <button class="nav-tab" onclick="showSection('atividade',this)">✏️ Atividade</button>
+    <button class="nav-tab" onclick="showSection('quiz',this)">❓ Quiz</button>
+  </nav>
+</div>
+
+<div class="content-area">
+<div class="container">
+
+  <!-- OBJETIVOS -->
+  <section id="objetivos" class="section active">
+    <div class="section-header">
+      <div class="section-icon">🎯</div>
+      <div class="section-title">Objetivo da Aula</div>
+    </div>
+    <div class="obj-single">
+      <div class="obj-num">01</div>
+      <div class="obj-text">
+        <h3>Conhecer os principais torneios de futebol</h3>
+        <p>Nesta aula você vai aprender sobre as competições mais importantes do Brasil, da América do Sul e do mundo — entendendo como cada torneio funciona, quem pode participar e qual é a sua importância para o futebol.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPETIÇÕES -->
+  <section id="competicoes" class="section">
+    <div class="section-header">
+      <div class="section-icon">⚽</div>
+      <div class="section-title">As Principais Competições</div>
+    </div>
+
+    <!-- BRASIL -->
+    <div class="region-block">
+      <div class="region-label">
+        <span class="region-flag">🇧🇷</span>
+        <span class="region-name">Brasil</span>
+        <div class="region-line"></div>
+      </div>
+
+      <div class="comp-card" onclick="toggleCard(this)">
+        <div class="comp-header">
+          <div class="comp-left">
+            <div class="comp-badge brasil">🏟️</div>
+            <div class="comp-info">
+              <h3>Campeonato Brasileiro Série A</h3>
+              <div class="comp-meta">Pontos corridos · 20 clubes · anual</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px">
+            <div class="comp-champion-pill">🏆 Botafogo 2024</div>
+            <span class="comp-arrow">▾</span>
+          </div>
+        </div>
+        <div class="comp-body">
+          <div class="comp-body-inner">
+            <div class="info-block">
+              <div class="info-label">O que é</div>
+              <div class="info-value desc">A principal divisão do futebol brasileiro, também chamado de Brasileirão. É o campeonato mais importante do país, disputado anualmente entre os 20 melhores clubes.</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Como funciona</div>
+              <div class="info-value desc">Cada time enfrenta todos os outros duas vezes (turno e returno), totalizando 38 rodadas. Vence quem somar mais pontos ao final. Os quatro últimos são rebaixados para a Série B.</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Criado em</div>
+              <div class="info-value"><strong>1959</strong></div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Maior campeão</div>
+              <div class="info-value"><strong>Palmeiras</strong> (12 títulos)</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Campeão 2024</div>
+              <div class="info-value"><strong>Botafogo</strong> (3º título)</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Prêmio</div>
+              <div class="info-value desc">Além do título, o campeão garante vaga na Copa Libertadores da América.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="comp-card" onclick="toggleCard(this)">
+        <div class="comp-header">
+          <div class="comp-left">
+            <div class="comp-badge brasil">🏅</div>
+            <div class="comp-info">
+              <h3>Copa do Brasil</h3>
+              <div class="comp-meta">Mata-mata · 92 clubes · anual</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px">
+            <div class="comp-champion-pill">🏆 Flamengo 2024</div>
+            <span class="comp-arrow">▾</span>
+          </div>
+        </div>
+        <div class="comp-body">
+          <div class="comp-body-inner">
+            <div class="info-block">
+              <div class="info-label">O que é</div>
+              <div class="info-value desc">A copa nacional do futebol brasileiro, organizada pela CBF desde 1989. É o segundo torneio mais importante do país e oferece vaga direta na Copa Libertadores ao campeão.</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Como funciona</div>
+              <div class="info-value desc">Formato de eliminação direta (mata-mata), com jogos de ida e volta em cada fase. Participam clubes de todas as divisões do futebol brasileiro — da Série A à Série D.</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Criada em</div>
+              <div class="info-value"><strong>1989</strong></div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Maior campeão</div>
+              <div class="info-value"><strong>Flamengo e Cruzeiro</strong> (5 títulos)</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Campeão 2024</div>
+              <div class="info-value"><strong>Flamengo</strong> (5º título)</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Final 2024</div>
+              <div class="info-value desc">Flamengo venceu o Atlético Mineiro: 3–1 no Maracanã e 1–0 na Arena MRV.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- AMÉRICA DO SUL -->
+    <div class="region-block">
+      <div class="region-label">
+        <span class="region-flag">🌎</span>
+        <span class="region-name">América do Sul</span>
+        <div class="region-line"></div>
+      </div>
+
+      <div class="comp-card" onclick="toggleCard(this)">
+        <div class="comp-header">
+          <div class="comp-left">
+            <div class="comp-badge sul">⭐</div>
+            <div class="comp-info">
+              <h3>Copa Libertadores da América</h3>
+              <div class="comp-meta">CONMEBOL · 47 clubes · anual</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px">
+            <div class="comp-champion-pill">🏆 Botafogo 2024</div>
+            <span class="comp-arrow">▾</span>
+          </div>
+        </div>
+        <div class="comp-body">
+          <div class="comp-body-inner">
+            <div class="info-block">
+              <div class="info-label">O que é</div>
+              <div class="info-value desc">O torneio de clubes mais importante da América do Sul, organizado pela CONMEBOL. É o equivalente sul-americano da Champions League europeia — o maior sonho dos clubes do continente.</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Como funciona</div>
+              <div class="info-value desc">Começa com uma fase de grupos onde os clubes jogam entre si. Os melhores avançam para o mata-mata (oitavas, quartas, semifinais e uma grande final em jogo único em sede neutra).</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Criada em</div>
+              <div class="info-value"><strong>1960</strong></div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Maior campeão</div>
+              <div class="info-value"><strong>Independiente (ARG)</strong> (7 títulos)</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Campeão 2024</div>
+              <div class="info-value"><strong>Botafogo</strong> (1º título)</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Final 2024</div>
+              <div class="info-value desc">Botafogo 3–1 Atlético Mineiro, em Buenos Aires, Argentina.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MUNDO -->
+    <div class="region-block">
+      <div class="region-label">
+        <span class="region-flag">🌍</span>
+        <span class="region-name">Mundo</span>
+        <div class="region-line"></div>
+      </div>
+
+      <div class="comp-card" onclick="toggleCard(this)">
+        <div class="comp-header">
+          <div class="comp-left">
+            <div class="comp-badge mundo">🌍</div>
+            <div class="comp-info">
+              <h3>FIFA World Cup – Copa do Mundo</h3>
+              <div class="comp-meta">FIFA · seleções nacionais · a cada 4 anos</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px">
+            <div class="comp-champion-pill">🏆 Argentina 2022</div>
+            <span class="comp-arrow">▾</span>
+          </div>
+        </div>
+        <div class="comp-body">
+          <div class="comp-body-inner">
+            <div class="info-block">
+              <div class="info-label">O que é</div>
+              <div class="info-value desc">O maior evento esportivo do planeta, realizado pela FIFA a cada quatro anos. As seleções nacionais dos países do mundo inteiro competem pelo título de campeão mundial — o maior troféu do futebol.</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Como funciona</div>
+              <div class="info-value desc">Fase de grupos seguida de mata-mata (oitavas, quartas, semifinais, disputa de 3º lugar e grande final). A partir de 2026 o torneio terá 48 seleções — antes eram 32.</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Primeira edição</div>
+              <div class="info-value"><strong>1930</strong> — Uruguai</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">País com mais títulos</div>
+              <div class="info-value"><strong>Brasil 🇧🇷</strong> (5 títulos)</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Campeão 2022</div>
+              <div class="info-value"><strong>Argentina 🇦🇷</strong> (3º título)</div>
+            </div>
+            <div class="info-block">
+              <div class="info-label">Próxima Copa</div>
+              <div class="info-value desc"><strong>2026</strong> — EUA, Canadá e México. 48 seleções participarão.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAMPEÕES ATUAIS -->
+  <section id="campeoes" class="section">
+    <div class="section-header">
+      <div class="section-icon">🥇</div>
+      <div class="section-title">Campeões Atuais</div>
+    </div>
+
+    <div style="display:grid;gap:12px">
+
+      <div style="background:var(--dark-3);border:1px solid var(--dark-4);border-radius:var(--radius-lg);padding:1.25rem;display:flex;align-items:center;gap:16px">
+        <div style="font-size:42px">🇧🇷</div>
+        <div style="flex:1">
+          <div style="font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--text-muted);margin-bottom:3px">Campeonato Brasileiro Série A 2024</div>
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--text);letter-spacing:.5px">Botafogo</div>
+          <div style="font-size:13px;color:var(--text-muted)">79 pontos · 3º título do clube</div>
+        </div>
+        <div style="background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.25);border-radius:10px;padding:10px 16px;text-align:center;flex-shrink:0">
+          <div style="font-size:24px">🏆</div>
+          <div style="font-size:11px;color:var(--gold-light);font-weight:500;margin-top:2px">2024</div>
+        </div>
+      </div>
+
+      <div style="background:var(--dark-3);border:1px solid var(--dark-4);border-radius:var(--radius-lg);padding:1.25rem;display:flex;align-items:center;gap:16px">
+        <div style="font-size:42px">🇧🇷</div>
+        <div style="flex:1">
+          <div style="font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--text-muted);margin-bottom:3px">Copa do Brasil 2024</div>
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--text);letter-spacing:.5px">Flamengo</div>
+          <div style="font-size:13px;color:var(--text-muted)">Venceu o Atlético-MG na final · 5º título</div>
+        </div>
+        <div style="background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.25);border-radius:10px;padding:10px 16px;text-align:center;flex-shrink:0">
+          <div style="font-size:24px">🏆</div>
+          <div style="font-size:11px;color:var(--gold-light);font-weight:500;margin-top:2px">2024</div>
+        </div>
+      </div>
+
+      <div style="background:var(--dark-3);border:1px solid var(--dark-4);border-radius:var(--radius-lg);padding:1.25rem;display:flex;align-items:center;gap:16px">
+        <div style="font-size:42px">🌎</div>
+        <div style="flex:1">
+          <div style="font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--text-muted);margin-bottom:3px">Copa Libertadores 2024</div>
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--text);letter-spacing:.5px">Botafogo</div>
+          <div style="font-size:13px;color:var(--text-muted)">3–1 vs Atlético-MG em Buenos Aires · 1º título</div>
+        </div>
+        <div style="background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.25);border-radius:10px;padding:10px 16px;text-align:center;flex-shrink:0">
+          <div style="font-size:24px">🏆</div>
+          <div style="font-size:11px;color:var(--gold-light);font-weight:500;margin-top:2px">2024</div>
+        </div>
+      </div>
+
+      <div style="background:var(--dark-3);border:1px solid var(--dark-4);border-radius:var(--radius-lg);padding:1.25rem;display:flex;align-items:center;gap:16px">
+        <div style="font-size:42px">🌍</div>
+        <div style="flex:1">
+          <div style="font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--text-muted);margin-bottom:3px">FIFA World Cup 2022</div>
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--text);letter-spacing:.5px">Argentina 🇦🇷</div>
+          <div style="font-size:13px;color:var(--text-muted)">Venceu a França nos pênaltis · 3º título mundial</div>
+        </div>
+        <div style="background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.25);border-radius:10px;padding:10px 16px;text-align:center;flex-shrink:0">
+          <div style="font-size:24px">🏆</div>
+          <div style="font-size:11px;color:var(--gold-light);font-weight:500;margin-top:2px">2022</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="margin-top:1.25rem;background:rgba(201,168,76,.06);border:1px solid rgba(201,168,76,.15);border-radius:var(--radius);padding:1rem 1.25rem;font-size:13px;color:var(--text-muted);line-height:1.65">
+      💡 <strong style="color:var(--gold-light)">Curiosidade:</strong> Em 2024, o Botafogo fez história sendo campeão do Brasileirão e da Copa Libertadores na mesma temporada — feito inédito na história do clube.
+    </div>
+  </section>
+
+  <!-- ATIVIDADE -->
+  <section id="atividade" class="section">
+    <div class="section-header">
+      <div class="section-icon">✏️</div>
+      <div class="section-title">Atividade</div>
+    </div>
+    <div class="activity-intro">
+      <strong>Pesquise os campeões das principais competições</strong> e marque cada item concluído abaixo. Use a internet, jornais esportivos ou o que aprendeu nesta aula. Os campeões atuais estão na aba <em>Campeões Atuais</em> para conferir suas respostas!
+    </div>
+    <div class="search-cards">
+
+      <div class="search-card" onclick="checkSearch(this)">
+        <div class="search-check">✓</div>
+        <div class="search-info">
+          <div class="search-title">Quem é o atual campeão do Campeonato Brasileiro Série A?</div>
+          <div class="search-sub">Pesquise o campeão da edição mais recente.</div>
+          <div class="search-answer">
+            <span class="answer-reveal">✅ Botafogo — campeão 2024</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="search-card" onclick="checkSearch(this)">
+        <div class="search-check">✓</div>
+        <div class="search-info">
+          <div class="search-title">Quem é o atual campeão da Copa do Brasil?</div>
+          <div class="search-sub">Descubra qual clube ergueu o troféu mais recentemente.</div>
+          <div class="search-answer">
+            <span class="answer-reveal">✅ Flamengo — campeão 2024</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="search-card" onclick="checkSearch(this)">
+        <div class="search-check">✓</div>
+        <div class="search-info">
+          <div class="search-title">Quem é o atual campeão da Copa Libertadores?</div>
+          <div class="search-sub">Pesquise o campeão sul-americano de clubes.</div>
+          <div class="search-answer">
+            <span class="answer-reveal">✅ Botafogo — campeão 2024</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="search-card" onclick="checkSearch(this)">
+        <div class="search-check">✓</div>
+        <div class="search-info">
+          <div class="search-title">Quem é o atual campeão do mundo (Copa do Mundo FIFA)?</div>
+          <div class="search-sub">Pesquise qual seleção ganhou a última Copa do Mundo.</div>
+          <div class="search-answer">
+            <span class="answer-reveal">✅ Argentina — campeã 2022 (Copa no Qatar)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="search-card" onclick="checkSearch(this)">
+        <div class="search-check">✓</div>
+        <div class="search-info">
+          <div class="search-title">Qual país tem mais títulos na Copa do Mundo?</div>
+          <div class="search-sub">Dica: é o país do futebol! 🇧🇷</div>
+          <div class="search-answer">
+            <span class="answer-reveal">✅ Brasil — 5 títulos (1958, 1962, 1970, 1994, 2002)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="search-card" onclick="checkSearch(this)">
+        <div class="search-check">✓</div>
+        <div class="search-info">
+          <div class="search-title">Quando e onde será a próxima Copa do Mundo?</div>
+          <div class="search-sub">Pesquise a edição de 2026 e seus países-sede.</div>
+          <div class="search-answer">
+            <span class="answer-reveal">✅ 2026 — EUA, Canadá e México (48 seleções)</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-label">
+        <span>Progresso da pesquisa</span>
+        <span id="prog-count">0 / 6</span>
+      </div>
+      <div class="progress-bar"><div class="progress-fill" id="prog-fill"></div></div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="quiz" class="section">
+    <div class="section-header">
+      <div class="section-icon">❓</div>
+      <div class="section-title">Quiz Rápido</div>
+    </div>
+    <div class="quiz-list">
+
+      <div class="q-card">
+        <div class="q-num">Pergunta 01</div>
+        <div class="q-text">Quem foi o campeão do Campeonato Brasileiro Série A de 2024?</div>
+        <div class="opts" id="q1">
+          <button class="opt" onclick="ans('q1',this,false,'Em 2024 o Botafogo foi campeão com 79 pontos.')">Palmeiras</button>
+          <button class="opt" onclick="ans('q1',this,true,'Correto! O Botafogo conquistou seu 3º título brasileiro em 2024.')">Botafogo</button>
+          <button class="opt" onclick="ans('q1',this,false,'Em 2024 o Botafogo foi campeão com 79 pontos.')">Flamengo</button>
+          <button class="opt" onclick="ans('q1',this,false,'Em 2024 o Botafogo foi campeão com 79 pontos.')">Atlético Mineiro</button>
+        </div>
+        <div class="q-fb" id="q1-fb"></div>
+      </div>
+
+      <div class="q-card">
+        <div class="q-num">Pergunta 02</div>
+        <div class="q-text">Qual clube venceu a Copa do Brasil em 2024?</div>
+        <div class="opts" id="q2">
+          <button class="opt" onclick="ans('q2',this,false,'O Flamengo venceu o Atlético Mineiro na final.')">São Paulo</button>
+          <button class="opt" onclick="ans('q2',this,false,'O Flamengo venceu o Atlético Mineiro na final.')">Corinthians</button>
+          <button class="opt" onclick="ans('q2',this,true,'Correto! O Flamengo conquistou seu 5º título da Copa do Brasil em 2024.')">Flamengo</button>
+          <button class="opt" onclick="ans('q2',this,false,'O Flamengo venceu o Atlético Mineiro na final.')">Vasco</button>
+        </div>
+        <div class="q-fb" id="q2-fb"></div>
+      </div>
+
+      <div class="q-card">
+        <div class="q-num">Pergunta 03</div>
+        <div class="q-text">Quem venceu a Copa Libertadores de 2024?</div>
+        <div class="opts" id="q3">
+          <button class="opt" onclick="ans('q3',this,false,'O Botafogo venceu o Atlético Mineiro por 3–1 na final em Buenos Aires.')">Fluminense</button>
+          <button class="opt" onclick="ans('q3',this,true,'Correto! O Botafogo venceu o Atlético Mineiro por 3–1 na final, em Buenos Aires.')">Botafogo</button>
+          <button class="opt" onclick="ans('q3',this,false,'O Botafogo venceu o Atlético Mineiro por 3–1 na final em Buenos Aires.')">River Plate</button>
+          <button class="opt" onclick="ans('q3',this,false,'O Botafogo venceu o Atlético Mineiro por 3–1 na final em Buenos Aires.')">Boca Juniors</button>
+        </div>
+        <div class="q-fb" id="q3-fb"></div>
+      </div>
+
+      <div class="q-card">
+        <div class="q-num">Pergunta 04</div>
+        <div class="q-text">Qual seleção é a atual campeã do mundo (Copa FIFA 2022)?</div>
+        <div class="opts" id="q4">
+          <button class="opt" onclick="ans('q4',this,false,'A Argentina venceu a França nos pênaltis na final de 2022.')">Brasil</button>
+          <button class="opt" onclick="ans('q4',this,false,'A Argentina venceu a França nos pênaltis na final de 2022.')">França</button>
+          <button class="opt" onclick="ans('q4',this,true,'Correto! A Argentina venceu a França nos pênaltis na Copa do Mundo 2022 no Qatar.')">Argentina</button>
+          <button class="opt" onclick="ans('q4',this,false,'A Argentina venceu a França nos pênaltis na final de 2022.')">Alemanha</button>
+        </div>
+        <div class="q-fb" id="q4-fb"></div>
+      </div>
+
+      <div class="q-card">
+        <div class="q-num">Pergunta 05</div>
+        <div class="q-text">Qual país tem o maior número de títulos na Copa do Mundo?</div>
+        <div class="opts" id="q5">
+          <button class="opt" onclick="ans('q5',this,true,'Correto! O Brasil tem 5 títulos mundiais: 1958, 1962, 1970, 1994 e 2002.')">Brasil 🇧🇷</button>
+          <button class="opt" onclick="ans('q5',this,false,'O Brasil tem 5 títulos. A Alemanha e a Itália têm 4 cada.')">Alemanha 🇩🇪</button>
+          <button class="opt" onclick="ans('q5',this,false,'O Brasil tem 5 títulos. A Argentina tem 3.')">Argentina 🇦🇷</button>
+          <button class="opt" onclick="ans('q5',this,false,'O Brasil tem 5 títulos. A Itália tem 4.')">Itália 🇮🇹</button>
+        </div>
+        <div class="q-fb" id="q5-fb"></div>
+      </div>
+
+      <div class="q-card">
+        <div class="q-num">Pergunta 06</div>
+        <div class="q-text">De quantos em quantos anos a Copa do Mundo é realizada?</div>
+        <div class="opts" id="q6">
+          <button class="opt" onclick="ans('q6',this,false,'A Copa do Mundo acontece a cada 4 anos.')">2 anos</button>
+          <button class="opt" onclick="ans('q6',this,false,'A Copa do Mundo acontece a cada 4 anos.')">3 anos</button>
+          <button class="opt" onclick="ans('q6',this,true,'Correto! A Copa do Mundo FIFA é realizada a cada 4 anos desde 1930.')">4 anos</button>
+          <button class="opt" onclick="ans('q6',this,false,'A Copa do Mundo acontece a cada 4 anos.')">5 anos</button>
+        </div>
+        <div class="q-fb" id="q6-fb"></div>
+      </div>
+
+    </div>
+
+    <div class="score-card" id="score-card">
+      <div style="font-size:48px;margin-bottom:.5rem">🏆</div>
+      <div class="score-num" id="score-num">0/6</div>
+      <div class="score-label">respostas corretas</div>
+      <div class="score-msg" id="score-msg"></div>
+    </div>
+  </section>
+
+</div>
+</div>
+
+<script src="../js/aula7_campeonatos.js"></script>
+
+
+  <a href="../index.html" class="btn-voltar">⬅ Voltar</a>
+</body>
+</html>

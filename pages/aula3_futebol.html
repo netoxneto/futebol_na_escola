@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Aula 3 – Regras Básicas</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/aula3_futebol.css"/>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-inner">
+    <span class="hero-badge">Educação Física · Aula 3</span>
+    <h1>REGRAS<br><span>BÁSICAS</span></h1>
+    <p class="hero-desc">Faltas, cartões, cobranças especiais e muito mais — conheça as leis que regem o futebol.</p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="val">17</div>
+        <div class="lbl">leis do futebol</div>
+      </div>
+      <div class="hero-stat">
+        <div class="val">🟡🔴</div>
+        <div class="lbl">cartões do árbitro</div>
+      </div>
+      <div class="hero-stat">
+        <div class="val">11m</div>
+        <div class="lbl">distância do pênalti</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-ball">🟨</div>
+
+  <nav class="nav-tabs">
+    <button class="nav-tab active" onclick="showSection('objetivos', event)">🎯 Objetivos</button>
+    <button class="nav-tab" onclick="showSection('conteudo', event)">📖 Conteúdo</button>
+    <button class="nav-tab" onclick="showSection('atividade', event)">✏️ Atividade</button>
+    <button class="nav-tab" onclick="showSection('quiz', event)">❓ Quiz</button>
+  </nav>
+</div>
+
+<div class="container">
+
+  <!-- OBJETIVOS -->
+  <section id="objetivos" class="section active">
+    <div class="section-header">
+      <div class="section-icon">🎯</div>
+      <div class="section-title">Objetivos da Aula</div>
+    </div>
+    <div class="obj-grid">
+      <div class="obj-card">
+        <div class="obj-num">01</div>
+        <div class="obj-text">Entender o que é uma <strong>falta</strong> e como o árbitro a apita.</div>
+      </div>
+      <div class="obj-card">
+        <div class="obj-num">02</div>
+        <div class="obj-text">Distinguir <strong>tiro de meta, escanteio e lateral</strong> e saber quando cada um é cobrado.</div>
+      </div>
+      <div class="obj-card">
+        <div class="obj-num">03</div>
+        <div class="obj-text">Conhecer os <strong>cartões amarelo e vermelho</strong> e suas consequências para o jogo.</div>
+      </div>
+      <div class="obj-card">
+        <div class="obj-num">04</div>
+        <div class="obj-text">Compreender a cobrança de <strong>pênalti</strong> e em quais situações ela é marcada.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTEÚDO -->
+  <section id="conteudo" class="section">
+    <div class="section-header">
+      <div class="section-icon">📖</div>
+      <div class="section-title">Conteúdo</div>
+    </div>
+    <div class="content-list">
+
+      <!-- Falta -->
+      <div class="content-card" onclick="toggleCard(this)">
+        <div class="content-header">
+          <div class="content-left">
+            <div class="content-icon">🦵</div>
+            <div class="content-title">Falta</div>
+          </div>
+          <div class="content-arrow">▾</div>
+        </div>
+        <div class="content-body">
+          <p>Uma <strong>falta</strong> é marcada quando um jogador comete uma infração contra um adversário, como chutar, empurrar, segurar ou usar as mãos de forma proibida. O árbitro apita e a equipe adversária cobra uma falta livre no local da infração. Faltas perigosas ou intencionais podem resultar em cartão.</p>
+          <span class="tag">⚖️ Lei 12 da FIFA</span>
+        </div>
+      </div>
+
+      <!-- Tiro de Meta -->
+      <div class="content-card" onclick="toggleCard(this)">
+        <div class="content-header">
+          <div class="content-left">
+            <div class="content-icon">🥅</div>
+            <div class="content-title">Tiro de Meta</div>
+          </div>
+          <div class="content-arrow">▾</div>
+        </div>
+        <div class="content-body">
+          <p>O <strong>tiro de meta</strong> (ou "tiro de gol") acontece quando a bola ultrapassa a linha de fundo e o último jogador a tocá-la foi um atacante da equipe adversária. O goleiro repõe a bola de qualquer ponto dentro da área pequena e a bola fica em jogo assim que sai da grande área.</p>
+          <span class="tag">🏹 Reposição defensiva</span>
+        </div>
+      </div>
+
+      <!-- Escanteio -->
+      <div class="content-card" onclick="toggleCard(this)">
+        <div class="content-header">
+          <div class="content-left">
+            <div class="content-icon">🚩</div>
+            <div class="content-title">Escanteio</div>
+          </div>
+          <div class="content-arrow">▾</div>
+        </div>
+        <div class="content-body">
+          <p>O <strong>escanteio</strong> (ou "corner") é cobrado quando a bola ultrapassa a linha de fundo e o último a tocá-la foi um defensor da equipe que está defendendo aquele lado do campo. A bola é colocada na bandeirinha do canto e o adversário cobra diretamente, podendo marcar gol direto.</p>
+          <span class="tag">📐 Cobrado na quina do campo</span>
+        </div>
+      </div>
+
+      <!-- Lateral -->
+      <div class="content-card" onclick="toggleCard(this)">
+        <div class="content-header">
+          <div class="content-left">
+            <div class="content-icon">🤲</div>
+            <div class="content-title">Lateral</div>
+          </div>
+          <div class="content-arrow">▾</div>
+        </div>
+        <div class="content-body">
+          <p>A <strong>cobrança de lateral</strong> ocorre quando a bola sai pela linha lateral do campo. O time que não tocou na bola por último realiza a reposição: o jogador segura a bola com as duas mãos e a arremessa por cima da cabeça, com os dois pés no chão. Não é possível marcar gol diretamente de um lateral.</p>
+          <span class="tag">👐 Única vez que usa as mãos fora do gol</span>
+        </div>
+      </div>
+
+      <!-- Cartões -->
+      <div class="content-card" onclick="toggleCard(this)">
+        <div class="content-header">
+          <div class="content-left">
+            <div class="content-icon yellow-bg">🟨</div>
+            <div class="content-title">Cartão Amarelo e Vermelho</div>
+          </div>
+          <div class="content-arrow">▾</div>
+        </div>
+        <div class="content-body">
+          <p>O árbitro usa cartões para punir infrações graves. Clique nos cartões abaixo para saber mais.</p>
+          <div class="cards-duo" style="margin-top:12px;">
+            <div class="card-cartao amarelo">
+              <svg class="cartao-svg" viewBox="0 0 40 56"><rect width="40" height="56" rx="4" fill="#f59e0b"/></svg>
+              <h3>Cartão Amarelo</h3>
+              <p>Advertência. Duas advertências no mesmo jogo resultam em expulsão (cartão vermelho indireto).</p>
+            </div>
+            <div class="card-cartao vermelho">
+              <svg class="cartao-svg" viewBox="0 0 40 56"><rect width="40" height="56" rx="4" fill="#dc2626"/></svg>
+              <h3>Cartão Vermelho</h3>
+              <p>Expulsão imediata. O jogador deixa o campo e o time segue com um jogador a menos.</p>
+            </div>
+          </div>
+          <span class="tag" style="margin-top:12px;">⚖️ Decisão exclusiva do árbitro</span>
+        </div>
+      </div>
+
+      <!-- Pênalti -->
+      <div class="content-card" onclick="toggleCard(this)">
+        <div class="content-header">
+          <div class="content-left">
+            <div class="content-icon red-bg">⚡</div>
+            <div class="content-title">Pênalti</div>
+          </div>
+          <div class="content-arrow">▾</div>
+        </div>
+        <div class="content-body">
+          <p>O <strong>pênalti</strong> é marcado quando um defensor comete uma falta grave dentro da própria grande área. A bola é colocada a <strong>11 metros</strong> do gol e apenas o cobrador e o goleiro participam da jogada. Todos os outros jogadores devem aguardar fora da área até que a bola seja chutada.</p>
+          <span class="tag red">🎯 11 metros de distância</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ATIVIDADE -->
+  <section id="atividade" class="section">
+    <div class="section-header">
+      <div class="section-icon">✏️</div>
+      <div class="section-title">Atividade</div>
+    </div>
+    <div class="activity-card">
+      <p class="activity-intro">
+        Assista a um jogo e anote cada falta marcada. Marque os itens abaixo conforme você for observando e registrando durante a partida!
+      </p>
+      <ul class="task-list" id="tasks">
+        <li class="task-item" onclick="checkTask(this)">
+          <div class="check-box">✓</div>
+          <span class="task-text">Anotei quantas faltas foram marcadas em cada tempo da partida.</span>
+        </li>
+        <li class="task-item" onclick="checkTask(this)">
+          <div class="check-box">✓</div>
+          <span class="task-text">Observei se houve cartão amarelo ou vermelho e identifiquei o motivo.</span>
+        </li>
+        <li class="task-item" onclick="checkTask(this)">
+          <div class="check-box">✓</div>
+          <span class="task-text">Percebi as cobranças de escanteio e anotei quantas cada time teve.</span>
+        </li>
+        <li class="task-item" onclick="checkTask(this)">
+          <div class="check-box">✓</div>
+          <span class="task-text">Identifiquei pelo menos um tiro de meta e um lateral durante o jogo.</span>
+        </li>
+        <li class="task-item" onclick="checkTask(this)">
+          <div class="check-box">✓</div>
+          <span class="task-text">Registrei se houve cobrança de pênalti e qual foi o resultado (gol ou defesa).</span>
+        </li>
+      </ul>
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span>Progresso</span>
+          <span id="progress-count">0 / 5</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="quiz" class="section">
+    <div class="section-header">
+      <div class="section-icon">❓</div>
+      <div class="section-title">Quiz Rápido</div>
+    </div>
+    <div class="quiz-wrap">
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 01</div>
+        <div class="question-text">O que acontece quando a bola sai pela linha de fundo e o último jogador a tocá-la foi um atacante?</div>
+        <div class="options" id="q1">
+          <button class="opt" onclick="answer('q1',this,false,'Quando o atacante toca por último e a bola sai pela linha de fundo, é tiro de meta para o goleiro.')">Escanteio</button>
+          <button class="opt" onclick="answer('q1',this,true,'Correto! O goleiro cobra o tiro de meta de qualquer ponto da área pequena.')">Tiro de meta</button>
+          <button class="opt" onclick="answer('q1',this,false,'Quando o atacante toca por último e a bola sai pela linha de fundo, é tiro de meta para o goleiro.')">Lateral</button>
+          <button class="opt" onclick="answer('q1',this,false,'Quando o atacante toca por último e a bola sai pela linha de fundo, é tiro de meta para o goleiro.')">Pênalti</button>
+        </div>
+        <div class="feedback" id="q1-fb"></div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 02</div>
+        <div class="question-text">A que distância do gol a bola é colocada em uma cobrança de pênalti?</div>
+        <div class="options" id="q2">
+          <button class="opt" onclick="answer('q2',this,false,'A marca do pênalti fica a 11 metros do gol.')">7 metros</button>
+          <button class="opt" onclick="answer('q2',this,false,'A marca do pênalti fica a 11 metros do gol.')">9 metros</button>
+          <button class="opt" onclick="answer('q2',this,true,'Correto! A marca do pênalti está a exatos 11 metros da linha do gol.')">11 metros</button>
+          <button class="opt" onclick="answer('q2',this,false,'A marca do pênalti fica a 11 metros do gol.')">16 metros</button>
+        </div>
+        <div class="feedback" id="q2-fb"></div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 03</div>
+        <div class="question-text">O que significa receber dois cartões amarelos no mesmo jogo?</div>
+        <div class="options" id="q3">
+          <button class="opt" onclick="answer('q3',this,false,'Dois cartões amarelos equivalem a um vermelho e o jogador é expulso.')">O jogador recebe uma advertência extra</button>
+          <button class="opt" onclick="answer('q3',this,false,'Dois cartões amarelos equivalem a um vermelho e o jogador é expulso.')">O time perde um ponto</button>
+          <button class="opt" onclick="answer('q3',this,true,'Correto! Dois cartões amarelos resultam em cartão vermelho e o jogador é expulso da partida.')">O jogador é expulso da partida</button>
+          <button class="opt" onclick="answer('q3',this,false,'Dois cartões amarelos equivalem a um vermelho e o jogador é expulso.')">O time fica com um jogador a mais</button>
+        </div>
+        <div class="feedback" id="q3-fb"></div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 04</div>
+        <div class="question-text">Em qual situação é cobrado um escanteio?</div>
+        <div class="options" id="q4">
+          <button class="opt" onclick="answer('q4',this,false,'O escanteio é cobrado quando um defensor toca na bola por último antes de ela sair pela linha de fundo.')">Quando a bola sai pela linha lateral</button>
+          <button class="opt" onclick="answer('q4',this,false,'O escanteio é cobrado quando um defensor toca na bola por último antes de ela sair pela linha de fundo.')">Quando um atacante toca por último e a bola sai pela linha de fundo</button>
+          <button class="opt" onclick="answer('q4',this,true,'Correto! Quando um defensor toca por último e a bola sai pela linha de fundo, o adversário cobra o escanteio na bandeirinha.')">Quando um defensor toca por último e a bola sai pela linha de fundo</button>
+          <button class="opt" onclick="answer('q4',this,false,'O escanteio é cobrado quando um defensor toca na bola por último antes de ela sair pela linha de fundo.')">Quando ocorre uma falta dentro da área</button>
+        </div>
+        <div class="feedback" id="q4-fb"></div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 05</div>
+        <div class="question-text">Como deve ser feita a cobrança de lateral corretamente?</div>
+        <div class="options" id="q5">
+          <button class="opt" onclick="answer('q5',this,false,'No lateral, o jogador segura a bola com as duas mãos e a arremessa por cima da cabeça com ambos os pés no chão.')">Com um chute de dentro do campo</button>
+          <button class="opt" onclick="answer('q5',this,false,'No lateral, o jogador segura a bola com as duas mãos e a arremessa por cima da cabeça com ambos os pés no chão.')">Com uma mão, arremessando por cima da cabeça</button>
+          <button class="opt" onclick="answer('q5',this,true,'Correto! Duas mãos, por cima da cabeça, com os dois pés tocando o chão — é a única vez que um jogador de linha pode usar as mãos.')">Com as duas mãos, por cima da cabeça, com os pés no chão</button>
+          <button class="opt" onclick="answer('q5',this,false,'No lateral, o jogador segura a bola com as duas mãos e a arremessa por cima da cabeça com ambos os pés no chão.')">Colocando a bola no chão e chutando</button>
+        </div>
+        <div class="feedback" id="q5-fb"></div>
+      </div>
+
+      <div class="score-card" id="score-card">
+        <div style="font-size:40px;margin-bottom:.5rem">🏆</div>
+        <div class="score-num" id="score-num">0/5</div>
+        <div class="score-label">respostas corretas</div>
+        <div class="score-msg" id="score-msg"></div>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<script src="../js/aula3_futebol.js"></script>
+
+
+  <a href="../index.html" class="btn-voltar">⬅ Voltar</a>
+</body>
+</html>

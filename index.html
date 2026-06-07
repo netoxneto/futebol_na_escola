@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Futebol na Escola – Curso Completo</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/index.css"/>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <svg class="hero-field" viewBox="0 0 900 340" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+    <rect x="30" y="20" width="840" height="300" fill="none" stroke="white" stroke-width="3"/>
+    <line x1="450" y1="20" x2="450" y2="320" stroke="white" stroke-width="2"/>
+    <circle cx="450" cy="170" r="60" fill="none" stroke="white" stroke-width="2"/>
+    <circle cx="450" cy="170" r="4" fill="white"/>
+    <rect x="30" y="100" width="120" height="140" fill="none" stroke="white" stroke-width="2"/>
+    <rect x="750" y="100" width="120" height="140" fill="none" stroke="white" stroke-width="2"/>
+    <rect x="30" y="130" width="50" height="80" fill="none" stroke="white" stroke-width="2"/>
+    <rect x="820" y="130" width="50" height="80" fill="none" stroke="white" stroke-width="2"/>
+  </svg>
+  <div class="hero-inner">
+    <span class="hero-ball">⚽</span>
+    <div class="hero-eyebrow">Educação Física · Ensino Fundamental</div>
+    <h1>FUTEBOL<br><span>NA ESCOLA</span></h1>
+    <p class="hero-desc">Do básico ao avançado — explore todas as aulas e desenvolva seu conhecimento sobre o esporte mais popular do mundo.</p>
+    <div class="hero-stats">
+      <div class="stat"><span class="val">10</span><div class="lbl">aulas</div></div>
+      <div class="stat"><span class="val">50+</span><div class="lbl">exercícios e quiz</div></div>
+      <div class="stat"><span class="val">100%</span><div class="lbl">interativo</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- PROGRESS BANNER -->
+<div class="progress-banner">
+  <span class="progress-text">Seu progresso</span>
+  <div class="progress-track">
+    <div class="progress-fill-bar" id="prog-bar"></div>
+  </div>
+  <span class="progress-pct" id="prog-pct">0 / 10 aulas</span>
+</div>
+
+<!-- MAIN -->
+<main class="main">
+  <div class="section-head">
+    <h2>Todas as Aulas</h2>
+    <div class="line"></div>
+  </div>
+
+  <div class="aulas-grid" id="grid">
+
+    <a class="aula-card" href="pages/aula1_futebol.html" onclick="markDone(this)">
+      <div class="done-badge">✓ Concluída</div>
+      <div class="card-top">
+        <div class="card-num">01</div>
+        <div class="card-icon">🌍</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">O que é Futebol?</div>
+        <div class="card-desc">Origem, objetivo do jogo, quantidade de jogadores, duração da partida e estrutura do campo.</div>
+      </div>
+      <div class="card-footer">
+        <span class="card-tag">Introdução</span>
+        <span class="card-btn">Abrir aula →</span>
+      </div>
+    </a>
+
+    <a class="aula-card" href="pages/aula2_posicoes.html" onclick="markDone(this)">
+      <div class="done-badge">✓ Concluída</div>
+      <div class="card-top">
+        <div class="card-num">02</div>
+        <div class="card-icon">👥</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Conhecendo o Campo e as Posições</div>
+        <div class="card-desc">Goleiro, defensores, meio-campistas e atacantes — entenda o papel de cada posição dentro do campo.</div>
+      </div>
+      <div class="card-footer">
+        <span class="card-tag">Fundamentos</span>
+        <span class="card-btn">Abrir aula →</span>
+      </div>
+    </a>
+
+    <a class="aula-card" href="pages/aula3_futebol.html" onclick="markDone(this)">
+      <div class="done-badge">✓ Concluída</div>
+      <div class="card-top">
+        <div class="card-num">03</div>
+        <div class="card-icon">📋</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Regras Básicas</div>
+        <div class="card-desc">Faltas, cartões, escanteios, laterais e as principais regras que organizam uma partida de futebol.</div>
+      </div>
+      <div class="card-footer">
+        <span class="card-tag">Regras</span>
+        <span class="card-btn">Abrir aula →</span>
+      </div>
+    </a>
+
+    <a class="aula-card" href="pages/aula4_impedimento.html" onclick="markDone(this)">
+      <div class="done-badge">✓ Concluída</div>
+      <div class="card-top">
+        <div class="card-num">04</div>
+        <div class="card-icon">🚩</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Entendendo o Impedimento</div>
+        <div class="card-desc">A regra do impedimento (offside) explicada com clareza — quando é falta e quando o gol é válido.</div>
+      </div>
+      <div class="card-footer">
+        <span class="card-tag">Regras</span>
+        <span class="card-btn">Abrir aula →</span>
+      </div>
+    </a>
+
+    <a class="aula-card" href="pages/aula5_formacoes_taticas.html" onclick="markDone(this)">
+      <div class="done-badge">✓ Concluída</div>
+      <div class="card-top">
+        <div class="card-num">05</div>
+        <div class="card-icon">🗺️</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Formações Táticas</div>
+        <div class="card-desc">4-4-2, 4-3-3, 3-5-2 e outras — descubra como os times se organizam dentro de campo.</div>
+      </div>
+      <div class="card-footer">
+        <span class="card-tag">Tática</span>
+        <span class="card-btn">Abrir aula →</span>
+      </div>
+    </a>
+
+    <a class="aula-card" href="pages/aula6_estrategias.html" onclick="markDone(this)">
+      <div class="done-badge">✓ Concluída</div>
+      <div class="card-top">
+        <div class="card-num">06</div>
+        <div class="card-icon">♟️</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Estratégias de Jogo</div>
+        <div class="card-desc">Pressão alta, contra-ataque, posse de bola e outras estratégias usadas pelos grandes times.</div>
+      </div>
+      <div class="card-footer">
+        <span class="card-tag">Tática</span>
+        <span class="card-btn">Abrir aula →</span>
+      </div>
+    </a>
+
+    <a class="aula-card" href="pages/aula7_campeonatos.html" onclick="markDone(this)">
+      <div class="done-badge">✓ Concluída</div>
+      <div class="card-top">
+        <div class="card-num">07</div>
+        <div class="card-icon">🏆</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Campeonatos e Competições</div>
+        <div class="card-desc">Brasileirão, Copa do Brasil, Copa Libertadores e Copa do Mundo — conheça os principais torneios.</div>
+      </div>
+      <div class="card-footer">
+        <span class="card-tag">Competições</span>
+        <span class="card-btn">Abrir aula →</span>
+      </div>
+    </a>
+
+    <a class="aula-card" href="pages/aula8_futebol.html" onclick="markDone(this)">
+      <div class="done-badge">✓ Concluída</div>
+      <div class="card-top">
+        <div class="card-num">08</div>
+        <div class="card-icon">💰</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Mercado da Bola</div>
+        <div class="card-desc">Transferências, salários, contratos e como funciona o mundo dos negócios por trás do futebol profissional.</div>
+      </div>
+      <div class="card-footer">
+        <span class="card-tag">Negócios</span>
+        <span class="card-btn">Abrir aula →</span>
+      </div>
+    </a>
+
+    <a class="aula-card" href="pages/aula9_analise_partida.html" onclick="markDone(this)">
+      <div class="done-badge">✓ Concluída</div>
+      <div class="card-top">
+        <div class="card-num">09</div>
+        <div class="card-icon">🔍</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Como Analisar uma Partida</div>
+        <div class="card-desc">Aprenda a observar um jogo com olhar crítico — estatísticas, movimentações e leitura tática.</div>
+      </div>
+      <div class="card-footer">
+        <span class="card-tag">Análise</span>
+        <span class="card-btn">Abrir aula →</span>
+      </div>
+    </a>
+
+    <a class="aula-card" href="pages/aula10_futebol_avancado.html" onclick="markDone(this)">
+      <div class="done-badge">✓ Concluída</div>
+      <div class="card-top">
+        <div class="card-num">10</div>
+        <div class="card-icon">⭐</div>
+      </div>
+      <div class="card-body">
+        <div class="card-title">Futebol Avançado</div>
+        <div class="card-desc">Conceitos aprofundados para quem quer ir além — análise avançada, dados, tecnologia e o futuro do esporte.</div>
+      </div>
+      <div class="card-footer">
+        <span class="card-tag">Avançado</span>
+        <span class="card-btn">Abrir aula →</span>
+      </div>
+    </a>
+
+  </div>
+</main>
+
+<footer>
+  ⚽ Futebol na Escola — Educação Física · Todos os direitos reservados
+</footer>
+
+<script src="js/index.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Aula 8 – Mercado da Bola</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/aula8_futebol.css"/>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-inner">
+    <span class="hero-badge">Educação Física · Aula 8</span>
+    <h1>MERCADO<br><span>DA BOLA</span></h1>
+    <p class="hero-desc">Contratos, empréstimos, multas milionárias e a janela de transferências — como funciona o mundo dos negócios no futebol.</p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="val">€222M</div>
+        <div class="lbl">transferência recorde (Neymar)</div>
+      </div>
+      <div class="hero-stat">
+        <div class="val">2×</div>
+        <div class="lbl">janelas por temporada</div>
+      </div>
+      <div class="hero-stat">
+        <div class="val">Base</div>
+        <div class="lbl">onde tudo começa</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-ball">💰</div>
+
+  <nav class="nav-tabs">
+    <button class="nav-tab active" onclick="showSection('objetivos',event)">🎯 Objetivos</button>
+    <button class="nav-tab" onclick="showSection('conteudo',event)">📖 Conteúdo</button>
+    <button class="nav-tab" onclick="showSection('atividade',event)">✏️ Atividade</button>
+    <button class="nav-tab" onclick="showSection('quiz',event)">❓ Quiz</button>
+  </nav>
+</div>
+
+<div class="container">
+
+  <!-- OBJETIVOS -->
+  <section id="objetivos" class="section active">
+    <div class="section-header">
+      <div class="section-icon">🎯</div>
+      <div class="section-title">Objetivos da Aula</div>
+    </div>
+    <div class="obj-grid">
+      <div class="obj-card">
+        <div class="obj-num">01</div>
+        <div class="obj-text">Entender como funciona uma <strong>transferência de jogadores</strong> entre clubes.</div>
+      </div>
+      <div class="obj-card">
+        <div class="obj-num">02</div>
+        <div class="obj-text">Distinguir <strong>contratação definitiva, empréstimo</strong> e os direitos envolvidos.</div>
+      </div>
+      <div class="obj-card">
+        <div class="obj-num">03</div>
+        <div class="obj-text">Compreender o conceito de <strong>multa rescisória</strong> e sua função nos contratos.</div>
+      </div>
+      <div class="obj-card">
+        <div class="obj-num">04</div>
+        <div class="obj-text">Conhecer as <strong>janelas de transferências</strong> e o papel das <strong>categorias de base</strong> no futebol.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTEÚDO -->
+  <section id="conteudo" class="section">
+    <div class="section-header">
+      <div class="section-icon">📖</div>
+      <div class="section-title">Conteúdo</div>
+    </div>
+    <div class="content-list">
+
+      <!-- Contratação -->
+      <div class="content-card" onclick="toggleCard(this)">
+        <div class="content-header">
+          <div class="content-left">
+            <div class="content-icon blue">🤝</div>
+            <div class="content-title">Contratação</div>
+          </div>
+          <div class="content-arrow">▾</div>
+        </div>
+        <div class="content-body">
+          <p>A <strong>contratação definitiva</strong> ocorre quando um clube paga uma <em>taxa de transferência</em> ao clube de origem e assina um contrato com o jogador. O atleta passa a pertencer ao novo clube. O valor varia muito: jogadores jovens e promissores podem custar dezenas de milhões, enquanto estrelas consagradas alcançam cifras recordes. Ao assinar, o jogador negocia salário, bônus e duração do contrato.</p>
+          <div class="transfer-flow">
+            <div class="tf-step">🏟️ Clube A<br><small>vende</small></div>
+            <div class="tf-arrow">→</div>
+            <div class="tf-step">💶 Taxa de<br>Transferência</div>
+            <div class="tf-arrow">→</div>
+            <div class="tf-step">🏟️ Clube B<br><small>contrata</small></div>
+            <div class="tf-arrow">→</div>
+            <div class="tf-step">📝 Contrato<br>assinado</div>
+          </div>
+          <span class="tag blue">💼 Transferência definitiva</span>
+        </div>
+      </div>
+
+      <!-- Empréstimo -->
+      <div class="content-card" onclick="toggleCard(this)">
+        <div class="content-header">
+          <div class="content-left">
+            <div class="content-icon amber">🔄</div>
+            <div class="content-title">Empréstimo</div>
+          </div>
+          <div class="content-arrow">▾</div>
+        </div>
+        <div class="content-body">
+          <p>No <strong>empréstimo</strong>, o jogador vai atuar em outro clube por um período determinado (geralmente uma temporada), mas os direitos econômicos e federativos continuam pertencendo ao clube de origem. É muito usado para dar <em>minutos de jogo</em> a jogadores jovens que ainda não têm espaço no time principal, ou para reativar a carreira de atletas que perderam espaço. Ao final do prazo, o jogador retorna ao clube dono do seu contrato.</p>
+          <div class="transfer-flow">
+            <div class="tf-step">🏟️ Clube A<br><small>dono do passe</small></div>
+            <div class="tf-arrow">⇄</div>
+            <div class="tf-step">⏱️ Prazo<br>determinado</div>
+            <div class="tf-arrow">⇄</div>
+            <div class="tf-step">🏟️ Clube B<br><small>recebe o jogador</small></div>
+          </div>
+          <span class="tag amber">📅 Temporário</span>
+          <span class="tag amber">🔙 Retorno garantido</span>
+        </div>
+      </div>
+
+      <!-- Multa Rescisória -->
+      <div class="content-card" onclick="toggleCard(this)">
+        <div class="content-header">
+          <div class="content-left">
+            <div class="content-icon" style="background:#fce8e8;">⚖️</div>
+            <div class="content-title">Multa Rescisória</div>
+          </div>
+          <div class="content-arrow">▾</div>
+        </div>
+        <div class="content-body">
+          <p>A <strong>multa rescisória</strong> é um valor pré-determinado no contrato do jogador. Se algum clube quiser contratá-lo <em>sem a anuência</em> do clube atual, basta pagar esse valor diretamente — o clube não pode recusar. É uma forma de proteção para o clube manter seus jogadores mais valiosos. Quanto maior a estrela, maior a multa. O recorde histórico pertence a Neymar Jr.: €222 milhões pagos pelo PSG ao Barcelona em 2017.</p>
+          <span class="tag" style="background:#fce8e8;color:#c0392b;">🔒 Protege o clube</span>
+          <span class="tag" style="background:#fce8e8;color:#c0392b;">💰 Pode ser bilionária</span>
+        </div>
+      </div>
+
+      <!-- Janela de Transferências -->
+      <div class="content-card" onclick="toggleCard(this)">
+        <div class="content-header">
+          <div class="content-left">
+            <div class="content-icon purple">🗓️</div>
+            <div class="content-title">Janela de Transferências</div>
+          </div>
+          <div class="content-arrow">▾</div>
+        </div>
+        <div class="content-body">
+          <p>As transferências só podem ser oficializadas em períodos específicos chamados <strong>janelas</strong>. Fora dessas datas, os clubes podem negociar e assinar acordos, mas o jogador não pode ser inscrito para jogar. Existem duas janelas por temporada:</p>
+          <div class="window-grid">
+            <div class="window-card summer">
+              <div class="wc-icon">☀️</div>
+              <h4>Janela de Verão</h4>
+              <p>A principal. Geralmente de junho a agosto — é quando ocorrem as grandes contratações do ano.</p>
+            </div>
+            <div class="window-card winter">
+              <div class="wc-icon">❄️</div>
+              <h4>Janela de Inverno</h4>
+              <p>Menor e mais restrita. Em geral durante janeiro — usada para reforços pontuais no meio da temporada.</p>
+            </div>
+          </div>
+          <span class="tag purple" style="margin-top:12px;">📆 Controlada pela FIFA e confederações</span>
+        </div>
+      </div>
+
+      <!-- Categorias de Base -->
+      <div class="content-card" onclick="toggleCard(this)">
+        <div class="content-header">
+          <div class="content-left">
+            <div class="content-icon">🌱</div>
+            <div class="content-title">Categorias de Base</div>
+          </div>
+          <div class="content-arrow">▾</div>
+        </div>
+        <div class="content-body">
+          <p>As <strong>categorias de base</strong> (ou "escolinhas") são os programas dos clubes para revelar e formar novos talentos. Os jogadores entram ainda crianças e passam por categorias progressivas, recebendo treinamento técnico, tático e educacional. Além de mais baratos, jogadores formados na base criam forte identificação com o clube. Muitas das maiores estrelas do futebol vieram das categorias de base de grandes clubes.</p>
+          <div class="pyramid-wrap">
+            <div class="pyramid-row pro"><div class="pyramid-dot"></div> Profissional <span class="pyramid-age">18+ anos</span></div>
+            <div class="pyramid-row sub"><div class="pyramid-dot"></div> Sub-20 / Sub-23 <span class="pyramid-age">17–22 anos</span></div>
+            <div class="pyramid-row juv"><div class="pyramid-dot"></div> Juvenil / Sub-17 <span class="pyramid-age">15–16 anos</span></div>
+            <div class="pyramid-row inf"><div class="pyramid-dot"></div> Infantil / Sub-15 <span class="pyramid-age">13–14 anos</span></div>
+            <div class="pyramid-row pre"><div class="pyramid-dot"></div> Pré-mirim / Mirim <span class="pyramid-age">até 12 anos</span></div>
+          </div>
+          <span class="tag">🌟 Viveiro de talentos</span>
+          <span class="tag">💚 Formação integral</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ATIVIDADE -->
+  <section id="atividade" class="section">
+    <div class="section-header">
+      <div class="section-icon">✏️</div>
+      <div class="section-title">Atividade</div>
+    </div>
+    <div class="activity-card">
+      <p class="activity-intro">
+        Acompanhe uma notícia de transferência recente e preencha o formulário abaixo explicando o que aconteceu. Pesquise num jornal esportivo, site ou rede social e registre as informações!
+      </p>
+
+      <div class="noticia-form">
+        <div class="form-row">
+          <div class="form-field">
+            <label>Nome do Jogador</label>
+            <input type="text" id="f-jogador" placeholder="Ex: Vinicius Jr."/>
+          </div>
+          <div class="form-field">
+            <label>Tipo de Transferência</label>
+            <select id="f-tipo">
+              <option value="">Selecione…</option>
+              <option>Contratação definitiva</option>
+              <option>Empréstimo</option>
+              <option>Rescisão de contrato</option>
+              <option>Renovação de contrato</option>
+              <option>Livre (sem clube)</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label>Clube de Origem</label>
+            <input type="text" id="f-origem" placeholder="Ex: Real Madrid"/>
+          </div>
+          <div class="form-field">
+            <label>Clube de Destino</label>
+            <input type="text" id="f-destino" placeholder="Ex: Manchester City"/>
+          </div>
+        </div>
+        <div class="form-field">
+          <label>Valor da Transferência (se divulgado)</label>
+          <input type="text" id="f-valor" placeholder="Ex: €80 milhões ou 'não divulgado'"/>
+        </div>
+        <div class="form-field">
+          <label>Explique o que aconteceu (com suas palavras)</label>
+          <textarea id="f-explicacao" rows="4" placeholder="Descreva a notícia: por que a transferência aconteceu? O que mudará para o jogador e os clubes?"></textarea>
+        </div>
+        <div class="form-field">
+          <label>Fonte da Notícia</label>
+          <input type="text" id="f-fonte" placeholder="Ex: globoesporte.com, ESPN, ge.globo…"/>
+        </div>
+        <button class="btn-salvar" onclick="salvarNoticia()">SALVAR ANÁLISE ⚽</button>
+      </div>
+
+      <div class="resumo-card" id="resumo">
+        <div class="resumo-title">✅ Análise Registrada!</div>
+        <div id="resumo-body"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="quiz" class="section">
+    <div class="section-header">
+      <div class="section-icon">❓</div>
+      <div class="section-title">Quiz Rápido</div>
+    </div>
+    <div class="quiz-wrap">
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 01</div>
+        <div class="question-text">O que é um "empréstimo" no futebol?</div>
+        <div class="options" id="q1">
+          <button class="opt" onclick="answer('q1',this,false,'No empréstimo, o jogador vai para outro clube temporariamente, mas os direitos continuam com o clube de origem.')">O jogador é vendido por tempo indeterminado</button>
+          <button class="opt" onclick="answer('q1',this,true,'Correto! O jogador vai atuar em outro clube por um período, mas continua pertencendo ao clube original.')">O jogador atua em outro clube temporariamente, mantendo vínculo com o clube de origem</button>
+          <button class="opt" onclick="answer('q1',this,false,'No empréstimo, o jogador vai para outro clube temporariamente, mas os direitos continuam com o clube de origem.')">O jogador fica sem contrato para assinar com qualquer time</button>
+          <button class="opt" onclick="answer('q1',this,false,'No empréstimo, o jogador vai para outro clube temporariamente, mas os direitos continuam com o clube de origem.')">O jogador é trocado por outro atleta</button>
+        </div>
+        <div class="feedback" id="q1-fb"></div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 02</div>
+        <div class="question-text">Para que serve a multa rescisória em um contrato de jogador?</div>
+        <div class="options" id="q2">
+          <button class="opt" onclick="answer('q2',this,false,'A multa rescisória protege o clube: qualquer interessado em contratar o jogador precisa pagar esse valor fixado no contrato.')">É uma punição por má conduta em campo</button>
+          <button class="opt" onclick="answer('q2',this,false,'A multa rescisória protege o clube: qualquer interessado em contratar o jogador precisa pagar esse valor fixado no contrato.')">É o salário mínimo garantido ao jogador</button>
+          <button class="opt" onclick="answer('q2',this,true,'Correto! A multa rescisória é um valor que qualquer clube pode pagar para contratar o jogador sem precisar negociar — protegendo o clube que detém o contrato.')">É um valor que outro clube deve pagar para contratar o jogador sem negociação</button>
+          <button class="opt" onclick="answer('q2',this,false,'A multa rescisória protege o clube: qualquer interessado em contratar o jogador precisa pagar esse valor fixado no contrato.')">É o valor que o clube paga ao jogador quando rescinde o contrato</button>
+        </div>
+        <div class="feedback" id="q2-fb"></div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 03</div>
+        <div class="question-text">Quantas janelas de transferências existem por temporada no futebol?</div>
+        <div class="options" id="q3">
+          <button class="opt" onclick="answer('q3',this,false,'Há duas janelas por temporada: a de verão (principal) e a de inverno.')">Uma</button>
+          <button class="opt" onclick="answer('q3',this,true,'Correto! A janela de verão (junho–agosto) é a principal, e a janela de inverno (janeiro) é a complementar.')">Duas</button>
+          <button class="opt" onclick="answer('q3',this,false,'Há duas janelas por temporada: a de verão (principal) e a de inverno.')">Três</button>
+          <button class="opt" onclick="answer('q3',this,false,'Há duas janelas por temporada: a de verão (principal) e a de inverno.')">Quatro</button>
+        </div>
+        <div class="feedback" id="q3-fb"></div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 04</div>
+        <div class="question-text">O que são as "categorias de base" de um clube?</div>
+        <div class="options" id="q4">
+          <button class="opt" onclick="answer('q4',this,false,'As categorias de base são os programas de formação de jovens talentos dentro de um clube.')">Os times reservas do elenco profissional</button>
+          <button class="opt" onclick="answer('q4',this,true,'Correto! As categorias de base formam jogadores desde a infância, desenvolvendo habilidades técnicas e pessoais.')">Os programas que formam jogadores jovens desde a infância</button>
+          <button class="opt" onclick="answer('q4',this,false,'As categorias de base são os programas de formação de jovens talentos dentro de um clube.')">Os jogadores contratados por empréstimo</button>
+          <button class="opt" onclick="answer('q4',this,false,'As categorias de base são os programas de formação de jovens talentos dentro de um clube.')">A divisão do estádio para torcedores</button>
+        </div>
+        <div class="feedback" id="q4-fb"></div>
+      </div>
+
+      <div class="question-card">
+        <div class="question-num">Pergunta 05</div>
+        <div class="question-text">Qual foi a transferência mais cara da história do futebol até hoje?</div>
+        <div class="options" id="q5">
+          <button class="opt" onclick="answer('q5',this,false,'A transferência mais cara foi Neymar Jr. do Barcelona para o PSG, por €222 milhões em 2017.')">Cristiano Ronaldo ao Real Madrid por €94 milhões</button>
+          <button class="opt" onclick="answer('q5',this,false,'A transferência mais cara foi Neymar Jr. do Barcelona para o PSG, por €222 milhões em 2017.')">Mbappé ao Real Madrid por €180 milhões</button>
+          <button class="opt" onclick="answer('q5',this,true,'Correto! Em 2017, o PSG pagou €222 milhões ao Barcelona por Neymar Jr., recorde histórico.')">Neymar Jr. ao PSG por €222 milhões</button>
+          <button class="opt" onclick="answer('q5',this,false,'A transferência mais cara foi Neymar Jr. do Barcelona para o PSG, por €222 milhões em 2017.')">Messi ao Inter Miami por €100 milhões</button>
+        </div>
+        <div class="feedback" id="q5-fb"></div>
+      </div>
+
+      <div class="score-card" id="score-card">
+        <div style="font-size:40px;margin-bottom:.5rem">🏆</div>
+        <div class="score-num" id="score-num">0/5</div>
+        <div class="score-label">respostas corretas</div>
+        <div class="score-msg" id="score-msg"></div>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<script src="../js/aula8_futebol.js"></script>
+
+
+  <a href="../index.html" class="btn-voltar">⬅ Voltar</a>
+</body>
+</html>
